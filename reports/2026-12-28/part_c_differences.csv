@@ -1,0 +1,5 @@
+system,compared_with,set,documents,difference,low,high
+"model, retrieved pages","model, first pages",development,30,0.0151515,-0.0333333,0.0575758
+"model, retrieved pages",rules,development,30,0.0727273,0.0121212,0.133333
+"model, retrieved pages","model, first pages",held back,10,0.0909091,0.0212121,0.166667
+"model, retrieved pages",rules,held back,10,0.166667,0.0878788,0.251515
