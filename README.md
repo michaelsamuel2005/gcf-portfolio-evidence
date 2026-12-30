@@ -6,8 +6,8 @@
 
 The Green Climate Fund publishes its portfolio in two places: an API file of funded activities, and four lists in
 its Open Data Library (funded activities, Readiness grants, accredited entities and countries). This project turns
-one day's download of those five files into tables that can be analysed, and records how far the tables can be
-trusted.
+one day's download of those five files into tables that can be analysed, records how far the tables can be
+trusted, and then uses them to study how long projects wait from Board approval to their first payment.
 
 ## What one command produces
 
@@ -32,12 +32,19 @@ A second command lists what changed between two downloads:
 python -m gcf_portfolio.changes --old data/2026-12-28 --new data/2027-01-02
 ```
 
+A third command analyses the time from Board approval to first payment and writes a report, the tables behind it
+and three figures into `reports/<snapshot>/`:
+
+```
+python -m gcf_portfolio.part_b --snapshot 2026-12-28
+```
+
 ## Status
 
 | Part | What | State |
 | --- | --- | --- |
 | A | Tidy, validated tables with metadata | Built, and run on the download of 28 December 2026 |
-| B | Statistics: time from Board approval to implementation and to first disbursement | Not started |
+| B | Statistics: time from Board approval to first payment, for projects in one country and in more than one | Built, and run on the download of 28 December 2026 ([report](reports/2026-12-28/PART_B_REPORT.md), [method](docs/PART_B_METHODS.md)) |
 | C | Structured extraction from approved funding proposals, scored against the published values | Step 1 only: the 40 documents are chosen by rule and a download script is ready ([`docs/PART_C_DOCUMENTS.md`](docs/PART_C_DOCUMENTS.md)). Nothing extracted yet |
 
 ## What the download of 28 December 2026 showed
@@ -58,6 +65,30 @@ download only.
   projects approved since 2024). A time of zero days from approval to implementation is therefore not always a
   measured value, which matters for Part B.
 
+## What Part B found in the same download
+
+All figures are from [`reports/2026-12-28/PART_B_REPORT.md`](reports/2026-12-28/PART_B_REPORT.md). They are
+associations in public data from one download, not effects of having more than one country.
+
+- Of the 378 projects that are approved, under implementation or completed, 320 had a first payment by
+  17 December 2026 and 58 were still waiting. The projects still waiting are counted for as long as they had
+  waited (Kaplan-Meier), not left out.
+- Projects in more than one country waited longer: an estimated median of 588 days (95% interval 504 to 662)
+  against 386 days (343 to 419) for projects in one country; log-rank test p = 0.014.
+- The gap is a first-year gap. Within 365 days of approval 23% against 47% had a first payment; within 1,095 days
+  it was 89% of both groups.
+- Between projects alike in sector, size, access, safeguards risk, theme and approval period, projects in more
+  than one country were paid at 0.47 times the daily rate in days 1 to 365 (0.28 to 0.79) and at 1.21 times the
+  rate from day 366 (0.84 to 1.74). One ratio for the whole wait, 0.85 (0.63 to 1.16), hides this, and the check
+  of that model says so (p = 0.026).
+- More countries did not mean a longer wait: among the 73 paid projects with more than one country the rank
+  correlation between number of countries and days is -0.22 (p = 0.065).
+- The main figures were recounted from the raw file by separate code that uses only the Python standard library
+  (`checks/recount_part_b.py`): 204 of 204 values agree. A second library (lifelines) agrees on 14 of 14
+  comparisons.
+
+![Share of projects with a first payment by days since approval](reports/2026-12-28/figures/part_b_first_payment_curves.png)
+
 ## Run it
 
 Python 3.10 or newer.
@@ -73,7 +104,9 @@ The tests run on a small made-up download in `tests/fixtures/snapshot/`, so they
 shown to flag exactly the made-up record that carries the planted problem.
 
 To run Part A on real data, download the five files as described in [`docs/DATA_SOURCES.md`](docs/DATA_SOURCES.md)
-into `data_raw/<day of the download>/` and run the command at the top.
+into `data_raw/<day of the download>/` and run the command at the top. Part B then runs on the tables Part A wrote.
+`python -m gcf_portfolio.part_b --snapshot <day> --check` writes nothing: it works the statistics out again and
+compares them with the saved tables.
 
 ## Layout
 
@@ -91,7 +124,11 @@ src/gcf_portfolio/
   part_a.py      everything above in one command
   sample.py      Part C: the 40 projects whose funding proposals are read, chosen by rule
   fetch_proposals.py  Part C: a gentle download of those 40 documents
-tests/           the test suite and the made-up download
+  survival.py    Part B: Kaplan-Meier, restricted mean, log-rank and Cox regression for unfinished waits
+  timing.py      Part B: waiting times per project and the whole analysis
+  timing_report.py, figures.py, part_b.py   Part B: report, figures and the one-command run
+checks/          an independent recount of Part B from the raw file, and a cross-check with a second library
+tests/           the test suite, the made-up download and a made-up portfolio with a planted pattern
 metadata/        data dictionary, table catalogue, list of checks (written by the code)
 reports/         results per download
 docs/            where the data comes from and how to download it
@@ -111,3 +148,5 @@ The data was first published by the Green Climate Fund, https://www.greenclimate
 - Public data only. A flag cannot be settled from public data alone.
 - US dollar equivalents of euro amounts are published at a current exchange rate, so they move between downloads.
 - The Open Data Library exports carry fewer columns than its pages display.
+- Part B describes associations. The two groups of projects differ in ways the public data does not record, and a
+  first payment is only one milestone.
