@@ -1,0 +1,993 @@
+rule_id,key,detail
+P02,FP026B,reference is not FP or SAP followed by three digits
+P10,FP324,1 result-area share(s) cannot be read; the others add up to 100.00
+P13,FP108,implementation start and approval are both 2019-07-08
+P13,FP118,implementation start and approval are both 2019-11-14
+P13,FP120,implementation start and approval are both 2019-11-14
+P13,FP125,implementation start and approval are both 2020-03-12
+P13,FP126,implementation start and approval are both 2020-03-12
+P13,FP127,implementation start and approval are both 2020-03-12
+P13,FP141,implementation start and approval are both 2020-11-13
+P13,FP142,implementation start and approval are both 2020-11-13
+P13,FP144,implementation start and approval are both 2020-11-13
+P13,FP147,implementation start and approval are both 2020-11-13
+P13,FP163,implementation start and approval are both 2021-03-19
+P13,FP184,implementation start and approval are both 2022-05-19
+P13,FP187,implementation start and approval are both 2022-07-20
+P13,FP188,implementation start and approval are both 2022-07-20
+P13,FP214,implementation start and approval are both 2023-10-25
+P13,FP217,implementation start and approval are both 2023-10-25
+P13,FP218,implementation start and approval are both 2023-10-25
+P13,FP226,implementation start and approval are both 2024-03-06
+P13,FP227,implementation start and approval are both 2024-03-06
+P13,FP232,implementation start and approval are both 2024-07-18
+P13,FP233,implementation start and approval are both 2024-07-18
+P13,FP235,implementation start and approval are both 2024-07-18
+P13,FP238,implementation start and approval are both 2024-07-18
+P13,FP243,implementation start and approval are both 2024-10-24
+P13,FP244,implementation start and approval are both 2024-10-24
+P13,FP245,implementation start and approval are both 2024-10-24
+P13,FP246,implementation start and approval are both 2024-10-24
+P13,FP247,implementation start and approval are both 2024-10-24
+P13,FP249,implementation start and approval are both 2024-10-24
+P13,FP255,implementation start and approval are both 2025-02-20
+P13,FP256,implementation start and approval are both 2025-02-20
+P13,FP257,implementation start and approval are both 2025-02-20
+P13,FP259,implementation start and approval are both 2025-02-20
+P13,FP260,implementation start and approval are both 2025-02-20
+P13,FP265,implementation start and approval are both 2025-07-03
+P13,FP266,implementation start and approval are both 2025-07-03
+P13,FP267,implementation start and approval are both 2025-07-03
+P13,FP268,implementation start and approval are both 2025-07-03
+P13,FP269,implementation start and approval are both 2025-07-03
+P13,FP273,implementation start and approval are both 2025-07-03
+P13,FP274,implementation start and approval are both 2025-07-03
+P13,FP279,implementation start and approval are both 2025-10-30
+P13,FP280,implementation start and approval are both 2025-10-30
+P13,FP281,implementation start and approval are both 2025-10-30
+P13,FP284,implementation start and approval are both 2025-10-30
+P13,FP290,implementation start and approval are both 2026-03-28
+P13,FP299,implementation start and approval are both 2026-03-28
+P13,FP300,implementation start and approval are both 2026-03-28
+P13,FP304,implementation start and approval are both 2026-07-02
+P13,FP305,implementation start and approval are both 2026-07-02
+P13,FP306,implementation start and approval are both 2026-07-02
+P13,FP308,implementation start and approval are both 2026-07-02
+P13,FP310,implementation start and approval are both 2026-10-29
+P13,FP312,implementation start and approval are both 2026-10-29
+P13,FP313,implementation start and approval are both 2026-10-29
+P13,FP316,implementation start and approval are both 2026-10-29
+P13,FP317,implementation start and approval are both 2026-10-29
+P13,FP322,implementation start and approval are both 2026-10-29
+P13,FP323,implementation start and approval are both 2026-10-29
+P13,FP324,implementation start and approval are both 2026-10-29
+P13,FP325,implementation start and approval are both 2026-10-29
+P13,SAP020,implementation start and approval are both 2021-03-19
+P13,SAP028,implementation start and approval are both 2023-07-13
+P13,SAP030,implementation start and approval are both 2023-10-25
+P13,SAP031,implementation start and approval are both 2023-10-25
+P13,SAP032,implementation start and approval are both 2023-10-25
+P13,SAP034,implementation start and approval are both 2024-03-06
+P13,SAP035,implementation start and approval are both 2024-03-06
+P13,SAP036,implementation start and approval are both 2024-03-06
+P13,SAP038,implementation start and approval are both 2024-07-18
+P13,SAP039,implementation start and approval are both 2024-07-18
+P13,SAP040,implementation start and approval are both 2024-07-18
+P13,SAP042,implementation start and approval are both 2024-07-18
+P13,SAP043,implementation start and approval are both 2024-07-18
+P13,SAP045,implementation start and approval are both 2024-10-24
+P13,SAP046,implementation start and approval are both 2024-10-24
+P13,SAP049,implementation start and approval are both 2025-02-20
+P13,SAP050,implementation start and approval are both 2025-07-03
+P13,SAP053,implementation start and approval are both 2025-07-03
+P13,SAP055,implementation start and approval are both 2025-10-30
+P13,SAP056,implementation start and approval are both 2025-10-30
+P13,SAP057,implementation start and approval are both 2025-10-30
+P13,SAP058,implementation start and approval are both 2025-10-30
+P13,SAP059,implementation start and approval are both 2025-10-30
+P13,SAP060,implementation start and approval are both 2025-10-30
+P13,SAP061,implementation start and approval are both 2025-10-30
+P13,SAP062,implementation start and approval are both 2025-10-30
+P13,SAP066,implementation start and approval are both 2026-03-28
+P13,SAP067,implementation start and approval are both 2026-03-28
+P13,SAP068,implementation start and approval are both 2026-03-28
+P13,SAP069,implementation start and approval are both 2026-03-28
+P13,SAP070,implementation start and approval are both 2026-07-02
+P13,SAP071,implementation start and approval are both 2026-07-02
+P13,SAP072,implementation start and approval are both 2026-07-02
+P13,SAP073,implementation start and approval are both 2026-10-29
+C02,FP035,"GCF financing by country adds up to 22,953,000, project GCF funding is 18,106,905"
+C02,FP037,"GCF financing by country adds up to 31,572,323, project GCF funding is 28,550,937"
+C02,FP049,"GCF financing by country adds up to 9,619,328, project GCF funding is 9,983,521"
+C02,FP109,"GCF financing by country adds up to 22,356,805, project GCF funding is 20,841,582"
+C02,FP115,"GCF financing by country adds up to 60,000,000, project GCF funding is 6,190,000"
+C02,FP128,"GCF financing by country adds up to 25,000,000, project GCF funding is 22,407,322"
+C02,FP164,"GCF financing by country adds up to 137,000,000, project GCF funding is 87,833,333"
+C02,FP177,"GCF financing by country adds up to 157,000,000, project GCF funding is 133,500,000"
+C02,FP181,"GCF financing by country adds up to 100,000,000, project GCF funding is 46,322,659"
+F01,FP026B,project has no funding line
+F02,FP086,"GCF funding lines add up to 283,498,436, project GCF funding is 188,998,800; with every line identifier counted once the lines add up to 188,998,957"
+F02,FP103,"GCF funding lines add up to 65,401,243, project GCF funding is 41,666,632; with every line identifier counted once the lines add up to 41,666,667"
+F03,FP008,"Co-Financing line of 150,100,000 USD has no defined instrument"
+F03,FP033,"Co-Financing line of 1,000,000 USD has no defined instrument"
+F03,FP033,"Co-Financing line of 900,000 USD has no defined instrument"
+F03,FP048,"Co-Financing line of 128,000,000 USD has no defined instrument"
+F03,FP061,"Co-Financing line of 1,459,120 USD has no defined instrument"
+F03,FP061,"Co-Financing line of 555,120 USD has no defined instrument"
+F03,FP061,"Co-Financing line of 555,120 USD has no defined instrument"
+F03,FP086,"Co-Financing line of 25,000,000 EUR has no defined instrument"
+F03,FP086,"Co-Financing line of 25,000,000 EUR has no defined instrument"
+F03,FP116,"Co-Financing line of 3,602,000 USD has no defined instrument"
+F03,FP189,"Co-Financing line of 50,000,000 USD has no defined instrument"
+F03,FP200,"Co-Financing line of 13,074,314 EUR has no defined instrument"
+F03,SAP015,"Co-Financing line of 1,200,000 USD has no defined instrument"
+F04,FP086,"GCF line of 22,000,000 EUR (Grants) carries Board meeting B.46; the project was approved at B.21"
+F04,FP086,"GCF line of 65,000,000 EUR (Senior Loans) carries Board meeting B.46; the project was approved at B.21"
+F04,FP086,"Co-Financing line of 133,000,000 EUR (Senior Loans) carries Board meeting B.46; the project was approved at B.21"
+F04,FP086,"Co-Financing line of 10,600,000 EUR (Grants) carries Board meeting B.46; the project was approved at B.21"
+F04,FP086,"Co-Financing line of 3,000,000 EUR (Senior Loans) carries Board meeting B.46; the project was approved at B.21"
+F04,FP086,"Co-Financing line of 25,000,000 EUR (Undefined) carries Board meeting B.46; the project was approved at B.21"
+F04,FP103,"GCF line of 21,851,000 EUR (Grants) carries Board meeting B.32; the project was approved at B.22"
+F04,FP103,"Co-Financing line of 9,400,904 EUR (Grants) carries Board meeting B.32; the project was approved at B.22"
+F04,FP103,"Co-Financing line of 2,374,310 EUR (in-kind) carries Board meeting B.32; the project was approved at B.22"
+F05,FP103,"funding line 5295 is listed 2 times (Board meetings B.22, B.32)"
+F05,FP103,"funding line 5296 is listed 2 times (Board meetings B.22, B.32)"
+F05,FP103,"funding line 5297 is listed 2 times (Board meetings B.22, B.32)"
+F05,FP086,"funding line 12523 is listed 2 times (Board meetings B.21, B.46)"
+F05,FP086,"funding line 12524 is listed 2 times (Board meetings B.21, B.46)"
+F05,FP086,"funding line 12525 is listed 2 times (Board meetings B.21, B.46)"
+F05,FP086,"funding line 12656 is listed 2 times (Board meetings B.21, B.46)"
+F05,FP086,"funding line 12657 is listed 2 times (Board meetings B.21, B.46)"
+F05,FP086,"funding line 12658 is listed 2 times (Board meetings B.21, B.46)"
+D01,FP033,"row 1121: 0 USD, no date"
+D01,FP047,"row 750: 0 USD, no date"
+D01,FP047,"row 754: 0 USD, no date"
+D01,FP086,"row 570: 0 EUR, no date"
+D01,FP086,"row 1650: 0 USD, no date"
+D01,FP086,"row 1651: 0 EUR, no date"
+D01,FP093,"row 220: 0 EUR, no date"
+D01,FP096,"row 421: 0 USD, no date"
+D01,FP101,"row 925: 0 USD, no date"
+D01,FP106,"row 341: 0 USD, no date"
+D01,FP108,"row 1635: 0 USD, no date"
+D01,FP140,"row 572: 0 USD, no date"
+D01,FP140,"row 573: 0 USD, no date"
+D01,FP146,"row 356: 0 USD, no date"
+D01,FP152,"row 857: 0 USD, no date"
+D01,FP154,"row 1547: 0 USD, no date"
+D01,FP155,"row 1052: 0 USD, no date"
+D01,FP165,"row 1110: 0 USD, no date"
+D01,FP169,"row 1609: 0 USD, no date"
+D01,FP178,"row 1112: 0 EUR, no date"
+D01,FP179,"row 589: 0 USD, no date"
+D01,FP179,"row 829: 0 USD, no date"
+D01,FP179,"row 830: 0 USD, no date"
+D01,FP179,"row 1149: 0 USD, no date"
+D01,FP179,"row 1150: 0 USD, no date"
+D01,FP204,"row 1619: 0 USD, no date"
+D01,FP204,"row 1620: 0 USD, no date"
+D01,FP222,"row 1637: 0 USD, no date"
+D01,FP235,"row 1649: 0 USD, no date"
+D01,FP239,"row 1593: 0 USD, no date"
+D01,FP239,"row 1641: 0 USD, no date"
+D01,FP239,"row 1642: 0 USD, no date"
+D01,FP259,"row 1648: 0 USD, no date"
+D01,SAP006,"row 766: 0 USD, no date"
+D01,SAP020,"row 1151: 0 USD, no date"
+D01,SAP029,"row 1570: 0 USD, no date"
+D04,FP115,"payments add up to 6,194,873 USD, GCF funding lines in USD add up to 6,190,000"
+D05,FP005,row 285 dated 2018-03-30: amount is zero
+D05,FP005,row 286 dated 2018-06-30: amount is zero
+D05,FP005,row 287 dated 2018-09-30: amount is zero
+D05,FP005,row 288 dated 2018-12-30: amount is zero
+D05,FP005,row 289 dated 2019-04-17: amount is zero
+D05,FP025,row 784 dated 2019-12-12: amount is zero
+D05,FP025,row 959 dated 2025-10-22: amount is zero
+D05,FP025,row 1585 dated 2026-11-25: amount is zero
+D05,FP027,row 791 dated 2024-12-12: amount is zero
+D05,FP027,row 867 dated 2025-04-25: amount is zero
+D05,FP027,row 1035 dated 2026-03-24: amount is zero
+D05,FP028,row 24 dated 2017-12-05: amount is zero
+D05,FP028,row 34 dated 2018-06-21: amount is zero
+D05,FP028,row 68 dated 2018-12-10: amount is zero
+D05,FP028,row 99 dated 2019-08-01: amount is zero
+D05,FP028,row 137 dated 2020-01-08: amount is zero
+D05,FP028,row 205 dated 2020-07-09: amount is zero
+D05,FP028,row 256 dated 2021-02-01: amount is zero
+D05,FP028,row 340 dated 2021-10-08: amount is zero
+D05,FP028,row 366 dated 2021-12-20: amount is zero
+D05,FP033,row 1121 dated missing: amount is zero
+D05,FP035,row 1084 dated 2026-12-11: amount is zero
+D05,FP039,row 168 dated 2019-02-28: amount is zero
+D05,FP039,row 170 dated 2020-05-07: amount is zero
+D05,FP039,row 224 dated 2020-09-29: amount is zero
+D05,FP039,row 258 dated 2021-02-05: amount is zero
+D05,FP039,row 492 dated 2023-02-14: amount is zero
+D05,FP039,row 753 dated 2024-10-04: amount is zero
+D05,FP040,row 104 dated 2019-08-09: amount is zero
+D05,FP040,row 105 dated 2019-08-09: amount is zero
+D05,FP040,row 179 dated 2020-05-26: amount is zero
+D05,FP040,row 213 dated 2020-08-28: amount is zero
+D05,FP040,row 214 dated 2020-08-28: amount is zero
+D05,FP040,row 259 dated 2021-02-05: amount is zero
+D05,FP040,row 260 dated 2021-02-12: amount is zero
+D05,FP040,row 610 dated 2023-12-14: amount is zero
+D05,FP040,row 611 dated 2023-12-13: amount is zero
+D05,FP043,row 106 dated 2019-08-09: amount is zero
+D05,FP043,row 116 dated 2019-04-04: amount is zero
+D05,FP043,row 184 dated 2020-05-18: amount is zero
+D05,FP043,row 217 dated 2020-08-28: amount is zero
+D05,FP043,row 261 dated 2021-02-05: amount is zero
+D05,FP043,row 337 dated 2021-10-05: amount is zero
+D05,FP043,row 495 dated 2023-02-14: amount is zero
+D05,FP043,row 569 dated 2023-10-24: amount is zero
+D05,FP043,row 705 dated 2024-08-02: amount is zero
+D05,FP043,row 825 dated 2025-01-23: amount is zero
+D05,FP047,row 102 dated 2019-02-18: amount is zero
+D05,FP047,row 110 dated 2019-09-11: amount is zero
+D05,FP047,row 171 dated 2020-05-07: amount is zero
+D05,FP047,row 181 dated 2020-05-18: amount is zero
+D05,FP047,row 215 dated 2020-08-28: amount is zero
+D05,FP047,row 262 dated 2021-02-05: amount is zero
+D05,FP047,row 590 dated 2023-10-12: amount is zero
+D05,FP047,row 591 dated 2023-12-12: amount is zero
+D05,FP047,row 750 dated missing: amount is zero
+D05,FP047,row 754 dated missing: amount is zero
+D05,FP078,row 206 dated 2020-07-29: amount is zero
+D05,FP078,row 257 dated 2021-02-01: amount is zero
+D05,FP078,row 312 dated 2021-06-14: amount is zero
+D05,FP078,row 382 dated 2022-03-02: amount is zero
+D05,FP078,row 408 dated 2022-06-21: amount is zero
+D05,FP078,row 484 dated 2023-01-25: amount is zero
+D05,FP078,row 646 dated 2024-03-19: amount is zero
+D05,FP078,row 647 dated 2024-03-13: amount is zero
+D05,FP083,"row 1028 dated 2025-08-21: amount is negative (-51,000,000 USD)"
+D05,FP083,"row 1029 dated 2025-08-21: amount is negative (-4,500,000 USD)"
+D05,FP086,row 216 dated 2020-08-27: amount is zero
+D05,FP086,row 263 dated 2021-02-05: amount is zero
+D05,FP086,row 338 dated 2021-10-07: amount is zero
+D05,FP086,row 551 dated 2023-06-07: amount is zero
+D05,FP086,row 570 dated missing: amount is zero
+D05,FP086,row 571 dated 2023-11-22: amount is zero
+D05,FP086,row 877 dated 2025-06-01: amount is zero
+D05,FP086,row 1650 dated missing: amount is zero
+D05,FP086,row 1651 dated missing: amount is zero
+D05,FP093,row 220 dated missing: amount is zero
+D05,FP096,row 421 dated missing: amount is zero
+D05,FP100,row 359 dated 2021-12-07: amount is zero
+D05,FP100,row 496 dated 2023-03-02: amount is zero
+D05,FP100,row 633 dated 2023-12-14: amount is zero
+D05,FP100,row 697 dated 2024-07-09: amount is zero
+D05,FP100,row 869 dated 2025-09-04: amount is zero
+D05,FP101,row 925 dated missing: amount is zero
+D05,FP106,row 341 dated missing: amount is zero
+D05,FP108,row 1635 dated missing: amount is zero
+D05,FP110,row 378 dated 2022-01-25: amount is zero
+D05,FP110,row 461 dated 2022-12-05: amount is zero
+D05,FP110,row 704 dated 2024-06-07: amount is zero
+D05,FP110,row 720 dated 2024-07-09: amount is zero
+D05,FP110,row 868 dated 2025-09-05: amount is zero
+D05,FP120,row 361 dated 2021-12-06: amount is zero
+D05,FP120,row 466 dated 2022-12-09: amount is zero
+D05,FP120,row 598 dated 2023-11-23: amount is zero
+D05,FP120,row 770 dated 2024-11-14: amount is zero
+D05,FP120,row 981 dated 2025-12-19: amount is zero
+D05,FP121,row 501 dated 2023-03-20: amount is zero
+D05,FP121,row 708 dated 2024-06-07: amount is zero
+D05,FP121,row 915 dated 2025-08-11: amount is zero
+D05,FP121,row 1582 dated 2026-10-15: amount is zero
+D05,FP126,row 1645 dated 2026-12-17: amount is zero
+D05,FP130,row 463 dated 2022-12-05: amount is zero
+D05,FP130,row 592 dated 2023-11-23: amount is zero
+D05,FP130,row 739 dated 2024-09-11: amount is zero
+D05,FP134,row 467 dated 2022-12-09: amount is zero
+D05,FP134,row 602 dated 2023-11-23: amount is zero
+D05,FP134,row 773 dated 2024-12-03: amount is zero
+D05,FP137,row 994 dated 2025-12-04: amount is zero
+D05,FP137,row 1640 dated 2026-12-16: amount is zero
+D05,FP140,row 555 dated 2023-06-16: amount is zero
+D05,FP140,row 572 dated missing: amount is zero
+D05,FP140,row 573 dated missing: amount is zero
+D05,FP140,row 574 dated 2023-09-15: amount is zero
+D05,FP140,row 878 dated 2025-05-14: amount is zero
+D05,FP140,row 990 dated 2025-12-02: amount is zero
+D05,FP142,row 489 dated 2023-02-14: amount is zero
+D05,FP142,row 643 dated 2024-01-19: amount is zero
+D05,FP142,row 788 dated 2024-12-03: amount is zero
+D05,FP142,row 997 dated 2025-12-04: amount is zero
+D05,FP144,row 419 dated 2022-07-12: amount is zero
+D05,FP144,row 509 dated 2023-04-03: amount is zero
+D05,FP144,row 682 dated 2024-06-18: amount is zero
+D05,FP144,row 762 dated 2024-12-03: amount is zero
+D05,FP146,row 356 dated missing: amount is zero
+D05,FP152,row 607 dated 2023-11-23: amount is zero
+D05,FP152,row 702 dated 2024-05-10: amount is zero
+D05,FP152,row 757 dated 2024-10-21: amount is zero
+D05,FP152,row 857 dated missing: amount is zero
+D05,FP154,row 1547 dated missing: amount is zero
+D05,FP155,row 1052 dated missing: amount is zero
+D05,FP159,row 1618 dated 2026-12-01: amount is zero
+D05,FP165,row 1110 dated missing: amount is zero
+D05,FP169,row 1609 dated missing: amount is zero
+D05,FP178,row 1112 dated missing: amount is zero
+D05,FP179,row 586 dated 2023-12-08: amount is zero
+D05,FP179,row 589 dated missing: amount is zero
+D05,FP179,row 829 dated missing: amount is zero
+D05,FP179,row 830 dated missing: amount is zero
+D05,FP179,row 834 dated 2025-06-16: amount is zero
+D05,FP179,row 1149 dated missing: amount is zero
+D05,FP179,row 1150 dated missing: amount is zero
+D05,FP180,row 736 dated 2024-07-26: amount is zero
+D05,FP180,row 783 dated 2024-12-03: amount is zero
+D05,FP180,row 880 dated 2025-07-30: amount is zero
+D05,FP180,row 964 dated 2025-11-04: amount is zero
+D05,FP181,row 435 dated 2022-09-30: amount is zero
+D05,FP186,row 1589 dated 2026-12-01: amount is zero
+D05,FP188,row 1606 dated 2026-11-18: amount is zero
+D05,FP196,row 1603 dated 2026-11-16: amount is zero
+D05,FP196,row 1604 dated 2026-11-16: amount is zero
+D05,FP204,row 1619 dated missing: amount is zero
+D05,FP204,row 1620 dated missing: amount is zero
+D05,FP222,row 1090 dated 2026-06-09: amount is zero
+D05,FP222,row 1637 dated missing: amount is zero
+D05,FP230,row 1009 dated 2026-02-10: amount is zero
+D05,FP235,row 1649 dated missing: amount is zero
+D05,FP239,row 1593 dated missing: amount is zero
+D05,FP239,row 1641 dated missing: amount is zero
+D05,FP239,row 1642 dated missing: amount is zero
+D05,FP241,row 1598 dated 2026-11-17: amount is zero
+D05,FP242,row 1065 dated 2026-05-18: amount is zero
+D05,FP253,row 1568 dated 2026-11-17: amount is zero
+D05,FP253,row 1569 dated 2026-11-17: amount is zero
+D05,FP254,row 1135 dated 2026-06-04: amount is zero
+D05,FP259,row 1648 dated missing: amount is zero
+D05,FP276,row 1539 dated 2026-09-05: amount is zero
+D05,SAP006,row 766 dated missing: amount is zero
+D05,SAP008,row 976 dated 2025-11-24: amount is zero
+D05,SAP020,row 1151 dated missing: amount is zero
+D05,SAP022,row 1584 dated 2026-12-01: amount is zero
+D05,SAP029,row 1570 dated missing: amount is zero
+D05,SAP046,row 1549 dated 2026-11-17: amount is zero
+D06,FP025,"payments of 83,041,446 EUR, but no GCF funding line in EUR"
+D06,FP086,"payments of 2,000,000 USD, but no GCF funding line in USD"
+D06,FP095,"payments of 34,000,000 USD, but no GCF funding line in USD"
+D06,FP140,"payments of 4,500,000 EUR, but no GCF funding line in EUR"
+D07,FP025,"row 44: 9,381,173 EUR at the recorded rate 0.92064 is 10,189,839 US dollars, the file gives 10,661,234"
+D07,FP025,"row 46: 43,996,656 EUR at the recorded rate 0.92064 is 47,789,208 US dollars, the file gives 50,000,000"
+D07,FP025,"row 134: 8,367,320 EUR at the recorded rate 0.92064 is 9,088,591 US dollars, the file gives 9,338,766"
+D07,FP025,"row 537: 21,296,296 EUR at the recorded rate 0.92064 is 23,132,056 US dollars, the file gives 23,000,000"
+D07,FP043,"row 37: 1,970,000 EUR at the recorded rate 0.92064 is 2,139,816 US dollars, the file gives 2,280,092"
+E03,FP293,Clarmondial has no accreditation date
+E03,FP296,Navis has no accreditation date
+E03,FP297,CC GSH has no accreditation date
+E03,FP301,SIM has no accreditation date
+E03,FP302,EcoEnterprises has no accreditation date
+E03,FP311,MINEPAT has no accreditation date
+E03,FP319,Enyorra has no accreditation date
+E03,FP327,eB Capital has no accreditation date
+E03,FP328,FiM has no accreditation date
+E03,SAP067,MoFNP_ZMB has no accreditation date
+R01,row 48,"no reference (Senegal, approved 2016-03-16)"
+R01,row 590,"no reference (Jordan, approved 2022-05-24)"
+R02,row 7,reference is 'PwC'
+R02,row 8,reference is 'PwC'
+R02,row 9,reference is 'PwC'
+R02,row 10,reference is 'PwC'
+R02,row 11,reference is 'PwC'
+R02,row 12,reference is 'PwC'
+R02,row 17,reference is 'PwC'
+R02,row 23,reference is 'PwC'
+R02,row 38,reference is 'PwC'
+R02,row 39,reference is 'PwC'
+R02,row 40,reference is 'PwC'
+R02,row 41,reference is 'PwC'
+R02,row 42,reference is 'PwC'
+R02,row 46,reference is 'PwC'
+R02,row 52,reference is 'PwC'
+R02,row 63,reference is 'PwC'
+R02,row 70,reference is 'PwC'
+R02,row 92,reference is 'PwC'
+R02,row 93,reference is 'PwC'
+R02,row 94,reference is 'PwC'
+R02,row 97,reference is 'PwC'
+R02,row 115,reference is 'PwC'
+R02,row 116,reference is 'PwC'
+R02,row 117,reference is 'PwC'
+R02,row 130,reference is 'PwC'
+R02,row 132,reference is 'ESS Gender Roster'
+R02,row 137,reference is 'PwC'
+R02,row 183,reference is 'PWC'
+R02,row 184,reference is 'PwC'
+R02,row 199,reference is 'PwC'
+R02,row 200,reference is 'ESS Gender roster'
+R02,row 207,reference is 'PwC'
+R02,row 243,reference is 'ESS Gender Roster'
+R02,row 247,reference is 'PwC'
+R02,row 248,reference is 'PwC'
+R02,row 250,reference is 'PwC'
+R02,row 256,reference is 'PwC'
+R02,row 257,reference is 'PwC'
+R02,row 296,reference is 'PwC'
+R02,row 413,reference is 'PwC'
+R02,row 414,reference is 'PwC'
+R02,row 452,reference is 'PwC'
+R02,row 458,reference is 'PwC'
+R02,row 461,reference is 'PwC'
+R02,row 509,reference is 'ESSG Pre-accreditation support (roster firms)'
+R02,row 522,reference is 'ESSG Pre-accreditation support (roster firms)'
+R03,ESS Gender Roster,reference is used by 2 rows
+R03,ESSG Pre-accreditation support (roster firms),reference is used by 2 rows
+R03,PwC,reference is used by 40 rows
+R04,row 20,approved date is written '# Sept #' (read as 2015-09-01)
+R04,row 21,approved date is written '# Sept #' (read as 2015-09-11)
+R04,row 57,approved date is written '# Sept #' (read as 2016-09-21)
+R04,row 58,approved date is written '# Sept #' (read as 2016-09-21)
+R04,row 59,approved date is written '# Sept #' (read as 2016-09-21)
+R04,row 60,approved date is written '# Sept #' (read as 2016-09-21)
+R04,row 119,approved date is written '# Sept #' (read as 2017-09-14)
+R04,row 120,approved date is written '# Sept #' (read as 2017-09-21)
+R04,row 121,approved date is written '# Sept #' (read as 2017-09-27)
+R04,row 122,approved date is written '# Sept #' (read as 2017-09-27)
+R04,row 123,approved date is written '# Sept #' (read as 2017-09-28)
+R04,row 206,approved date is written '# Sept #' (read as 2018-09-03)
+R04,row 207,approved date is written '# Sept #' (read as 2018-09-04)
+R04,row 208,approved date is written '# Sept #' (read as 2018-09-12)
+R04,row 269,approved date is written '# Sept #' (read as 2019-09-09)
+R04,row 270,approved date is written '# Sept #' (read as 2019-09-09)
+R04,row 271,approved date is written '# Sept #' (read as 2019-09-09)
+R04,row 272,approved date is written '# Sept #' (read as 2019-09-09)
+R04,row 389,approved date is written '# Sept #' (read as 2020-09-03)
+R04,row 390,approved date is written '# Sept #' (read as 2020-09-03)
+R04,row 391,approved date is written '# Sept #' (read as 2020-09-09)
+R04,row 392,approved date is written '# Sept #' (read as 2020-09-09)
+R04,row 393,approved date is written '# Sept #' (read as 2020-09-20)
+R04,row 394,approved date is written '# Sept #' (read as 2020-09-29)
+R04,row 488,approved date is written '# Sept #' (read as 2021-09-02)
+R04,row 489,approved date is written '# Sept #' (read as 2021-09-02)
+R04,row 490,approved date is written '# Sept #' (read as 2021-09-02)
+R04,row 491,approved date is written '# Sept #' (read as 2021-09-02)
+R04,row 492,approved date is written '# Sept #' (read as 2021-09-07)
+R04,row 609,approved date is written '# Sept #' (read as 2022-09-02)
+R04,row 610,approved date is written '# Sept #' (read as 2022-09-07)
+R04,row 611,approved date is written '# Sept #' (read as 2022-09-08)
+R04,row 612,approved date is written '# Sept #' (read as 2022-09-08)
+R04,row 613,approved date is written '# Sept #' (read as 2022-09-22)
+R04,row 614,approved date is written '# Sept #' (read as 2022-09-23)
+R04,row 615,approved date is written '# Sept #' (read as 2022-09-23)
+R04,row 713,approved date is written '# Sept #' (read as 2023-09-12)
+R04,row 714,approved date is written '# Sept #' (read as 2023-09-13)
+R04,row 715,approved date is written '# Sept #' (read as 2023-09-14)
+R04,row 716,approved date is written '# Sept #' (read as 2023-09-21)
+R04,row 717,approved date is written '# Sept #' (read as 2023-09-27)
+R04,row 907,approved date is written '# Sept #' (read as 2026-09-04)
+R04,row 908,approved date is written '# Sept #' (read as 2026-09-09)
+R04,row 909,approved date is written '# Sept #' (read as 2026-09-14)
+R04,row 910,approved date is written '# Sept #' (read as 2026-09-16)
+R04,row 911,approved date is written '# Sept #' (read as 2026-09-30)
+R05,row 387,"no activity type (status Completed, approved 2020-08-07)"
+R05,row 389,"no activity type (status Completed, approved 2020-09-03)"
+R05,row 390,"no activity type (status Completed, approved 2020-09-03)"
+R05,row 393,"no activity type (status Completed, approved 2020-09-20)"
+R05,row 395,"no activity type (status Completed, approved 2020-10-12)"
+R05,row 397,"no activity type (status Completed, approved 2020-10-30)"
+R05,row 398,"no activity type (status Completed, approved 2020-10-30)"
+R05,row 399,"no activity type (status Completed, approved 2020-10-30)"
+R05,row 401,"no activity type (status Completed, approved 2020-11-13)"
+R05,row 402,"no activity type (status Completed, approved 2020-11-13)"
+R05,row 403,"no activity type (status Completed, approved 2020-11-13)"
+R05,row 404,"no activity type (status Completed, approved 2020-11-13)"
+R05,row 409,"no activity type (status Completed, approved 2020-11-27)"
+R05,row 410,"no activity type (status Completed, approved 2020-11-27)"
+R05,row 411,"no activity type (status Completed, approved 2020-11-27)"
+R05,row 412,"no activity type (status Completed, approved 2020-11-27)"
+R05,row 416,"no activity type (status Completed, approved 2020-12-03)"
+R05,row 417,"no activity type (status Completed, approved 2020-12-03)"
+R05,row 418,"no activity type (status Completed, approved 2020-12-03)"
+R05,row 419,"no activity type (status Completed, approved 2020-12-03)"
+R05,row 421,"no activity type (status Completed, approved 2020-12-15)"
+R05,row 422,"no activity type (status Completed, approved 2020-12-15)"
+R05,row 423,"no activity type (status Completed, approved 2020-12-15)"
+R05,row 424,"no activity type (status Completed, approved 2020-12-15)"
+R05,row 426,"no activity type (status Completed, approved 2020-12-21)"
+R05,row 427,"no activity type (status Completed, approved 2020-12-21)"
+R05,row 428,"no activity type (status Completed, approved 2020-12-21)"
+R05,row 429,"no activity type (status Completed, approved 2020-12-21)"
+R05,row 430,"no activity type (status Completed, approved 2020-12-28)"
+R05,row 435,"no activity type (status Completed, approved 2020-12-29)"
+R05,row 436,"no activity type (status Completed, approved 2020-12-29)"
+R05,row 437,"no activity type (status Completed, approved 2020-12-29)"
+R05,row 438,"no activity type (status Completed, approved 2020-12-29)"
+R05,row 439,"no activity type (status Disbursed, approved 2020-12-29)"
+R05,row 440,"no activity type (status Completed, approved 2020-12-29)"
+R05,row 441,"no activity type (status Completed, approved 2020-12-30)"
+R05,row 442,"no activity type (status Disbursed, approved 2020-12-30)"
+R05,row 443,"no activity type (status Completed, approved 2020-12-30)"
+R05,row 444,"no activity type (status Completed, approved 2020-12-30)"
+R05,row 446,"no activity type (status Completed, approved 2020-12-31)"
+R05,row 447,"no activity type (status Completed, approved 2020-12-31)"
+R05,row 448,"no activity type (status Cancelled, approved 2020-12-31)"
+R05,row 449,"no activity type (status Disbursed, approved 2021-01-12)"
+R05,row 453,"no activity type (status Completed, approved 2021-01-28)"
+R05,row 454,"no activity type (status Completed, approved 2021-01-28)"
+R05,row 455,"no activity type (status Disbursed, approved 2021-01-28)"
+R05,row 456,"no activity type (status Completed, approved 2021-01-28)"
+R05,row 457,"no activity type (status Completed, approved 2021-01-28)"
+R05,row 459,"no activity type (status Completed, approved 2021-01-29)"
+R05,row 464,"no activity type (status Completed, approved 2021-03-17)"
+R05,row 465,"no activity type (status Completed, approved 2021-03-17)"
+R05,row 467,"no activity type (status Completed, approved 2021-04-22)"
+R05,row 469,"no activity type (status Completed, approved 2021-05-12)"
+R05,row 471,"no activity type (status Completed, approved 2021-05-21)"
+R05,row 472,"no activity type (status Completed, approved 2021-05-21)"
+R05,row 475,"no activity type (status Completed, approved 2021-06-22)"
+R05,row 476,"no activity type (status Completed, approved 2021-06-22)"
+R05,row 477,"no activity type (status Completed, approved 2021-06-29)"
+R05,row 478,"no activity type (status Completed, approved 2021-06-29)"
+R05,row 479,"no activity type (status Completed, approved 2021-06-29)"
+R05,row 480,"no activity type (status Disbursed, approved 2021-06-29)"
+R05,row 481,"no activity type (status Completed, approved 2021-07-15)"
+R05,row 482,"no activity type (status Completed, approved 2021-07-16)"
+R05,row 485,"no activity type (status Completed, approved 2021-07-29)"
+R05,row 488,"no activity type (status Completed, approved 2021-09-02)"
+R05,row 489,"no activity type (status Completed, approved 2021-09-02)"
+R05,row 490,"no activity type (status Completed, approved 2021-09-02)"
+R05,row 491,"no activity type (status Cancelled, approved 2021-09-02)"
+R05,row 492,"no activity type (status Disbursed, approved 2021-09-07)"
+R05,row 495,"no activity type (status Disbursed, approved 2021-10-22)"
+R05,row 496,"no activity type (status Disbursed, approved 2021-10-25)"
+R05,row 498,"no activity type (status Completed, approved 2021-11-02)"
+R05,row 502,"no activity type (status Completed, approved 2021-11-10)"
+R05,row 504,"no activity type (status Completed, approved 2021-11-12)"
+R05,row 506,"no activity type (status Completed, approved 2021-11-22)"
+R05,row 507,"no activity type (status Completed, approved 2021-11-22)"
+R05,row 508,"no activity type (status Disbursed, approved 2021-11-22)"
+R05,row 510,"no activity type (status Completed, approved 2021-12-01)"
+R05,row 511,"no activity type (status Disbursed, approved 2021-12-03)"
+R05,row 513,"no activity type (status Completed, approved 2021-12-03)"
+R05,row 516,"no activity type (status Completed, approved 2021-12-11)"
+R05,row 517,"no activity type (status Completed, approved 2021-12-11)"
+R05,row 518,"no activity type (status Completed, approved 2021-12-11)"
+R05,row 519,"no activity type (status Completed, approved 2021-12-15)"
+R05,row 520,"no activity type (status Cancelled, approved 2021-12-15)"
+R05,row 521,"no activity type (status Completed, approved 2021-12-15)"
+R05,row 523,"no activity type (status Completed, approved 2021-12-23)"
+R05,row 524,"no activity type (status Completed, approved 2021-12-23)"
+R05,row 525,"no activity type (status Completed, approved 2021-12-29)"
+R05,row 526,"no activity type (status Disbursed, approved 2021-12-29)"
+R05,row 527,"no activity type (status Completed, approved 2021-12-29)"
+R05,row 528,"no activity type (status Disbursed, approved 2021-12-30)"
+R05,row 529,"no activity type (status Disbursed, approved 2021-12-30)"
+R05,row 530,"no activity type (status Completed, approved 2021-12-30)"
+R05,row 531,"no activity type (status Disbursed, approved 2021-12-30)"
+R05,row 532,"no activity type (status Disbursed, approved 2021-12-30)"
+R05,row 533,"no activity type (status Disbursed, approved 2021-12-30)"
+R05,row 534,"no activity type (status Completed, approved 2021-12-30)"
+R05,row 535,"no activity type (status Completed, approved 2021-12-30)"
+R05,row 536,"no activity type (status Completed, approved 2021-12-30)"
+R05,row 537,"no activity type (status Completed, approved 2021-12-30)"
+R05,row 538,"no activity type (status Disbursed, approved 2021-12-30)"
+R05,row 539,"no activity type (status Disbursed, approved 2021-12-30)"
+R05,row 540,"no activity type (status Disbursed, approved 2021-12-30)"
+R05,row 541,"no activity type (status Completed, approved 2021-12-31)"
+R05,row 542,"no activity type (status Disbursed, approved 2021-12-31)"
+R05,row 543,"no activity type (status Disbursed, approved 2021-12-31)"
+R05,row 544,"no activity type (status Disbursed, approved 2021-12-31)"
+R05,row 545,"no activity type (status Disbursed, approved 2021-12-31)"
+R05,row 546,"no activity type (status Disbursed, approved 2021-12-31)"
+R05,row 547,"no activity type (status Completed, approved 2021-12-31)"
+R05,row 548,"no activity type (status Disbursed, approved 2021-12-31)"
+R05,row 549,"no activity type (status Disbursed, approved 2021-12-31)"
+R05,row 550,"no activity type (status Disbursed, approved 2021-12-31)"
+R05,row 551,"no activity type (status Completed, approved 2021-12-31)"
+R05,row 552,"no activity type (status Completed, approved 2021-12-31)"
+R05,row 553,"no activity type (status In Legal Processing, approved 2021-12-31)"
+R05,row 554,"no activity type (status Completed, approved 2021-12-31)"
+R05,row 555,"no activity type (status Disbursed, approved 2022-01-01)"
+R05,row 556,"no activity type (status Disbursed, approved 2022-01-01)"
+R05,row 559,"no activity type (status Cancelled, approved 2022-01-28)"
+R05,row 560,"no activity type (status Disbursed, approved 2022-02-11)"
+R05,row 561,"no activity type (status Completed, approved 2022-02-24)"
+R05,row 562,"no activity type (status Completed, approved 2022-02-25)"
+R05,row 563,"no activity type (status Disbursed, approved 2022-02-25)"
+R05,row 564,"no activity type (status Disbursed, approved 2022-02-25)"
+R05,row 565,"no activity type (status Disbursed, approved 2022-02-25)"
+R05,row 566,"no activity type (status Disbursed, approved 2022-02-26)"
+R05,row 567,"no activity type (status Completed, approved 2022-02-26)"
+R05,row 569,"no activity type (status Completed, approved 2022-02-26)"
+R05,row 570,"no activity type (status Completed, approved 2022-02-26)"
+R05,row 571,"no activity type (status Disbursed, approved 2022-02-26)"
+R05,row 572,"no activity type (status Disbursed, approved 2022-02-28)"
+R05,row 573,"no activity type (status Disbursed, approved 2022-02-28)"
+R05,row 574,"no activity type (status Completed, approved 2022-02-28)"
+R05,row 575,"no activity type (status Completed, approved 2022-02-28)"
+R05,row 576,"no activity type (status Completed, approved 2022-02-28)"
+R05,row 577,"no activity type (status Completed, approved 2022-02-28)"
+R05,row 578,"no activity type (status Completed, approved 2022-02-28)"
+R05,row 579,"no activity type (status Completed, approved 2022-02-28)"
+R05,row 580,"no activity type (status Completed, approved 2022-02-28)"
+R05,row 583,"no activity type (status Completed, approved 2022-03-30)"
+R05,row 584,"no activity type (status Disbursed, approved 2022-04-06)"
+R05,row 585,"no activity type (status Completed, approved 2022-04-06)"
+R05,row 586,"no activity type (status Disbursed, approved 2022-04-20)"
+R05,row 587,"no activity type (status Disbursed, approved 2022-04-20)"
+R05,row 589,"no activity type (status Disbursed, approved 2022-05-02)"
+R05,row 592,"no activity type (status Completed, approved 2022-07-04)"
+R05,row 593,"no activity type (status Completed, approved 2022-07-04)"
+R05,row 596,"no activity type (status Completed, approved 2022-07-07)"
+R05,row 597,"no activity type (status Completed, approved 2022-07-07)"
+R05,row 598,"no activity type (status In Legal Processing, approved 2022-07-13)"
+R05,row 599,"no activity type (status Completed, approved 2022-07-15)"
+R05,row 600,"no activity type (status Completed, approved 2022-07-19)"
+R05,row 601,"no activity type (status Disbursed, approved 2022-07-29)"
+R05,row 603,"no activity type (status Disbursed, approved 2022-08-04)"
+R05,row 604,"no activity type (status In Legal Processing, approved 2022-08-11)"
+R05,row 605,"no activity type (status Disbursed, approved 2022-08-11)"
+R05,row 606,"no activity type (status Disbursed, approved 2022-08-18)"
+R05,row 607,"no activity type (status Disbursed, approved 2022-08-19)"
+R05,row 608,"no activity type (status Disbursed, approved 2022-08-25)"
+R05,row 609,"no activity type (status Disbursed, approved 2022-09-02)"
+R05,row 610,"no activity type (status Completed, approved 2022-09-07)"
+R05,row 612,"no activity type (status Disbursed, approved 2022-09-08)"
+R05,row 615,"no activity type (status Completed, approved 2022-09-23)"
+R05,row 617,"no activity type (status Disbursed, approved 2022-10-07)"
+R05,row 618,"no activity type (status Disbursed, approved 2022-10-17)"
+R05,row 619,"no activity type (status Disbursed, approved 2022-10-20)"
+R05,row 621,"no activity type (status Disbursed, approved 2022-11-04)"
+R05,row 623,"no activity type (status Disbursed, approved 2022-11-09)"
+R05,row 624,"no activity type (status Disbursed, approved 2022-11-09)"
+R05,row 625,"no activity type (status Disbursed, approved 2022-11-14)"
+R05,row 628,"no activity type (status Completed, approved 2022-11-22)"
+R05,row 629,"no activity type (status Disbursed, approved 2022-11-25)"
+R05,row 630,"no activity type (status Disbursed, approved 2022-11-25)"
+R05,row 631,"no activity type (status Cancelled, approved 2022-11-25)"
+R05,row 633,"no activity type (status Disbursed, approved 2022-11-28)"
+R05,row 634,"no activity type (status Disbursed, approved 2022-11-30)"
+R05,row 637,"no activity type (status Disbursed, approved 2022-12-02)"
+R05,row 638,"no activity type (status Disbursed, approved 2022-12-02)"
+R05,row 640,"no activity type (status Completed, approved 2022-12-11)"
+R05,row 641,"no activity type (status Completed, approved 2022-12-13)"
+R05,row 642,"no activity type (status Completed, approved 2022-12-16)"
+R05,row 643,"no activity type (status In Legal Processing, approved 2022-12-20)"
+R05,row 644,"no activity type (status Disbursed, approved 2022-12-21)"
+R05,row 649,"no activity type (status Disbursed, approved 2022-12-29)"
+R05,row 650,"no activity type (status Disbursed, approved 2023-01-11)"
+R05,row 651,"no activity type (status Disbursed, approved 2023-01-12)"
+R05,row 652,"no activity type (status Disbursed, approved 2023-01-18)"
+R05,row 655,"no activity type (status Disbursed, approved 2023-01-30)"
+R05,row 656,"no activity type (status Disbursed, approved 2023-02-03)"
+R05,row 657,"no activity type (status Disbursed, approved 2023-02-07)"
+R05,row 658,"no activity type (status Disbursed, approved 2023-02-07)"
+R05,row 661,"no activity type (status Completed, approved 2023-02-16)"
+R05,row 662,"no activity type (status Disbursed, approved 2023-02-16)"
+R05,row 664,"no activity type (status Disbursed, approved 2023-02-16)"
+R05,row 665,"no activity type (status Disbursed, approved 2023-02-17)"
+R05,row 667,"no activity type (status Disbursed, approved 2023-02-25)"
+R05,row 668,"no activity type (status Completed, approved 2023-03-01)"
+R05,row 669,"no activity type (status Disbursed, approved 2023-03-01)"
+R05,row 670,"no activity type (status Disbursed, approved 2023-03-01)"
+R05,row 671,"no activity type (status In Legal Processing, approved 2023-03-02)"
+R05,row 672,"no activity type (status Completed, approved 2023-03-02)"
+R05,row 673,"no activity type (status Disbursed, approved 2023-03-07)"
+R05,row 674,"no activity type (status Disbursed, approved 2023-03-10)"
+R05,row 675,"no activity type (status Disbursed, approved 2023-03-10)"
+R05,row 676,"no activity type (status In Legal Processing, approved 2023-03-14)"
+R05,row 678,"no activity type (status Disbursed, approved 2023-03-16)"
+R05,row 680,"no activity type (status In Legal Processing, approved 2023-03-21)"
+R05,row 681,"no activity type (status Disbursed, approved 2023-03-22)"
+R05,row 682,"no activity type (status Disbursed, approved 2023-03-23)"
+R05,row 683,"no activity type (status Disbursed, approved 2023-03-24)"
+R05,row 685,"no activity type (status Disbursed, approved 2023-03-26)"
+R05,row 686,"no activity type (status Disbursed, approved 2023-03-28)"
+R05,row 687,"no activity type (status Disbursed, approved 2023-03-28)"
+R05,row 688,"no activity type (status Disbursed, approved 2023-03-29)"
+R05,row 689,"no activity type (status Disbursed, approved 2023-03-29)"
+R05,row 692,"no activity type (status In Legal Processing, approved 2023-03-31)"
+R05,row 696,"no activity type (status Cancelled, approved 2023-04-30)"
+R05,row 701,"no activity type (status Disbursed, approved 2023-06-23)"
+R05,row 702,"no activity type (status Completed, approved 2023-06-26)"
+R05,row 703,"no activity type (status Completed, approved 2023-06-26)"
+R05,row 704,"no activity type (status Disbursed, approved 2023-07-02)"
+R05,row 709,"no activity type (status Disbursed, approved 2023-07-27)"
+R05,row 712,"no activity type (status Disbursed, approved 2023-08-21)"
+R05,row 713,"no activity type (status Disbursed, approved 2023-09-12)"
+R05,row 721,"no activity type (status Disbursed, approved 2023-11-14)"
+R05,row 723,"no activity type (status Disbursed, approved 2023-11-25)"
+R05,row 724,"no activity type (status Disbursed, approved 2023-11-28)"
+R05,row 726,"no activity type (status Disbursed, approved 2023-11-29)"
+R05,row 728,"no activity type (status Disbursed, approved 2023-12-01)"
+R05,row 730,"no activity type (status Disbursed, approved 2023-12-13)"
+R05,row 731,"no activity type (status Disbursed, approved 2023-12-13)"
+R05,row 733,"no activity type (status Completed, approved 2024-01-11)"
+R05,row 738,"no activity type (status Disbursed, approved 2024-02-09)"
+R05,row 741,"no activity type (status In Legal Processing, approved 2024-02-14)"
+R05,row 743,"no activity type (status Completed, approved 2024-02-16)"
+R05,row 744,"no activity type (status Disbursed, approved 2024-02-19)"
+R05,row 745,"no activity type (status Disbursed, approved 2024-02-20)"
+R05,row 747,"no activity type (status Disbursed, approved 2024-02-20)"
+R05,row 748,"no activity type (status Disbursed, approved 2024-02-21)"
+R05,row 753,"no activity type (status Disbursed, approved 2024-02-28)"
+R05,row 755,"no activity type (status Disbursed, approved 2024-02-29)"
+R05,row 756,"no activity type (status Disbursed, approved 2024-02-29)"
+R05,row 757,"no activity type (status Disbursed, approved 2024-02-29)"
+R05,row 758,"no activity type (status Disbursed, approved 2024-02-29)"
+R05,row 759,"no activity type (status Completed, approved 2024-02-29)"
+R05,row 761,"no activity type (status Disbursed, approved 2024-03-03)"
+R05,row 762,"no activity type (status Disbursed, approved 2024-03-08)"
+R05,row 763,"no activity type (status Disbursed, approved 2024-03-12)"
+R05,row 767,"no activity type (status Disbursed, approved 2024-03-18)"
+R05,row 768,"no activity type (status Disbursed, approved 2024-03-18)"
+R05,row 769,"no activity type (status In Legal Processing, approved 2024-03-21)"
+R05,row 770,"no activity type (status Disbursed, approved 2024-03-21)"
+R05,row 771,"no activity type (status Completed, approved 2024-03-21)"
+R05,row 772,"no activity type (status Disbursed, approved 2024-03-22)"
+R05,row 773,"no activity type (status Disbursed, approved 2024-03-24)"
+R05,row 774,"no activity type (status Disbursed, approved 2024-03-25)"
+R05,row 775,"no activity type (status Disbursed, approved 2024-03-25)"
+R05,row 778,"no activity type (status Disbursed, approved 2024-03-25)"
+R05,row 781,"no activity type (status Disbursed, approved 2024-03-27)"
+R05,row 784,"no activity type (status Cancelled, approved 2024-03-27)"
+R05,row 794,"no activity type (status Disbursed, approved 2024-03-29)"
+R05,row 797,"no activity type (status Legal Agreement Effective, approved 2024-05-08)"
+R05,row 803,"no activity type (status Disbursed, approved 2024-10-25)"
+R05,row 805,"no activity type (status Disbursed, approved 2024-12-01)"
+R05,row 807,"no activity type (status Disbursed, approved 2025-01-06)"
+R05,row 810,"no activity type (status Disbursed, approved 2025-01-20)"
+R05,row 812,"no activity type (status Disbursed, approved 2025-02-18)"
+R05,row 813,"no activity type (status Disbursed, approved 2025-02-19)"
+R05,row 816,"no activity type (status Disbursed, approved 2025-02-21)"
+R05,row 819,"no activity type (status Disbursed, approved 2025-03-12)"
+R05,row 821,"no activity type (status Disbursed, approved 2025-03-13)"
+R05,row 822,"no activity type (status Disbursed, approved 2025-03-17)"
+R05,row 823,"no activity type (status Disbursed, approved 2025-03-19)"
+R05,row 824,"no activity type (status Disbursed, approved 2025-03-19)"
+R05,row 825,"no activity type (status Disbursed, approved 2025-03-19)"
+R05,row 828,"no activity type (status Disbursed, approved 2025-03-25)"
+R05,row 829,"no activity type (status Disbursed, approved 2025-03-26)"
+R05,row 833,"no activity type (status Disbursed, approved 2025-04-03)"
+R05,row 834,"no activity type (status Disbursed, approved 2025-04-07)"
+R05,row 835,"no activity type (status Disbursed, approved 2025-04-07)"
+R05,row 837,"no activity type (status Disbursed, approved 2025-04-08)"
+R05,row 839,"no activity type (status Disbursed, approved 2025-04-09)"
+R05,row 840,"no activity type (status Disbursed, approved 2025-04-11)"
+R05,row 842,"no activity type (status Disbursed, approved 2025-04-15)"
+R05,row 878,"no activity type (status Approved, approved 2025-10-27)"
+R05,row 879,"no activity type (status Disbursed, approved 2025-11-04)"
+R05,row 880,"no activity type (status Approved, approved 2025-11-07)"
+R05,row 881,"no activity type (status Approved, approved 2025-11-26)"
+R05,row 882,"no activity type (status Approved, approved 2025-11-28)"
+R05,row 883,"no activity type (status Disbursed, approved 2026-03-26)"
+R05,row 884,"no activity type (status Disbursed, approved 2026-04-12)"
+R05,row 885,"no activity type (status Disbursed, approved 2026-04-16)"
+R05,row 886,"no activity type (status Approved, approved 2026-05-15)"
+R05,row 887,"no activity type (status Disbursed, approved 2026-05-21)"
+R05,row 888,"no activity type (status Disbursed, approved 2026-05-28)"
+R05,row 889,"no activity type (status Disbursed, approved 2026-06-03)"
+R05,row 890,"no activity type (status Disbursed, approved 2026-06-09)"
+R05,row 891,"no activity type (status Disbursed, approved 2026-06-11)"
+R05,row 892,"no activity type (status Disbursed, approved 2026-06-17)"
+R05,row 893,"no activity type (status Disbursed, approved 2026-06-18)"
+R05,row 896,"no activity type (status Approved, approved 2026-06-26)"
+R05,row 897,"no activity type (status Approved, approved 2026-06-26)"
+R05,row 898,"no activity type (status Approved, approved 2026-07-15)"
+R05,row 899,"no activity type (status Approved, approved 2026-07-23)"
+R05,row 900,"no activity type (status Disbursed, approved 2026-07-24)"
+R05,row 901,"no activity type (status Approved, approved 2026-08-03)"
+R05,row 903,"no activity type (status Approved, approved 2026-08-05)"
+R05,row 904,"no activity type (status Disbursed, approved 2026-08-26)"
+R05,row 905,"no activity type (status Approved, approved 2026-08-28)"
+R05,row 906,"no activity type (status Approved, approved 2026-08-28)"
+R05,row 907,"no activity type (status Approved, approved 2026-09-04)"
+R05,row 908,"no activity type (status Approved, approved 2026-09-09)"
+R05,row 909,"no activity type (status Disbursed, approved 2026-09-14)"
+R05,row 910,"no activity type (status Approved, approved 2026-09-16)"
+R05,row 911,"no activity type (status Disbursed, approved 2026-09-30)"
+R05,row 912,"no activity type (status Disbursed, approved 2026-10-02)"
+R05,row 913,"no activity type (status Approved, approved 2026-10-02)"
+R05,row 914,"no activity type (status Approved, approved 2026-10-08)"
+R05,row 915,"no activity type (status Disbursed, approved 2026-10-15)"
+R05,row 916,"no activity type (status Approved, approved 2026-10-19)"
+R05,row 917,"no activity type (status Approved, approved 2026-10-19)"
+R05,row 918,"no activity type (status Disbursed, approved 2026-10-20)"
+R05,row 919,"no activity type (status Disbursed, approved 2026-10-21)"
+R05,row 920,"no activity type (status Disbursed, approved 2026-10-22)"
+R05,row 921,"no activity type (status Approved, approved 2026-10-26)"
+R05,row 922,"no activity type (status Approved, approved 2026-10-26)"
+R05,row 923,"no activity type (status Approved, approved 2026-10-26)"
+R05,row 924,"no activity type (status Disbursed, approved 2026-10-26)"
+R05,row 925,"no activity type (status Approved, approved 2026-11-03)"
+R05,row 926,"no activity type (status Approved, approved 2026-11-04)"
+R05,row 927,"no activity type (status Approved, approved 2026-11-05)"
+R05,row 928,"no activity type (status Approved, approved 2026-11-06)"
+R05,row 929,"no activity type (status Approved, approved 2026-11-10)"
+R05,row 930,"no activity type (status Disbursed, approved 2026-11-25)"
+R05,row 932,"no activity type (status Approved, approved 2026-11-26)"
+R05,row 933,"no activity type (status Approved, approved 2026-11-27)"
+R05,row 934,"no activity type (status Approved, approved 2026-12-14)"
+R05,row 935,"no activity type (status Approved, approved 2026-12-14)"
+R05,row 936,"no activity type (status Approved, approved 2026-12-15)"
+R05,row 937,"no activity type (status Approved, approved 2026-12-16)"
+R05,row 938,"no activity type (status Approved, approved 2026-12-16)"
+R05,row 939,"no activity type (status Approved, approved 2026-12-23)"
+R06,row 20,"no delivery partner (status Cancelled, approved 2015-09-01)"
+R06,row 22,"no delivery partner (status Completed, approved 2015-10-01)"
+R06,row 26,"no delivery partner (status Disbursed, approved 2015-10-28)"
+R06,row 35,"no delivery partner (status Cancelled, approved 2015-12-29)"
+R06,row 68,"no delivery partner (status Completed, approved 2016-11-17)"
+R06,row 73,"no delivery partner (status Cancelled, approved 2017-02-17)"
+R06,row 74,"no delivery partner (status Completed, approved 2017-02-17)"
+R06,row 75,"no delivery partner (status Completed, approved 2017-02-21)"
+R06,row 78,"no delivery partner (status Completed, approved 2017-03-01)"
+R06,row 79,"no delivery partner (status Completed, approved 2017-03-03)"
+R06,row 106,"no delivery partner (status Completed, approved 2017-06-16)"
+R06,row 118,"no delivery partner (status Completed, approved 2017-08-31)"
+R06,row 138,"no delivery partner (status Completed, approved 2017-12-15)"
+R06,row 188,"no delivery partner (status Disbursed, approved 2018-05-06)"
+R06,row 222,"no delivery partner (status Completed, approved 2018-12-17)"
+R06,row 261,"no delivery partner (status Disbursed, approved 2019-05-29)"
+R06,row 270,"no delivery partner (status Disbursed, approved 2019-09-09)"
+R06,row 275,"no delivery partner (status Disbursed, approved 2019-10-04)"
+R06,row 308,"no delivery partner (status Disbursed, approved 2019-12-06)"
+R06,row 322,"no delivery partner (status Completed, approved 2019-12-18)"
+R06,row 331,"no delivery partner (status Completed, approved 2019-12-24)"
+R06,row 349,"no delivery partner (status Disbursed, approved 2019-12-29)"
+R06,row 350,"no delivery partner (status Disbursed, approved 2019-12-29)"
+R06,row 351,"no delivery partner (status Disbursed, approved 2019-12-30)"
+R06,row 352,"no delivery partner (status Completed, approved 2019-12-30)"
+R06,row 382,"no delivery partner (status Completed, approved 2020-06-24)"
+R06,row 386,"no delivery partner (status Completed, approved 2020-08-07)"
+R06,row 395,"no delivery partner (status Completed, approved 2020-10-12)"
+R06,row 432,"no delivery partner (status Completed, approved 2020-12-29)"
+R06,row 482,"no delivery partner (status Completed, approved 2021-07-16)"
+R06,row 489,"no delivery partner (status Completed, approved 2021-09-02)"
+R06,row 518,"no delivery partner (status Completed, approved 2021-12-11)"
+R06,row 520,"no delivery partner (status Cancelled, approved 2021-12-15)"
+R06,row 573,"no delivery partner (status Disbursed, approved 2022-02-28)"
+R06,row 576,"no delivery partner (status Completed, approved 2022-02-28)"
+R06,row 580,"no delivery partner (status Completed, approved 2022-02-28)"
+R06,row 604,"no delivery partner (status In Legal Processing, approved 2022-08-11)"
+R06,row 611,"no delivery partner (status Disbursed, approved 2022-09-08)"
+R06,row 624,"no delivery partner (status Disbursed, approved 2022-11-09)"
+R06,row 627,"no delivery partner (status Disbursed, approved 2022-11-22)"
+R06,row 651,"no delivery partner (status Disbursed, approved 2023-01-12)"
+R06,row 653,"no delivery partner (status Legal Agreement Effective, approved 2023-01-19)"
+R06,row 677,"no delivery partner (status Disbursed, approved 2023-03-16)"
+R06,row 724,"no delivery partner (status Disbursed, approved 2023-11-28)"
+R06,row 751,"no delivery partner (status Disbursed, approved 2024-02-28)"
+R06,row 780,"no delivery partner (status In Legal Processing, approved 2024-03-26)"
+R06,row 794,"no delivery partner (status Disbursed, approved 2024-03-29)"
+R06,row 797,"no delivery partner (status Legal Agreement Effective, approved 2024-05-08)"
+R06,row 809,"no delivery partner (status Disbursed, approved 2025-01-17)"
+R06,row 813,"no delivery partner (status Disbursed, approved 2025-02-19)"
+R06,row 821,"no delivery partner (status Disbursed, approved 2025-03-13)"
+R06,row 835,"no delivery partner (status Disbursed, approved 2025-04-07)"
+R06,row 856,"no delivery partner (status Disbursed, approved 2025-04-18)"
+R06,row 875,"no delivery partner (status Disbursed, approved 2025-05-30)"
+R06,row 878,"no delivery partner (status Approved, approved 2025-10-27)"
+R06,row 879,"no delivery partner (status Disbursed, approved 2025-11-04)"
+R06,row 881,"no delivery partner (status Approved, approved 2025-11-26)"
+R06,row 882,"no delivery partner (status Approved, approved 2025-11-28)"
+R06,row 883,"no delivery partner (status Disbursed, approved 2026-03-26)"
+R06,row 884,"no delivery partner (status Disbursed, approved 2026-04-12)"
+R06,row 885,"no delivery partner (status Disbursed, approved 2026-04-16)"
+R06,row 886,"no delivery partner (status Approved, approved 2026-05-15)"
+R06,row 888,"no delivery partner (status Disbursed, approved 2026-05-28)"
+R06,row 889,"no delivery partner (status Disbursed, approved 2026-06-03)"
+R06,row 890,"no delivery partner (status Disbursed, approved 2026-06-09)"
+R06,row 897,"no delivery partner (status Approved, approved 2026-06-26)"
+R06,row 898,"no delivery partner (status Approved, approved 2026-07-15)"
+R06,row 900,"no delivery partner (status Disbursed, approved 2026-07-24)"
+R06,row 901,"no delivery partner (status Approved, approved 2026-08-03)"
+R06,row 903,"no delivery partner (status Approved, approved 2026-08-05)"
+R06,row 905,"no delivery partner (status Approved, approved 2026-08-28)"
+R06,row 906,"no delivery partner (status Approved, approved 2026-08-28)"
+R06,row 907,"no delivery partner (status Approved, approved 2026-09-04)"
+R06,row 908,"no delivery partner (status Approved, approved 2026-09-09)"
+R06,row 909,"no delivery partner (status Disbursed, approved 2026-09-14)"
+R06,row 910,"no delivery partner (status Approved, approved 2026-09-16)"
+R06,row 911,"no delivery partner (status Disbursed, approved 2026-09-30)"
+R06,row 913,"no delivery partner (status Approved, approved 2026-10-02)"
+R06,row 915,"no delivery partner (status Disbursed, approved 2026-10-15)"
+R06,row 916,"no delivery partner (status Approved, approved 2026-10-19)"
+R06,row 917,"no delivery partner (status Approved, approved 2026-10-19)"
+R06,row 921,"no delivery partner (status Approved, approved 2026-10-26)"
+R06,row 922,"no delivery partner (status Approved, approved 2026-10-26)"
+R06,row 926,"no delivery partner (status Approved, approved 2026-11-04)"
+R06,row 928,"no delivery partner (status Approved, approved 2026-11-06)"
+R06,row 931,"no delivery partner (status Approved, approved 2026-11-25)"
+R06,row 935,"no delivery partner (status Approved, approved 2026-12-14)"
+R06,row 937,"no delivery partner (status Approved, approved 2026-12-16)"
+R06,row 938,"no delivery partner (status Approved, approved 2026-12-16)"
+R07,row 593,"region is 'LAC, LAC' (1 country name(s) in the row)"
+R07,row 628,"region is 'APAC, AP' (1 country name(s) in the row)"
+R07,row 631,"region is 'APAC, AP' (1 country name(s) in the row)"
+R07,row 649,"region is 'APAC, AP' (1 country name(s) in the row)"
+R07,row 652,"region is 'LAC, LAC' (1 country name(s) in the row)"
+R07,row 653,"region is 'APAC, AP' (1 country name(s) in the row)"
+R07,row 673,"region is 'LAC, LAC' (1 country name(s) in the row)"
+R07,row 677,"region is 'APAC, AP' (1 country name(s) in the row)"
+R07,row 702,"region is 'APAC, AP' (1 country name(s) in the row)"
+R07,row 703,"region is 'AFR, AF' (1 country name(s) in the row)"
+R07,row 707,"region is 'AFR, AF' (1 country name(s) in the row)"
+R07,row 719,"region is 'APAC, AP' (1 country name(s) in the row)"
+R07,row 720,"region is 'APAC, AP' (1 country name(s) in the row)"
+R07,row 740,"region is 'APAC, AP' (1 country name(s) in the row)"
+R07,row 761,"region is 'LAC, LAC' (1 country name(s) in the row)"
+R08,row 8,"identical to another row: PwC, Colombia, 2015-06-26, 37,000"
+R08,row 10,"identical to another row: PwC, Colombia, 2015-06-26, 37,000"
+R08,row 11,"identical to another row: PwC, Honduras, 2015-06-26, 37,000"
+R08,row 12,"identical to another row: PwC, Honduras, 2015-06-26, 37,000"
+R08,row 39,"identical to another row: PwC, Micronesia (Federated States of), 2016-01-18, 37,000"
+R08,row 40,"identical to another row: PwC, Micronesia (Federated States of), 2016-01-18, 37,000"
+R09,row 677,'New Caledonia' is not in the country list
+N01,BDE_Ecuador,"size lists more than one value: 'Medium, Small'"
+N01,CARE USA,no size
+N01,CI,"size lists more than one value: 'Medium, Small'"
+N01,DOE_ATG,"size lists more than one value: 'Medium, Small'"
+N01,GIIF,no size
+N01,InfraCredit,no size
+N01,IOM,no size
+N01,Karandaaz,no size
+N01,MFLC,no size
+N01,NEMC,no size
+N01,NSIA,"size lists more than one value: 'Medium, Small, Micro'"
+N01,PIA,no size
+N01,PTIIF,"size lists more than one value: 'Medium, Small'"
+N01,SCB,no size
+N01,Triple Jump,no size
+N01,UNESCO,no size
+N01,UN-Habitat,no size
+N01,XSML,no size
+K01,VAT,region is 'Non-Eligible'
+X01,FP006,in the API file (status 'Lapsed') but not in the Open Data Library's list
+X01,FP026B,in the API file (status 'Lapsed') but not in the Open Data Library's list
+X01,FP029,in the API file (status 'Lapsed') but not in the Open Data Library's list
+X01,FP030,in the API file (status 'Lapsed') but not in the Open Data Library's list
+X01,FP038,in the API file (status 'Lapsed') but not in the Open Data Library's list
+X01,FP054,in the API file (status 'Lapsed') but not in the Open Data Library's list
+X01,FP065,in the API file (status 'Lapsed') but not in the Open Data Library's list
+X01,FP093,in the API file (status 'Discontinued') but not in the Open Data Library's list
+X01,FP104,in the API file (status 'Lapsed') but not in the Open Data Library's list
+X01,FP146,in the API file (status 'Discontinued') but not in the Open Data Library's list
+X01,FP221,in the API file (status 'Discontinued') but not in the Open Data Library's list
+X01,SAP013,in the API file (status 'Discontinued') but not in the Open Data Library's list
+X01,SAP016,in the API file (status 'Discontinued') but not in the Open Data Library's list
+X01,SAP054,in the API file (status 'Lapsed') but not in the Open Data Library's list
+X01,SAP065,in the API file (status 'Lapsed') but not in the Open Data Library's list
+X06,EIB,"the entity list says 2 approved projects, the API file has 3"
+X07,EIB,"the entity list says 482,240,000, the entity's projects in the API file add up to 517,240,000"
+X08,FP004,KfW is not in the entity list
+X08,FP041,KfW is not in the entity list
+X08,FP122,KfW is not in the entity list
+X08,FP257,AGRA is not in the entity list
+X08,FP263,Mirova is not in the entity list
+X08,FP285,GEF LatAm is not in the entity list
+X08,FP286,Mandala is not in the entity list
+X08,FP287,Novastar is not in the entity list
+X08,FP293,Clarmondial is not in the entity list
+X08,FP296,Navis is not in the entity list
+X08,FP297,CC GSH is not in the entity list
+X08,FP301,SIM is not in the entity list
+X08,FP302,EcoEnterprises is not in the entity list
+X08,FP311,MINEPAT is not in the entity list
+X08,FP319,Enyorra is not in the entity list
+X08,FP327,eB Capital is not in the entity list
+X08,FP328,FiM is not in the entity list
+X08,SAP045,OAF is not in the entity list
+X08,SAP067,MoFNP_ZMB is not in the entity list
+X10,BHS,"the country list says 93,778,871, the project records add up to 102,725,273"
+X10,BGD,"the country list says 481,507,030, the project records add up to 487,852,048"
+X10,BRA,"the country list says 1,045,250,242, the project records add up to 1,054,196,677"
+X10,CHL,"the country list says 181,708,677, the project records add up to 235,518,677"
+X10,IND,"the country list says 1,036,523,811, the project records add up to 1,085,690,480"
+X10,KEN,"the country list says 503,574,582, the project records add up to 509,449,634"
+X10,MWI,"the country list says 144,154,926, the project records add up to 147,445,381"
+X10,MEX,"the country list says 262,838,398, the project records add up to 271,784,834"
+X10,RWA,"the country list says 244,494,959, the project records add up to 253,441,361"
+X10,WSM,"the country list says 70,232,163, the project records add up to 73,253,549"
+X10,STP,"the country list says 13,235,000, the project records add up to 13,470,000"
+X10,SOM,"the country list says 181,280,980, the project records add up to 184,570,980"
+X10,ZAF,"the country list says 558,979,523, the project records add up to 567,925,933"
+X10,LKA,"the country list says 113,620,090, the project records add up to 118,085,092"
+X10,TLS,"the country list says 63,798,526, the project records add up to 65,313,749"
+X10,TTO,"the country list says 37,928,249, the project records add up to 46,873,578"
+X10,VUT,"the country list says 134,292,987, the project records add up to 139,139,082"

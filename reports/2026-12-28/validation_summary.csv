@@ -1,0 +1,54 @@
+rule_id,kind,unit,description,checked,flagged,keys_flagged
+P01,structure,project,Every project reference appears once,394,0,0
+P02,structure,project,References are FP or SAP followed by three digits,394,1,1
+P03,completeness,project,"Name, Board meeting, status, theme, sector, size and safeguards category are filled",394,0,0
+P04,completeness,project,Every project has an approval date that can be read,394,0,0
+P05,timing,project,Implementation does not start before approval,394,0,0
+P06,timing,project,Completion is not before the implementation start,394,0,0
+P07,consistency,project,A project under implementation or completed has an implementation start date,394,0,0
+P08,consistency,project,A project with status 'Approved' has no implementation start date and no payment,394,0,0
+P09,amounts,project,Total value equals GCF funding plus co-financing,394,0,0
+P10,amounts,project,The result-area shares can all be read and add up to 100,394,1,1
+P11,consistency,project,The theme agrees with the result-area shares,394,0,0
+P12,structure,project,"Status, theme, sector, size and safeguards category use known values",394,0,0
+P13,timing,project,Implementation does not start on the day of approval,394,95,95
+C01,completeness,project,Every project has at least one country,394,0,0
+C02,amounts,project,GCF financing by country adds up to the project's GCF funding,394,9,9
+F01,completeness,project,Every project has at least one funding line,394,1,1
+F02,amounts,project,The GCF funding lines add up to the project's GCF funding,394,2,2
+F03,completeness,funding line,Every funding line names its instrument,1814,13,9
+F04,consistency,funding line,Every funding line carries the Board meeting at which the project was approved,1814,9,2
+F05,structure,funding-line identifier,No funding line is listed more than once,1805,9,2
+D01,completeness,disbursement row,Every disbursement row has a date,1172,36,25
+D02,timing,disbursement row,No payment is dated before the project's approval,1172,0,0
+D03,timing,disbursement row,No disbursement row is dated after the download,1172,0,0
+D04,amounts,project and currency,"In each currency, payments do not exceed the GCF funding lines in that currency",327,1,1
+D05,amounts,disbursement row,Every disbursement row has an amount above zero,1172,172,60
+D06,consistency,project and currency,Payments are made in a currency of the project's GCF funding lines,326,4,4
+D07,amounts,disbursement row,The US dollar equivalent of a row is its amount at the recorded exchange rate,1172,5,2
+E01,timing,project and entity,The entity was accredited before the project was approved,394,0,0
+E02,consistency,project and entity,The access modality agrees with the entity type,394,0,0
+E03,completeness,project and entity,The project's entity has an accreditation date,394,10,10
+R01,completeness,Readiness row,Every Readiness row has a reference,938,2,2
+R02,structure,Readiness row,Readiness references look like MLI-RS-001 or GHA-DAE-001,938,46,46
+R03,structure,Readiness reference,No Readiness reference is used by more than one row,895,3,3
+R04,structure,Readiness row,Approved dates are all written the same way,938,46,46
+R05,completeness,Readiness row,Every Readiness row names its activity type,938,344,344
+R06,completeness,Readiness row,Every Readiness row names its delivery partner,938,89,89
+R07,structure,Readiness row,The region is one of the four region codes,938,15,15
+R08,structure,Readiness row,No two Readiness rows are the same in every column,938,6,6
+R09,consistency,Readiness row and country,Every country named in a Readiness row is in the country list,1186,1,1
+N01,structure,entity,Every entity has exactly one size,193,18,18
+K01,structure,country,Every country belongs to one of the four regions,155,1,1
+X01,reconciliation,project,Every project in the API file is in the Open Data Library's list,394,15,15
+X02,reconciliation,listed project,Every project in the Open Data Library's list is in the API file,379,0,0
+X03,reconciliation,project in both lists,GCF funding is the same in both project lists,379,0,0
+X04,reconciliation,project in both lists,"Theme, sector, size, Board meeting, safeguards category and entity are the same in both project lists",379,0,0
+X05,reconciliation,project in both lists,The number of countries is the same in both project lists,379,0,0
+X06,reconciliation,entity,The entity list's number of approved projects equals the entity's projects in the API file,193,1,1
+X07,reconciliation,entity,The entity list's GCF funding equals the GCF funding of the entity's projects in the API file,193,1,1
+X08,reconciliation,project,Every project's entity is in the entity list,394,19,19
+X09,reconciliation,country,The country list's number of funded activities equals the projects in both lists that name the country,155,0,0
+X10,reconciliation,country,The country list's GCF funding equals the country amounts of the projects in both lists,155,17,17
+X11,reconciliation,country,The country list's number of Readiness grants equals the Readiness rows that name the country,155,0,0
+X12,reconciliation,country named only in single-country Readiness rows,The country list's Readiness financing equals the financing of the country's Readiness rows,55,0,0

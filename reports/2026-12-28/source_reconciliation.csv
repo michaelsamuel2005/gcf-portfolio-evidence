@@ -1,0 +1,32 @@
+topic,measure,value,note
+Funded activities,Projects in the API file,394.0,
+Funded activities,Projects in the Open Data Library's list,379.0,
+Funded activities,Projects in both,379.0,
+Funded activities,Projects in the API file only,15.0,Lapsed: 10; Discontinued: 5
+Funded activities,Projects in the Open Data Library's list only,0.0,
+Funded activities,GCF funding of all projects in the API file,22999707782.690002,US dollar equivalents
+Funded activities,"GCF funding of the projects in both lists, from the API file",22004175946.69,US dollar equivalents
+Funded activities,GCF funding in the Open Data Library's list,22004175946.690002,US dollar equivalents
+Funded activities,GCF funding in the country list,22004175946.800003,US dollar equivalents
+Funded activities,GCF funding in the entity list,21813480888.690002,US dollar equivalents
+Entity list,Entities,193.0,
+Entity list,Entities whose number of approved projects equals their projects in the API file,192.0,of 193
+Entity list,Entities whose number of approved projects equals their projects in the Open Data Library's list,181.0,of 193
+Entity list,Entities whose GCF funding equals that of their projects in the API file,192.0,of 193
+Entity list,Entities whose GCF funding equals that of their projects in the Open Data Library's list,182.0,of 193
+Entity list,Entities named in project records but not in the entity list,17.0,19 projects
+Country list,Countries,155.0,
+Country list,Countries whose number of funded activities equals the projects in both lists that name them,155.0,of 155
+Country list,Countries whose number of funded activities equals all projects in the API file that name them,110.0,of 155
+Country list,Countries whose GCF funding equals the country amounts of the projects in both lists,138.0,of 155
+Country list,Countries whose GCF funding equals the country amounts of all projects in the API file,103.0,of 155
+Funding lines,Funding-line identifiers listed more than once,9.0,18 rows in 2 projects
+Funding lines,"Projects whose GCF funding lines do not add up to their GCF funding, all rows as listed",2.0,
+Funding lines,"Projects whose GCF funding lines do not add up to their GCF funding, every identifier counted once",0.0,
+Readiness,Rows in the Readiness export,938.0,
+Readiness,Financing in the Readiness export,872879708.92,US dollars
+Readiness,Readiness financing in the country list,872679528.8599999,US dollars
+Readiness,Financing of the rows that name a country outside the country list,200000.0,New Caledonia
+Readiness,"Readiness grants in the country list, added up over countries",1185.0,
+Readiness,"Row-and-country pairs in the Readiness export, for countries in the list",1185.0,
+Readiness,Countries whose number of Readiness grants equals the Readiness rows that name them,155.0,of 155
