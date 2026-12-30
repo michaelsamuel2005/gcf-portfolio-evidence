@@ -1,0 +1,15 @@
+# raw downloads and tidy tables are GCF's data and stay out of version control; docs/DATA_SOURCES.md says how to get them
+data_raw/*
+!data_raw/README.md
+data/
+# local environments and caches
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+build/
+.DS_Store
+# never commit keys or local settings
+.env
+*.env

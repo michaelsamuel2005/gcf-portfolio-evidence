@@ -1,0 +1,25 @@
+SNAPSHOT ?= 2026-12-28
+
+.PHONY: install test part-a metadata changes fixtures
+
+install:
+	python -m pip install -e ".[dev]"
+
+test:
+	python -m pytest
+
+# tidy tables, checks and report for one download: make part-a SNAPSHOT=2026-12-28
+part-a:
+	python -m gcf_portfolio.part_a --snapshot $(SNAPSHOT)
+
+# rewrite metadata/ from the code
+metadata:
+	python -c "from gcf_portfolio.part_a import write_metadata; write_metadata('metadata')"
+
+# what changed between two downloads: make changes OLD=2026-12-28 NEW=2027-01-02
+changes:
+	python -m gcf_portfolio.changes --old data/$(OLD) --new data/$(NEW)
+
+# rewrite the made-up test download
+fixtures:
+	python tests/fixtures/make_fixtures.py
