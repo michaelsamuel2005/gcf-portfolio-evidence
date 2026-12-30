@@ -51,7 +51,7 @@ python -m gcf_portfolio.part_c rules --snapshot 2026-12-28
 | --- | --- | --- |
 | A | Tidy, validated tables with metadata | Built, and run on the download of 28 December 2026 |
 | B | Statistics: time from Board approval to first payment, for projects in one country and in more than one | Built, and run on the download of 28 December 2026 ([report](reports/2026-12-28/PART_B_REPORT.md), [method](docs/PART_B_METHODS.md)) |
-| C | Structured extraction from approved funding proposals, scored against the published values | Steps 1 and 2: the 40 documents are chosen by rule and downloaded ([`docs/PART_C_DOCUMENTS.md`](docs/PART_C_DOCUMENTS.md)); 11 facts per document are read by a rule-based baseline and scored ([report](reports/2026-12-28/PART_C_REPORT.md), [method](docs/PART_C_METHOD.md)). The language-model runs are the next step and are not in the report until they have been made |
+| C | Structured extraction from approved funding proposals, scored against the published values | Built, and run on 40 documents: a rule-based baseline and a language model, scored against the published values, three runs each ([report](reports/2026-12-28/PART_C_REPORT.md), [method](docs/PART_C_METHOD.md), [documents](docs/PART_C_DOCUMENTS.md)). The check of the disagreements by a person is still to be done |
 
 ## What the download of 28 December 2026 showed
 
@@ -94,6 +94,21 @@ associations in public data from one download, not effects of having more than o
   comparisons.
 
 ![Share of projects with a first payment by days since approval](reports/2026-12-28/figures/part_b_first_payment_curves.png)
+
+## What Part C found on 40 funding proposals
+
+All figures are from [`reports/2026-12-28/PART_C_REPORT.md`](reports/2026-12-28/PART_C_REPORT.md). Agreement is with
+the value GCF publishes, which can have changed since a proposal was approved.
+
+- On the ten held-back documents the chosen system (gpt-4.1-mini reading pages found by search) agrees with the
+  published value for 83% of 110 facts on average over three runs. The rule-based baseline agrees for 66% and the
+  same model reading the first six pages for 74%.
+- On the 30 development documents the figures are 85%, 78% and 83%. There the two ways of choosing pages are too
+  close to tell apart (difference 1.5 points, 95% interval -3.3 to 5.8).
+- The model gave the same value in all three runs for 99% of held-back facts and 91% of development facts. Most of
+  the development gap comes from 3 of the 240 answers, which ran on to the length limit and could not be read.
+- Evidence is the weak point: 69% of the values given for held-back documents came with a quote that is on the
+  cited page word for word. Most of the others left words out with an ellipsis or could not be found.
 
 ## Run it
 
