@@ -1,0 +1,33 @@
+{
+ "ref": "FP241",
+ "way": "first",
+ "run": 3,
+ "prompt_version": "2026-12-30.1",
+ "pages": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6
+ ],
+ "model": "gpt-4.1-mini-2025-04-14",
+ "fingerprint": "fp_9f78d4b1c6",
+ "usage": {
+  "completion_tokens": 486,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens": 3319,
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cached_tokens": 3072
+  },
+  "total_tokens": 3805
+ },
+ "settings_refused": [],
+ "text": "{\"fields\": {\"title\": {\"value\": \"Financing Mitigation and Adaptation Projects (FMAP) in Indian MSMEs\", \"page\": 2, \"quote\": \"Project/Programme title: Financing Mitigation and Adaptation Projects (FMAP) in Indian MSMEs\"}, \"entity\": {\"value\": \"Small Industries Development Bank of India\", \"page\": 2, \"quote\": \"Accredited Entity: Small Industries Development Bank of India\"}, \"countries\": {\"value\": [\"India\"], \"page\": 2, \"quote\": \"Country(ies): India\"}, \"sector\": {\"value\": \"Private\", \"page\": 4, \"quote\": \"A.2. Public or private sector Private\"}, \"theme\": {\"value\": \"Cross-cutting\", \"page\": 4, \"quote\": \"Mitigation total 60 % 60 % ... Adaptation total 40 % 40 %\"}, \"size\": {\"value\": \"Large\", \"page\": 4, \"quote\": \"A.9. Project size Large (Over USD 250 million)\"}, \"risk_category\": {\"value\": \"I-2\", \"page\": 5, \"quote\": \"A.14. ESS category I-2\"}, \"result_areas\": {\"value\": [\"Energy generation and access\", \"Transport\", \"Buildings, cities, industries, and appliances\", \"Livelihoods of people and communities\", \"Health, food, and water security\", \"Infrastructure and built environment\"], \"page\": 4, \"quote\": \"☒ Energy generation and access ... ☒ Low-emission transport ... ☒ Buildings, cities, industries and appliances ... ☒ Most vulnerable people and communities ... ☒ Health and well-being, and food and water security ... ☒ Infrastructure and built environment\"}, \"gcf_funding\": {\"amount\": 215600000, \"currency\": \"USD\"}, \"page\": 4, \"quote\": \"A.8. Total GCF funding requested 215.6 million USD\"}, \"direct_beneficiaries\": {\"value\": 0, \"page\": 4, \"quote\": \"Indicate number of direct beneficiaries 0\"}, \"lifetime_co2_t\": {\"value\": 35340000, \"page\": 4, \"quote\": \"35.34 million tCO2 eq. (Over equipment lifetime)\"}}"
+}

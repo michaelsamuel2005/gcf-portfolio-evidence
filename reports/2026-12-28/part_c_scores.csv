@@ -21,3 +21,135 @@ rules,0,held back,result_areas,10,6,0,3,1,0,0.6
 rules,0,held back,gcf_funding,10,7,0,2,1,0,0.7
 rules,0,held back,direct_beneficiaries,10,0,2,0,8,0,0.2
 rules,0,held back,lifetime_co2_t,10,4,1,3,1,1,0.5
+"model, first pages",1,development,title,30,30,0,0,0,0,1
+"model, first pages",1,development,entity,30,29,0,1,0,0,0.966667
+"model, first pages",1,development,countries,30,27,0,3,0,0,0.9
+"model, first pages",1,development,sector,30,28,0,1,1,0,0.933333
+"model, first pages",1,development,theme,30,29,0,1,0,0,0.966667
+"model, first pages",1,development,size,30,21,0,6,3,0,0.7
+"model, first pages",1,development,risk_category,30,17,0,0,13,0,0.566667
+"model, first pages",1,development,result_areas,30,27,0,3,0,0,0.9
+"model, first pages",1,development,gcf_funding,30,20,0,2,8,0,0.666667
+"model, first pages",1,development,direct_beneficiaries,30,14,4,4,3,5,0.6
+"model, first pages",1,development,lifetime_co2_t,30,10,18,0,2,0,0.933333
+"model, first pages",1,held back,title,10,10,0,0,0,0,1
+"model, first pages",1,held back,entity,10,8,0,2,0,0,0.8
+"model, first pages",1,held back,countries,10,9,0,1,0,0,0.9
+"model, first pages",1,held back,sector,10,9,0,1,0,0,0.9
+"model, first pages",1,held back,theme,10,9,0,1,0,0,0.9
+"model, first pages",1,held back,size,10,7,0,3,0,0,0.7
+"model, first pages",1,held back,risk_category,10,4,0,1,5,0,0.4
+"model, first pages",1,held back,result_areas,10,7,0,3,0,0,0.7
+"model, first pages",1,held back,gcf_funding,10,6,0,1,3,0,0.6
+"model, first pages",1,held back,direct_beneficiaries,10,5,2,3,0,0,0.7
+"model, first pages",1,held back,lifetime_co2_t,10,4,1,2,2,1,0.5
+"model, first pages",2,development,title,30,30,0,0,0,0,1
+"model, first pages",2,development,entity,30,29,0,1,0,0,0.966667
+"model, first pages",2,development,countries,30,27,0,3,0,0,0.9
+"model, first pages",2,development,sector,30,29,0,1,0,0,0.966667
+"model, first pages",2,development,theme,30,30,0,0,0,0,1
+"model, first pages",2,development,size,30,21,0,6,3,0,0.7
+"model, first pages",2,development,risk_category,30,17,0,0,13,0,0.566667
+"model, first pages",2,development,result_areas,30,27,0,3,0,0,0.9
+"model, first pages",2,development,gcf_funding,30,20,0,3,7,0,0.666667
+"model, first pages",2,development,direct_beneficiaries,30,14,4,4,3,5,0.6
+"model, first pages",2,development,lifetime_co2_t,30,10,18,0,2,0,0.933333
+"model, first pages",2,held back,title,10,10,0,0,0,0,1
+"model, first pages",2,held back,entity,10,8,0,2,0,0,0.8
+"model, first pages",2,held back,countries,10,9,0,1,0,0,0.9
+"model, first pages",2,held back,sector,10,9,0,1,0,0,0.9
+"model, first pages",2,held back,theme,10,9,0,1,0,0,0.9
+"model, first pages",2,held back,size,10,7,0,3,0,0,0.7
+"model, first pages",2,held back,risk_category,10,4,0,1,5,0,0.4
+"model, first pages",2,held back,result_areas,10,7,0,3,0,0,0.7
+"model, first pages",2,held back,gcf_funding,10,7,0,1,2,0,0.7
+"model, first pages",2,held back,direct_beneficiaries,10,5,2,3,0,0,0.7
+"model, first pages",2,held back,lifetime_co2_t,10,4,1,2,2,1,0.5
+"model, first pages",3,development,title,30,30,0,0,0,0,1
+"model, first pages",3,development,entity,30,29,0,1,0,0,0.966667
+"model, first pages",3,development,countries,30,27,0,3,0,0,0.9
+"model, first pages",3,development,sector,30,29,0,1,0,0,0.966667
+"model, first pages",3,development,theme,30,30,0,0,0,0,1
+"model, first pages",3,development,size,30,21,0,6,3,0,0.7
+"model, first pages",3,development,risk_category,30,17,0,0,13,0,0.566667
+"model, first pages",3,development,result_areas,30,27,0,3,0,0,0.9
+"model, first pages",3,development,gcf_funding,30,20,0,3,7,0,0.666667
+"model, first pages",3,development,direct_beneficiaries,30,14,4,4,3,5,0.6
+"model, first pages",3,development,lifetime_co2_t,30,9,18,0,3,0,0.9
+"model, first pages",3,held back,title,10,10,0,0,0,0,1
+"model, first pages",3,held back,entity,10,8,0,2,0,0,0.8
+"model, first pages",3,held back,countries,10,9,0,1,0,0,0.9
+"model, first pages",3,held back,sector,10,9,0,1,0,0,0.9
+"model, first pages",3,held back,theme,10,9,0,1,0,0,0.9
+"model, first pages",3,held back,size,10,7,0,3,0,0,0.7
+"model, first pages",3,held back,risk_category,10,4,0,1,5,0,0.4
+"model, first pages",3,held back,result_areas,10,7,0,3,0,0,0.7
+"model, first pages",3,held back,gcf_funding,10,6,0,1,3,0,0.6
+"model, first pages",3,held back,direct_beneficiaries,10,4,2,3,1,0,0.6
+"model, first pages",3,held back,lifetime_co2_t,10,4,2,2,2,0,0.6
+"model, retrieved pages",1,development,title,30,29,0,0,1,0,0.966667
+"model, retrieved pages",1,development,entity,30,28,0,1,1,0,0.933333
+"model, retrieved pages",1,development,countries,30,26,0,3,1,0,0.866667
+"model, retrieved pages",1,development,sector,30,28,0,1,1,0,0.933333
+"model, retrieved pages",1,development,theme,30,29,0,0,1,0,0.966667
+"model, retrieved pages",1,development,size,30,20,0,5,5,0,0.666667
+"model, retrieved pages",1,development,risk_category,30,23,0,0,7,0,0.766667
+"model, retrieved pages",1,development,result_areas,30,27,0,2,1,0,0.9
+"model, retrieved pages",1,development,gcf_funding,30,27,0,2,1,0,0.9
+"model, retrieved pages",1,development,direct_beneficiaries,30,17,3,3,1,6,0.666667
+"model, retrieved pages",1,development,lifetime_co2_t,30,12,15,0,0,3,0.9
+"model, retrieved pages",1,held back,title,10,10,0,0,0,0,1
+"model, retrieved pages",1,held back,entity,10,8,0,2,0,0,0.8
+"model, retrieved pages",1,held back,countries,10,9,0,1,0,0,0.9
+"model, retrieved pages",1,held back,sector,10,9,0,1,0,0,0.9
+"model, retrieved pages",1,held back,theme,10,10,0,0,0,0,1
+"model, retrieved pages",1,held back,size,10,7,0,2,1,0,0.7
+"model, retrieved pages",1,held back,risk_category,10,7,0,0,3,0,0.7
+"model, retrieved pages",1,held back,result_areas,10,7,0,3,0,0,0.7
+"model, retrieved pages",1,held back,gcf_funding,10,9,0,1,0,0,0.9
+"model, retrieved pages",1,held back,direct_beneficiaries,10,6,2,2,0,0,0.8
+"model, retrieved pages",1,held back,lifetime_co2_t,10,7,1,1,0,1,0.8
+"model, retrieved pages",2,development,title,30,29,0,0,1,0,0.966667
+"model, retrieved pages",2,development,entity,30,28,0,1,1,0,0.933333
+"model, retrieved pages",2,development,countries,30,26,0,3,1,0,0.866667
+"model, retrieved pages",2,development,sector,30,28,0,1,1,0,0.933333
+"model, retrieved pages",2,development,theme,30,29,0,0,1,0,0.966667
+"model, retrieved pages",2,development,size,30,20,0,4,6,0,0.666667
+"model, retrieved pages",2,development,risk_category,30,22,0,0,8,0,0.733333
+"model, retrieved pages",2,development,result_areas,30,26,0,3,1,0,0.866667
+"model, retrieved pages",2,development,gcf_funding,30,22,0,2,6,0,0.733333
+"model, retrieved pages",2,development,direct_beneficiaries,30,17,3,3,1,6,0.666667
+"model, retrieved pages",2,development,lifetime_co2_t,30,11,15,0,1,3,0.866667
+"model, retrieved pages",2,held back,title,10,10,0,0,0,0,1
+"model, retrieved pages",2,held back,entity,10,8,0,2,0,0,0.8
+"model, retrieved pages",2,held back,countries,10,9,0,1,0,0,0.9
+"model, retrieved pages",2,held back,sector,10,9,0,1,0,0,0.9
+"model, retrieved pages",2,held back,theme,10,10,0,0,0,0,1
+"model, retrieved pages",2,held back,size,10,7,0,2,1,0,0.7
+"model, retrieved pages",2,held back,risk_category,10,7,0,0,3,0,0.7
+"model, retrieved pages",2,held back,result_areas,10,7,0,3,0,0,0.7
+"model, retrieved pages",2,held back,gcf_funding,10,8,0,1,1,0,0.8
+"model, retrieved pages",2,held back,direct_beneficiaries,10,6,2,2,0,0,0.8
+"model, retrieved pages",2,held back,lifetime_co2_t,10,7,1,1,0,1,0.8
+"model, retrieved pages",3,development,title,30,29,0,0,1,0,0.966667
+"model, retrieved pages",3,development,entity,30,28,0,1,1,0,0.933333
+"model, retrieved pages",3,development,countries,30,26,0,3,1,0,0.866667
+"model, retrieved pages",3,development,sector,30,28,0,1,1,0,0.933333
+"model, retrieved pages",3,development,theme,30,29,0,0,1,0,0.966667
+"model, retrieved pages",3,development,size,30,20,0,5,5,0,0.666667
+"model, retrieved pages",3,development,risk_category,30,23,0,0,7,0,0.766667
+"model, retrieved pages",3,development,result_areas,30,27,0,2,1,0,0.9
+"model, retrieved pages",3,development,gcf_funding,30,24,0,2,4,0,0.8
+"model, retrieved pages",3,development,direct_beneficiaries,30,17,3,3,1,6,0.666667
+"model, retrieved pages",3,development,lifetime_co2_t,30,11,15,0,1,3,0.866667
+"model, retrieved pages",3,held back,title,10,10,0,0,0,0,1
+"model, retrieved pages",3,held back,entity,10,8,0,2,0,0,0.8
+"model, retrieved pages",3,held back,countries,10,9,0,1,0,0,0.9
+"model, retrieved pages",3,held back,sector,10,9,0,1,0,0,0.9
+"model, retrieved pages",3,held back,theme,10,10,0,0,0,0,1
+"model, retrieved pages",3,held back,size,10,7,0,2,1,0,0.7
+"model, retrieved pages",3,held back,risk_category,10,7,0,0,3,0,0.7
+"model, retrieved pages",3,held back,result_areas,10,7,0,3,0,0,0.7
+"model, retrieved pages",3,held back,gcf_funding,10,8,0,1,1,0,0.8
+"model, retrieved pages",3,held back,direct_beneficiaries,10,6,2,2,0,0,0.8
+"model, retrieved pages",3,held back,lifetime_co2_t,10,7,1,1,0,1,0.8

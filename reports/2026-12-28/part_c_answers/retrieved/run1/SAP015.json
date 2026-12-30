@@ -1,0 +1,39 @@
+{
+ "ref": "SAP015",
+ "way": "retrieved",
+ "run": 1,
+ "prompt_version": "2026-12-30.1",
+ "pages": [
+  1,
+  2,
+  3,
+  4,
+  19,
+  24,
+  26,
+  27,
+  31,
+  32,
+  34,
+  38
+ ],
+ "model": "gpt-4.1-mini-2025-04-14",
+ "fingerprint": "fp_9f78d4b1c6",
+ "usage": {
+  "completion_tokens": 533,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens": 10483,
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cached_tokens": 0
+  },
+  "total_tokens": 11016
+ },
+ "settings_refused": [],
+ "text": "{\n  \"fields\": {\n    \"title\": {\n      \"value\": \"Promoting zero-deforestation cocoa production for reducing emissions in Côte d’Ivoire (PROMIRE)\",\n      \"page\": 2,\n      \"quote\": \"Project/Programme title: Promoting zero-deforestation cocoa production for reducing emissions in Côte d’Ivoire (PROMIRE)\"\n    },\n    \"entity\": {\n      \"value\": \"Food and Agriculture Organization of the United Nations\",\n      \"page\": 2,\n      \"quote\": \"Accredited Entity: Food and Agriculture Organization of the United Nations\"\n    },\n    \"countries\": {\n      \"value\": [\"Côte d’Ivoire\"],\n      \"page\": 2,\n      \"quote\": \"Country(ies): Côte d’Ivoire\"\n    },\n    \"sector\": {\n      \"value\": \"Public\",\n      \"page\": 3,\n      \"quote\": \"A.4. Public or private sector ☒ Public sector ☐ Private sector\"\n    },\n    \"theme\": {\n      \"value\": \"Mitigation\",\n      \"page\": 3,\n      \"quote\": \"Mitigation: Reduced emissions from: ☒ Forestry and land use: 100 %\"\n    },\n    \"size\": {\n      \"value\": null,\n      \"page\": null,\n      \"quote\": null\n    },\n    \"risk_category\": {\n      \"value\": \"C\",\n      \"page\": 3,\n      \"quote\": \"A.2. Is the Environmental and Social Safeguards Category C or I-3? Yes ☒ No ☐\"\n    },\n    \"result_areas\": {\n      \"value\": [\"Forest and land use\"],\n      \"page\": 3,\n      \"quote\": \"Mitigation: Reduced emissions from: ☒ Forestry and land use: 100 %\"\n    },\n    \"gcf_funding\": {\n      \"value\": {\"amount\": 10000000, \"currency\": \"USD\"},\n      \"page\": 3,\n      \"quote\": \"A.a.1 Total GCF funding requested Amount: 10,000,000 USD\"\n    },\n    \"direct_beneficiaries\": {\n      \"value\": 7550,\n      \"page\": 31,\n      \"quote\": \"Direct 7,550 individuals 3 cooperatives (one per region targeted) 30% of female\"\n    },\n    \"lifetime_co2_t\": {\n      \"value\": 5500000,\n      \"page\": 31,\n      \"quote\": \"Lifetime 5,500,000 tCO2 eq\"\n    }\n  }\n}"
+}

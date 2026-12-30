@@ -324,3 +324,27 @@ def test_summaries_count_every_outcome():
     table = score.summarise(rows, ["system"]).iloc[0]
     assert table["pairs"] == 4 and table["agreement"] == 0.5 and table["extra"] == 0
     assert score.summarise(rows.iloc[:0], ["system"]).empty and math.isclose(table["agrees"], 1)
+
+
+def test_a_quote_is_exact_shortened_not_found_or_absent():
+    pages = ["A.8. Total GCF funding requested 40 million USD. A.9. Project size Medium"]
+    def check(quote, page=1, value="x"):
+        return model_extract.quote_check({"value": value, "page": page, "quote": quote}, pages, [0])
+    assert check("Total GCF funding requested 40 million USD") == "exact"
+    assert check("Total GCF funding ... Project size Medium") == "shortened"
+    assert check("Total GCF funding ... Project size Large") == "not found"
+    assert check("Total GCF funding ... Project size Medium", page=2) == "not found"
+    assert check(None) == "no quote" and check("anything", value=None) is None
+
+
+def test_an_answer_that_ran_on_is_not_readable():
+    assert model_extract.readable('{"fields": {}}')
+    assert not model_extract.readable('{"fields": {"title": {"value": "A\\u0000') and not model_extract.readable("")
+
+
+def test_the_difference_between_systems_is_paired_by_document():
+    rows = [{"system": system, "set": name, "run": 1, "ref": f"{name}{i}", "field": "title",
+             "outcome": "agrees" if system == "model, first pages" or i < 5 else "differs"}
+            for system in ("model, first pages", "rules") for name in (part_c.DEV, part_c.HELD) for i in range(10)]
+    table = part_c.differences(pd.DataFrame(rows), "model, first pages", draws=500)
+    assert list(table["difference"]) == [0.5, 0.5] and (table["low"] > 0).all() and (table["high"] < 1).all()

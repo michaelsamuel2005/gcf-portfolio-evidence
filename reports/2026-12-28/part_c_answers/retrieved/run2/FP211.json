@@ -1,0 +1,39 @@
+{
+ "ref": "FP211",
+ "way": "retrieved",
+ "run": 2,
+ "prompt_version": "2026-12-30.1",
+ "pages": [
+  1,
+  2,
+  4,
+  5,
+  6,
+  7,
+  45,
+  69,
+  100,
+  119,
+  160,
+  170
+ ],
+ "model": "gpt-4.1-mini-2025-04-14",
+ "fingerprint": "fp_9f78d4b1c6",
+ "usage": {
+  "completion_tokens": 742,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens": 5542,
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cached_tokens": 5376
+  },
+  "total_tokens": 6284
+ },
+ "settings_refused": [],
+ "text": "{\n  \"fields\": {\n    \"title\": {\n      \"value\": \"Hardest-to-Reach\",\n      \"page\": 2,\n      \"quote\": \"Project/Programme title: Hardest-to-Reach\"\n    },\n    \"entity\": {\n      \"value\": \"Acumen Fund, Inc. (Acumen)\",\n      \"page\": 1,\n      \"quote\": \"Multiple countries | Acumen Fund, Inc. (Acumen) | Decision B.36/05\"\n    },\n    \"countries\": {\n      \"value\": [\n        \"Benin\",\n        \"Burkina Faso\",\n        \"Burundi\",\n        \"Chad\",\n        \"DRC\",\n        \"Guinea\",\n        \"Guinea Bissau\",\n        \"Lesotho\",\n        \"Malawi\",\n        \"Mozambique\",\n        \"Niger\",\n        \"Sierra Leone\",\n        \"Somalia\",\n        \"Togo\",\n        \"Uganda\",\n        \"Zambia\"\n      ],\n      \"page\": 2,\n      \"quote\": \"16 sub-Saharan African countries: Benin, Burkina Faso, Burundi, Chad, DRC, Guinea, Guinea Bissau, Lesotho, Malawi, Mozambique, Niger, Sierra Leone, Somalia, Togo, Uganda, Zambia\"\n    },\n    \"sector\": {\n      \"value\": \"Private\",\n      \"page\": 4,\n      \"quote\": \"A.2. Public or private sector Private\"\n    },\n    \"theme\": {\n      \"value\": \"Cross-cutting\",\n      \"page\": 4,\n      \"quote\": \"Mitigation total 50 % 50 % ☒ Energy generation and access 50 % 50 % ... Adaptation total 50 % 50 % ☒ Most vulnerable people and communities 25 % 25 % ☒ Health and well-being, and food and water security 25 % 25 %\"\n    },\n    \"size\": {\n      \"value\": \"Medium\",\n      \"page\": 6,\n      \"quote\": \"A.9. Project size Medium (Up to USD 250M)\"\n    },\n    \"risk_category\": {\n      \"value\": \"I-2\",\n      \"page\": 7,\n      \"quote\": \"A.14. ESS category ... I-2\"\n    },\n    \"result_areas\": {\n      \"value\": [\n        \"Energy generation and access\",\n        \"Livelihoods of people and communities\",\n        \"Health, food, and water security\"\n      ],\n      \"page\": 4,\n      \"quote\": \"☒ Energy generation and access 50 % 50 % ... ☒ Most vulnerable people and communities 25 % 25 % ☒ Health and well-being, and food and water security 25 % 25 %\"\n    },\n    \"gcf_funding\": {\n      \"value\": {\n        \"amount\": 65000000,\n        \"currency\": \"USD\"\n      },\n      \"page\": 6,\n      \"quote\": \"A.8. Total GCF funding requested $65 million USD\"\n    },\n    \"direct_beneficiaries\": {\n      \"value\": 9944285,\n      \"page\": 5,\n      \"quote\": \"Indicate number of direct beneficiaries 9,944,285 (3,182,171 female, 6,762,114 male)\"\n    },\n    \"lifetime_co2_t\": {\n      \"value\": 5109205,\n      \"page\": 5,\n      \"quote\": \"A.5. Expected mitigation outcome ... 5,109,205 tCO2eq\"\n    }\n  }\n}"
+}

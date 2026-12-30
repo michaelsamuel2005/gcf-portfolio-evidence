@@ -1,0 +1,33 @@
+{
+ "ref": "FP060",
+ "way": "first",
+ "run": 3,
+ "prompt_version": "2026-12-30.1",
+ "pages": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6
+ ],
+ "model": "gpt-4.1-mini-2025-04-14",
+ "fingerprint": "fp_9f78d4b1c6",
+ "usage": {
+  "completion_tokens": 461,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens": 3478,
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cached_tokens": 3328
+  },
+  "total_tokens": 3939
+ },
+ "settings_refused": [],
+ "text": "{\"fields\": {\"title\": {\"value\": \"Water Sector Resilience Nexus for Sustainability in Barbados (WSRN S-Barbados)\", \"page\": 1, \"quote\": \"FP 060: Water Sector Resilience Nexus for Sustainability in Barbados (WSRN S-Barbados)\"}, \"entity\": {\"value\": \"Caribbean Community Climate Change Centre\", \"page\": 2, \"quote\": \"Accredited Entity: Caribbean Community Climate Change Centre\"}, \"countries\": {\"value\": [\"Barbados\"], \"page\": 4, \"quote\": \"A.1.3. Country (ies) / region Barbados/Caribbean\"}, \"sector\": {\"value\": \"Public\", \"page\": null, \"quote\": null}, \"theme\": {\"value\": \"Cross-cutting\", \"page\": 4, \"quote\": \"A.1.8. Mitigation / adaptation focus ☐ Mitigation ☐ Adaptation X Cross-cutting\"}, \"size\": {\"value\": \"Small\", \"page\": 4, \"quote\": \"A.1.7. Project size category (Total investment, million USD) ☐ Micro (≤10) ☐ Medium (50<x≤250) X Small (10<x≤50) ☐ Large (>250)\"}, \"risk_category\": {\"value\": null, \"page\": null, \"quote\": null}, \"result_areas\": {\"value\": [\"Energy generation and access\", \"Livelihoods of people and communities\", \"Health, food, and water security\"], \"page\": 4, \"quote\": \"A.1.11. Results areas (mark all that apply) X Energy access and power generation ... Increased resilience of: X Most vulnerable people and communities ... X Health and well-being, and food and water security\"}, \"gcf_funding\": {\"value\": null, \"page\": null, \"quote\": null}, \"direct_beneficiaries\": {\"value\": 284215, \"page\": 5, \"quote\": \"The major beneficiaries are the population of Barbados, which in 2016 was estimated by World bank at 284,215.\"}, \"lifetime_co2_t\": {\"value\": null, \"page\": null, \"quote\": null}}}"
+}

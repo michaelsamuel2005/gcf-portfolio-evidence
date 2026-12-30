@@ -1,0 +1,15 @@
+system,set,run,agree,pairs,agreement
+rules,development,0,256,330,0.775758
+rules,held back,0,73,110,0.663636
+"model, first pages",development,1,274,330,0.830303
+"model, first pages",development,2,276,330,0.836364
+"model, first pages",development,3,275,330,0.833333
+"model, first pages",held back,1,81,110,0.736364
+"model, first pages",held back,2,82,110,0.745455
+"model, first pages",held back,3,81,110,0.736364
+"model, retrieved pages",development,1,284,330,0.860606
+"model, retrieved pages",development,2,276,330,0.836364
+"model, retrieved pages",development,3,280,330,0.848485
+"model, retrieved pages",held back,1,92,110,0.836364
+"model, retrieved pages",held back,2,91,110,0.827273
+"model, retrieved pages",held back,3,91,110,0.827273

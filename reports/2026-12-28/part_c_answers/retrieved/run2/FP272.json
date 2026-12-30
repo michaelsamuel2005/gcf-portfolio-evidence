@@ -1,0 +1,39 @@
+{
+ "ref": "FP272",
+ "way": "retrieved",
+ "run": 2,
+ "prompt_version": "2026-12-30.1",
+ "pages": [
+  1,
+  3,
+  16,
+  17,
+  20,
+  33,
+  37,
+  44,
+  54,
+  60,
+  76,
+  99
+ ],
+ "model": "gpt-4.1-mini-2025-04-14",
+ "fingerprint": "fp_9f78d4b1c6",
+ "usage": {
+  "completion_tokens": 705,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens": 9364,
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cached_tokens": 9216
+  },
+  "total_tokens": 10069
+ },
+ "settings_refused": [],
+ "text": "{\n  \"fields\": {\n    \"title\": {\n      \"value\": \"Protecting livelihoods and assets at risk from Glacial Lake Outburst Floods (GLOFs) and climate change-induced flooding in glacial river basins of Nepal\",\n      \"page\": 1,\n      \"quote\": \"FP272: Protecting livelihoods and assets at risk from Glacial Lake Outburst Floods (GLOFs) and climate change-induced flooding in glacial river basins of Nepal\"\n    },\n    \"entity\": {\n      \"value\": \"United Nations Development Programme (UNDP)\",\n      \"page\": 1,\n      \"quote\": \"Nepal | United Nations Development Programme (UNDP)| Decision B.42/06\"\n    },\n    \"countries\": {\n      \"value\": [\"Nepal\"],\n      \"page\": 1,\n      \"quote\": \"FP272: Protecting livelihoods and assets at risk from Glacial Lake Outburst Floods (GLOFs) and climate change-induced flooding in glacial river basins of Nepal\\nNepal | United Nations Development Programme (UNDP)\"\n    },\n    \"sector\": {\n      \"value\": \"Public\",\n      \"page\": 3,\n      \"quote\": \"A.2. Public or private sector Public\"\n    },\n    \"theme\": {\n      \"value\": \"Adaptation\",\n      \"page\": 3,\n      \"quote\": \"☒ Most vulnerable people and communities 55 % 35 %\\n☒ Infrastructure and built environment 25 % 35 %\\n☒ Ecosystems and ecosystem services 20 % 30 %\"\n    },\n    \"size\": {\n      \"value\": \"Small\",\n      \"page\": 3,\n      \"quote\": \"A.9. Project size Small (Upto USD 50 million)\"\n    },\n    \"risk_category\": {\n      \"value\": \"B\",\n      \"page\": 3,\n      \"quote\": \"A.14. ESS category B\"\n    },\n    \"result_areas\": {\n      \"value\": [\n        \"Livelihoods of people and communities\",\n        \"Infrastructure and built environment\",\n        \"Ecosystems and ecosystem services\"\n      ],\n      \"page\": 3,\n      \"quote\": \"☒ Most vulnerable people and communities 55 % 35 %\\n☒ Infrastructure and built environment 25 % 35 %\\n☒ Ecosystems and ecosystem services 20 % 30 %\"\n    },\n    \"gcf_funding\": {\n      \"value\": {\n        \"amount\": 36158230,\n        \"currency\": \"USD\"\n      },\n      \"page\": 3,\n      \"quote\": \"A.8. Total GCF funding requested 36,158,230 USD\"\n    },\n    \"direct_beneficiaries\": {\n      \"value\": 385956,\n      \"page\": 17,\n      \"quote\": \"The project will directly benefit 385,956 people of Nepal (55% women and 45% men, 1.3% of the total population of Nepal) by reducing their exposure to GLOFs\"\n    },\n    \"lifetime_co2_t\": {\n      \"value\": -100104,\n      \"page\": 76,\n      \"quote\": \"Project Lifespan:\\n-100,104 tCO2-e\\nTargets for Carbon sequestration were estimated using the FAO ExACT tool.\"\n    }\n  }\n}"
+}

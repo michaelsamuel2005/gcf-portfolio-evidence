@@ -1,0 +1,38 @@
+{
+ "ref": "FP231",
+ "way": "retrieved",
+ "run": 3,
+ "prompt_version": "2026-12-30.1",
+ "pages": [
+  1,
+  2,
+  4,
+  5,
+  15,
+  18,
+  35,
+  36,
+  47,
+  74,
+  81
+ ],
+ "model": "gpt-4.1-mini-2025-04-14",
+ "fingerprint": "fp_9f78d4b1c6",
+ "usage": {
+  "completion_tokens": 490,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens": 6791,
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cached_tokens": 6656
+  },
+  "total_tokens": 7281
+ },
+ "settings_refused": [],
+ "text": "{\n  \"fields\": {\n    \"title\": {\n      \"value\": \"Accelerating Solar Action Program (ASAP)\",\n      \"page\": 2,\n      \"quote\": \"Project/Programme title: Accelerating Solar Action Program (ASAP)\"\n    },\n    \"entity\": {\n      \"value\": \"Ecobank Ghana Limited\",\n      \"page\": 2,\n      \"quote\": \"Accredited Entity: Ecobank Ghana Limited\"\n    },\n    \"countries\": {\n      \"value\": [\"Ghana\"],\n      \"page\": 2,\n      \"quote\": \"Country(ies): Ghana\"\n    },\n    \"sector\": {\n      \"value\": \"Private\",\n      \"page\": 4,\n      \"quote\": \"A.2. Public or private sector Private\"\n    },\n    \"theme\": {\n      \"value\": \"Mitigation\",\n      \"page\": 4,\n      \"quote\": \"Mitigation total 100 % 100 % ☒ Energy generation and access 100 % 100 %\"\n    },\n    \"size\": {\n      \"value\": \"Small\",\n      \"page\": 4,\n      \"quote\": \"A.9. Project size Small (Upto USD 50 million)\"\n    },\n    \"risk_category\": {\n      \"value\": \"I-2\",\n      \"page\": 5,\n      \"quote\": \"A.14. ESS category I-2\"\n    },\n    \"result_areas\": {\n      \"value\": [\"Energy generation and access\"],\n      \"page\": 4,\n      \"quote\": \"☒ Energy generation and access 100 % 100 %\"\n    },\n    \"gcf_funding\": {\n      \"value\": {\n        \"amount\": 16190000,\n        \"currency\": \"USD\"\n      },\n      \"page\": 4,\n      \"quote\": \"A.8. Total GCF funding requested _____ USD 16.19 Million\"\n    },\n    \"direct_beneficiaries\": {\n      \"value\": 2272,\n      \"page\": 36,\n      \"quote\": \"1,617 households’ beneficiaries ... 765 MSME beneficiaries\"\n    },\n    \"lifetime_co2_t\": {\n      \"value\": 417452,\n      \"page\": 4,\n      \"quote\": \"417,452 tCO2 eq over the lifetime of the solar systems installed.\"\n    }\n  }\n}"
+}

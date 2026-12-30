@@ -1,0 +1,39 @@
+{
+ "ref": "FP278",
+ "way": "retrieved",
+ "run": 3,
+ "prompt_version": "2026-12-30.1",
+ "pages": [
+  1,
+  2,
+  3,
+  5,
+  6,
+  8,
+  14,
+  16,
+  46,
+  54,
+  66,
+  69
+ ],
+ "model": "gpt-4.1-mini-2025-04-14",
+ "fingerprint": "fp_9f78d4b1c6",
+ "usage": {
+  "completion_tokens": 590,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens": 9109,
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cached_tokens": 8960
+  },
+  "total_tokens": 9699
+ },
+ "settings_refused": [],
+ "text": "{\"fields\": {\"title\": {\"value\": \"Adaptation of agricultural value chains to climate change in Madagascar – PrAda 2+\", \"page\": 1, \"quote\": \"FP278: Adaptation of agricultural value chains to climate change in Madagascar – PrAda 2+\"}, \"entity\": {\"value\": \"Deutsche Gesellschaft für Internationale Zusammenarbeit (GIZ) GmbH\", \"page\": 1, \"quote\": \"Madagascar | Deutsche Gesellschaft für Internationale Zusammenarbeit (GIZ) GmbH | Decision\"}, \"countries\": {\"value\": [\"Madagascar\"], \"page\": 6, \"quote\": \"The proposed project will target six regions of Madagascar: Androy and Anosy in the southern part of the country, Atsimo-Atsinanana, Vatovavy, and Fitovinany (previously Vatovavy-Fitovinany) in the south-eastern part, and Atsinanana in the eastern part\"}, \"sector\": {\"value\": \"Public\", \"page\": 3, \"quote\": \"A.2. Public or private sector Public\"}, \"theme\": {\"value\": \"Adaptation\", \"page\": 3, \"quote\": \"Adaptation total 100 % 100 % ☒ Most vulnerable people and communities 80 % 80 % ☒ Health and well-being, and food and water security 20 % 20 %\"}, \"size\": {\"value\": \"Medium\", \"page\": 3, \"quote\": \"A.9. Project size Medium (Upto USD 250 million)\"}, \"risk_category\": {\"value\": \"B\", \"page\": 3, \"quote\": \"A.14. ESS category B\"}, \"result_areas\": {\"value\": [\"Livelihoods of people and communities\", \"Health, food, and water security\"], \"page\": 3, \"quote\": \"☒ Most vulnerable people and communities 80 % 80 % ☒ Health and well-being, and food and water security 20 % 20 %\"}, \"gcf_funding\": {\"value\": {\"amount\": 43623766, \"currency\": \"EUR\"}, \"page\": 3, \"quote\": \"A.8. Total GCF funding requested 43,623,766.13 Euros\"}, \"direct_beneficiaries\": {\"value\": 314800, \"page\": 46, \"quote\": \"Direct Beneficiaries: 120,000 (of whom 50% are women) ... Total Direct Beneficiaries: 314,800 (of whom 50% are women)\"}, \"lifetime_co2_t\": {\"value\": 275800, \"page\": 54, \"quote\": \"Co-benefit 2: Enhanced carbon sequestration through CRA practices Tonnes of additional CO2e sequestered through CRA practices ... 275,800 (for project lifespan)\"}}}"
+}

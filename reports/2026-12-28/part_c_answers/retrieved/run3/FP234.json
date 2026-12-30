@@ -1,0 +1,39 @@
+{
+ "ref": "FP234",
+ "way": "retrieved",
+ "run": 3,
+ "prompt_version": "2026-12-30.1",
+ "pages": [
+  1,
+  3,
+  4,
+  14,
+  15,
+  24,
+  35,
+  36,
+  41,
+  55,
+  83,
+  86
+ ],
+ "model": "gpt-4.1-mini-2025-04-14",
+ "fingerprint": "fp_9f78d4b1c6",
+ "usage": {
+  "completion_tokens": 497,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens": 11999,
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cached_tokens": 11776
+  },
+  "total_tokens": 12496
+ },
+ "settings_refused": [],
+ "text": "{\n  \"fields\": {\n    \"title\": {\n      \"value\": \"Tonga Coastal Resilience\",\n      \"page\": 1,\n      \"quote\": \"FP234: Tonga Coastal Resilience\"\n    },\n    \"entity\": {\n      \"value\": \"United Nations Development Programme (UNDP)\",\n      \"page\": 4,\n      \"quote\": \"United Nations Development Programme (UNDP)\"\n    },\n    \"countries\": {\n      \"value\": [\"Tonga\"],\n      \"page\": 1,\n      \"quote\": \"Tonga | United Nations Development Programme\"\n    },\n    \"sector\": {\n      \"value\": \"Public\",\n      \"page\": 3,\n      \"quote\": \"A.2. Public or private sector Public\"\n    },\n    \"theme\": {\n      \"value\": \"Adaptation\",\n      \"page\": 3,\n      \"quote\": \"☒ Most vulnerable people and communities 60 % 85 % ... ☒ Infrastructure and built environment 40 % 15 %\"\n    },\n    \"size\": {\n      \"value\": \"Small\",\n      \"page\": 3,\n      \"quote\": \"A.9. Project size Small (Upto USD 50 million)\"\n    },\n    \"risk_category\": {\n      \"value\": \"B\",\n      \"page\": 4,\n      \"quote\": \"A.14. ESS category B\"\n    },\n    \"result_areas\": {\n      \"value\": [\n        \"Livelihoods of people and communities\",\n        \"Infrastructure and built environment\"\n      ],\n      \"page\": 3,\n      \"quote\": \"☒ Most vulnerable people and communities 60 % 85 % ... ☒ Infrastructure and built environment 40 % 15 %\"\n    },\n    \"gcf_funding\": {\n      \"value\": {\n        \"amount\": 22656409,\n        \"currency\": \"USD\"\n      },\n      \"page\": 3,\n      \"quote\": \"A.8. Total GCF funding requested 22,656,409 USD\"\n    },\n    \"direct_beneficiaries\": {\n      \"value\": 3608,\n      \"page\": 3,\n      \"quote\": \"3,608 direct beneficiaries (of which 1,804 are women)\"\n    },\n    \"lifetime_co2_t\": {\n      \"value\": null,\n      \"page\": null,\n      \"quote\": null\n    }\n  }\n}"
+}

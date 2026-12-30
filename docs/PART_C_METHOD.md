@@ -62,6 +62,21 @@ how often a page that states the published figure is among the pages each way re
 - **A pinned reader.** The PDF library is pinned to one version, and the hash of every document's text is saved
   in `part_c_texts.csv`, so a later run can tell whether it read the same text.
 
+## Seen after the run, and left as it is
+
+The held-back scores are known, so the scoring rules, the prompt and the choice of pages stay as they were. These
+points would be changed in a next version, and tested on new documents:
+
+- Three answers repeated a control character until the length limit. A second request for an unreadable answer would
+  recover them.
+- The published tables call Nauru "Naoero", and the list of other country names does not have "Nauru". One correct list of
+  countries (FP259) therefore counts as different.
+- "Food and Agriculture Organization of the UN" (FP116) counts as different from the published name, which writes
+  "United Nations" in full.
+- Some forms give the number of direct and indirect beneficiaries together. The model sometimes reports that total as
+  the direct number.
+- The safeguards category often stands deep in the 2015 layout of the form, on a page that was not among those sent.
+
 ## What it is not
 
 A score against published values on 40 documents from one download. It is not an evaluation of the Green Climate

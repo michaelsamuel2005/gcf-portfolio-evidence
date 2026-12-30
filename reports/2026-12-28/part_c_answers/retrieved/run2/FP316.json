@@ -1,0 +1,39 @@
+{
+ "ref": "FP316",
+ "way": "retrieved",
+ "run": 2,
+ "prompt_version": "2026-12-30.1",
+ "pages": [
+  1,
+  3,
+  4,
+  5,
+  39,
+  50,
+  63,
+  74,
+  81,
+  87,
+  127,
+  132
+ ],
+ "model": "gpt-4.1-mini-2025-04-14",
+ "fingerprint": "fp_9f78d4b1c6",
+ "usage": {
+  "completion_tokens": 558,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens": 9904,
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cached_tokens": 9728
+  },
+  "total_tokens": 10462
+ },
+ "settings_refused": [],
+ "text": "{\n  \"fields\": {\n    \"title\": {\n      \"value\": \"Fiji Coral Reef Resilience Project\",\n      \"page\": 1,\n      \"quote\": \"FP316: Fiji Coral Reef Resilience Project\"\n    },\n    \"entity\": {\n      \"value\": \"World Wildlife Fund, Inc. (WWF)\",\n      \"page\": 1,\n      \"quote\": \"Fiji | World Wildlife Fund, Inc. (WWF) | Decision B.46/04\"\n    },\n    \"countries\": {\n      \"value\": [\"Fiji\"],\n      \"page\": 1,\n      \"quote\": \"FP316: Fiji Coral Reef Resilience Project\"\n    },\n    \"sector\": {\n      \"value\": \"Public\",\n      \"page\": 3,\n      \"quote\": \"A.2. Public or private sector Public\"\n    },\n    \"theme\": {\n      \"value\": \"Adaptation\",\n      \"page\": 3,\n      \"quote\": \"This project is adaptation driven with associated mitigation co-benefits.\"\n    },\n    \"size\": {\n      \"value\": \"Small\",\n      \"page\": 3,\n      \"quote\": \"A.9. Project size Small (Upto USD 50 million)\"\n    },\n    \"risk_category\": {\n      \"value\": \"B\",\n      \"page\": 4,\n      \"quote\": \"A.14. ESS category B\"\n    },\n    \"result_areas\": {\n      \"value\": [\n        \"Livelihoods of people and communities\",\n        \"Infrastructure and built environment\",\n        \"Ecosystems and ecosystem services\"\n      ],\n      \"page\": 3,\n      \"quote\": \"☒ Most vulnerable people and communities 56% 26% ☒ Infrastructure and built environment 22% 37% ☒ Ecosystems and ecosystem services 22% 37%\"\n    },\n    \"gcf_funding\": {\n      \"value\": {\n        \"amount\": 35216408,\n        \"currency\": \"USD\"\n      },\n      \"page\": 3,\n      \"quote\": \"A.8. Total GCF funding requested 35,216,408 USD\"\n    },\n    \"direct_beneficiaries\": {\n      \"value\": 359589,\n      \"page\": 3,\n      \"quote\": \"A.6. Expected adaptation outcome ... 359,589 people (183,390 men and 176,199 women)\"\n    },\n    \"lifetime_co2_t\": {\n      \"value\": 1180426,\n      \"page\": 3,\n      \"quote\": \"A.5. Expected mitigation outcome ... 1,180,426 tCO2e (30 years)\"\n    }\n  }\n}"
+}

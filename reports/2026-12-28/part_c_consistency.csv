@@ -1,1 +1,5 @@
-
+system,set,pairs_with_all_runs,same_in_every_run,share_same,values_given,values_grounded,share_grounded
+"model, first pages",development,330,318,0.963636,837,664,0.793309
+"model, first pages",held back,110,105,0.954545,290,218,0.751724
+"model, retrieved pages",development,330,300,0.909091,864,669,0.774306
+"model, retrieved pages",held back,110,109,0.990909,307,213,0.693811

@@ -1,0 +1,35 @@
+{
+ "ref": "SAP046",
+ "way": "retrieved",
+ "run": 1,
+ "prompt_version": "2026-12-30.1",
+ "pages": [
+  1,
+  3,
+  6,
+  17,
+  22,
+  25,
+  31,
+  32
+ ],
+ "model": "gpt-4.1-mini-2025-04-14",
+ "fingerprint": "fp_9f78d4b1c6",
+ "usage": {
+  "completion_tokens": 529,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens": 7377,
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cached_tokens": 0
+  },
+  "total_tokens": 7906
+ },
+ "settings_refused": [],
+ "text": "{\"fields\": {\"title\": {\"value\": \"Strengthening Climate Information and Multi-Hazard Early Warning Systems for Increased Resilience in Azerbaijan\", \"page\": 1, \"quote\": \"SAP046: Strengthening Climate Information and Multi-Hazard Early Warning Systems for Increased Resilience in Azerbaijan\"}, \"entity\": {\"value\": \"United Nations Environment Programme (UNEP)\", \"page\": 3, \"quote\": \"A.16. Executing Entity information UNEP (through its Regional Office for Europe)\"}, \"countries\": {\"value\": [\"Azerbaijan\"], \"page\": 1, \"quote\": \"Azerbaijan | United Nations Environment Programme | Decision B.40/05\"}, \"sector\": {\"value\": \"Public\", \"page\": 3, \"quote\": \"A.4. Public or private sector ☒ Public sector ☐ Private sector\"}, \"theme\": {\"value\": \"Adaptation\", \"page\": 3, \"quote\": \"A.6. Result area(s) ... ☒ Most vulnerable people and communities 50 % ... ☒ Health and well-being, and food and water security 50 %\"}, \"size\": {\"value\": \"Medium\", \"page\": null, \"quote\": null}, \"risk_category\": {\"value\": \"C\", \"page\": 3, \"quote\": \"A.2. Is the Environmental and Social Safeguards Category C or I-3? Yes ☒ No ☐\"}, \"result_areas\": {\"value\": [\"Livelihoods of people and communities\", \"Health, food, and water security\"], \"page\": 3, \"quote\": \"A.6. Result area(s) ... ☒ Most vulnerable people and communities 50 % ... ☒ Health and well-being, and food and water security 50 %\"}, \"gcf_funding\": {\"value\": {\"amount\": 24994797, \"currency\": \"USD\"}, \"page\": 3, \"quote\": \"A.8.2 Total GCF funding requested (max USD 25M) Amount: 24,994,797.30 USD\"}, \"direct_beneficiaries\": {\"value\": 5710000, \"page\": 3, \"quote\": \"A.7.2 Expected adaptation outcome ... Direct: 5.71 million\"}, \"lifetime_co2_t\": {\"value\": null, \"page\": 3, \"quote\": \"A.7.1. Expected mitigation outcome (Core indicator 1: GHG emissions reduced, avoided or removed / sequestered) N/A\"}}}"
+}

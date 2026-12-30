@@ -1,0 +1,33 @@
+{
+ "ref": "FP316",
+ "way": "first",
+ "run": 1,
+ "prompt_version": "2026-12-30.1",
+ "pages": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6
+ ],
+ "model": "gpt-4.1-mini-2025-04-14",
+ "fingerprint": "fp_9f78d4b1c6",
+ "usage": {
+  "completion_tokens": 506,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens": 4403,
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cached_tokens": 0
+  },
+  "total_tokens": 4909
+ },
+ "settings_refused": [],
+ "text": "{\"fields\": {\"title\": {\"value\": \"Fiji Coral Reef Resilience Project\", \"page\": 1, \"quote\": \"FP316: Fiji Coral Reef Resilience Project\"}, \"entity\": {\"value\": \"World Wildlife Fund, Inc. (WWF)\", \"page\": 1, \"quote\": \"Fiji | World Wildlife Fund, Inc. (WWF) | Decision B.46/04\"}, \"countries\": {\"value\": [\"Fiji\"], \"page\": 1, \"quote\": \"FP316: Fiji Coral Reef Resilience Project\\nFiji | World Wildlife Fund, Inc. (WWF)\"}, \"sector\": {\"value\": \"Public\", \"page\": 3, \"quote\": \"A.2. Public or private sector Public\"}, \"theme\": {\"value\": \"Cross-cutting\", \"page\": 3, \"quote\": \"This project is adaptation driven with associated mitigation co-benefits.\"}, \"size\": {\"value\": \"Small\", \"page\": 3, \"quote\": \"A.9. Project size Small (Upto USD 50 million)\"}, \"risk_category\": {\"value\": \"A\", \"page\": 4, \"quote\": \"A.14. ESS category\\nRefer to the AE’s safeguard policy and GCF ESS Standards to assess your FP category.\\nB\"}, \"result_areas\": {\"value\": [\"Livelihoods of people and communities\", \"Infrastructure and built environment\", \"Ecosystems and ecosystem services\"], \"page\": 3, \"quote\": \"☒ Most vulnerable people and communities 56% 26%\\n☒ Infrastructure and built environment 22% 37%\\n☒ Ecosystems and ecosystem services 22% 37%\"}, \"gcf_funding\": {\"amount\": 35216408, \"currency\": \"USD\", \"page\": 3, \"quote\": \"A.8. Total GCF funding requested 35,216,408 USD\"}, \"direct_beneficiaries\": {\"value\": 359589, \"page\": 3, \"quote\": \"A.6. Expected adaptation outcome\\n359,589 people (183,390 men and 176,199 women)\"}, \"lifetime_co2_t\": {\"value\": 393468, \"page\": 3, \"quote\": \"A.5. Expected mitigation outcome\\nMitigation co-benefits:\\n393,468 tCO2e (10 years)\"}}}"
+}

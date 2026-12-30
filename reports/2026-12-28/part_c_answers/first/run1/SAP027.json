@@ -1,0 +1,33 @@
+{
+ "ref": "SAP027",
+ "way": "first",
+ "run": 1,
+ "prompt_version": "2026-12-30.1",
+ "pages": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6
+ ],
+ "model": "gpt-4.1-mini-2025-04-14",
+ "fingerprint": "fp_9f78d4b1c6",
+ "usage": {
+  "completion_tokens": 514,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens": 3500,
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cached_tokens": 0
+  },
+  "total_tokens": 4014
+ },
+ "settings_refused": [],
+ "text": "{\"fields\": {\"title\": {\"value\": \"Solomon Islands Knowledge-Action-Sustainability for Resilient Villages (SOLKAS) Project\", \"page\": 1, \"quote\": \"SAP027: Solomon Islands Knowledge-Action-Sustainability for Resilient Villages (SOLKAS) Project\"}, \"entity\": {\"value\": \"Save the Children Australia (SCA)\", \"page\": 1, \"quote\": \"Solomon Islands | Save the Children Australia (SCA) | Decision B.36/05\"}, \"countries\": {\"value\": [\"Solomon Islands\"], \"page\": 6, \"quote\": \"Entity: Government of the Solomon Islands acting through its Ministry of Environment, Climate Change, Disaster Management, and Meteorology (MECDM)\"}, \"sector\": {\"value\": \"Public\", \"page\": 5, \"quote\": \"A.4. Public or private sector ☒ Public sector ☐ Private sector\"}, \"theme\": {\"value\": \"Adaptation\", \"page\": 5, \"quote\": \"☒ Most vulnerable people and communities 60 % 60 % ☒ Health and well-being, and food and water security 40 % 40 %\"}, \"size\": {\"value\": \"Medium\", \"page\": null, \"quote\": null}, \"risk_category\": {\"value\": \"C\", \"page\": 5, \"quote\": \"A.2. Is the Environmental and Social Safeguards Category C or I-3? Yes ☒ No ☐\"}, \"result_areas\": {\"value\": [\"Livelihoods of people and communities\", \"Health, food, and water security\"], \"page\": 5, \"quote\": \"☒ Most vulnerable people and communities 60 % 60 % ☒ Health and well-being, and food and water security 40 % 40 %\"}, \"gcf_funding\": {\"amount\": 24965114, \"currency\": \"USD\", \"page\": 6, \"quote\": \"A.8.2 Total GCF funding requested Amount: 24,965,114 USD\"}, \"direct_beneficiaries\": {\"value\": 185102, \"page\": 5, \"quote\": \"185,102 direct beneficiaries\"}, \"lifetime_co2_t\": {\"value\": null, \"page\": 5, \"quote\": \"A.7.1. Expected mitigation outcome (Core indicator 1: GHG emissions reduced, avoided or removed / sequestered)\"}}}"
+}

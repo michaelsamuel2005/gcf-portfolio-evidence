@@ -1,0 +1,33 @@
+{
+ "ref": "FP085",
+ "way": "first",
+ "run": 2,
+ "prompt_version": "2026-12-30.1",
+ "pages": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6
+ ],
+ "model": "gpt-4.1-mini-2025-04-14",
+ "fingerprint": "fp_9f78d4b1c6",
+ "usage": {
+  "completion_tokens": 450,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens": 2986,
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cached_tokens": 2816
+  },
+  "total_tokens": 3436
+ },
+ "settings_refused": [],
+ "text": "{\"fields\": {\"title\": {\"value\": \"Green BRT Karachi\", \"page\": 4, \"quote\": \"A.1.1. Project / programme title Green BRT Karachi\"}, \"entity\": {\"value\": \"Asian Development Bank\", \"page\": 4, \"quote\": \"A.1.5. Accredited entity Asian Development Bank\"}, \"countries\": {\"value\": [\"Pakistan\"], \"page\": 4, \"quote\": \"A.1.3. Country (ies) / region Pakistan\"}, \"sector\": {\"value\": \"Public\", \"page\": null, \"quote\": null}, \"theme\": {\"value\": \"Mitigation\", \"page\": 4, \"quote\": \"A.1.8. Mitigation / adaptation focus ☒ Mitigation ☐ Adaptation ☐ Cross-cutting\"}, \"size\": {\"value\": \"Large\", \"page\": 4, \"quote\": \"A.1.7. Project size category (Total investment, million USD) X Large (>250)\"}, \"risk_category\": {\"value\": null, \"page\": null, \"quote\": null}, \"result_areas\": {\"value\": [\"Transport\"], \"page\": 4, \"quote\": \"A.1.11. Results areas(mark all that apply) ☒ Low emission transport (E.g. high-speed rail, rapid bus system, etc.)\"}, \"gcf_funding\": {\"value\": {\"amount\": 49000000, \"currency\": \"USD\"}, \"page\": 5, \"quote\": \"The total project cost is 583.5 MUSD of which 49 MUSD are requested from the GCF (37.2 MUSD as concessional loan and 11.8 MUSD as grant).\"}, \"direct_beneficiaries\": {\"value\": 1500000, \"page\": 5, \"quote\": \"directly benefitting 1.5 million residents of Karachi.\"}, \"lifetime_co2_t\": {\"value\": 2600000, \"page\": 5, \"quote\": \"The project has a direct GHG reduction impact of 2.6 MtCO2e over 30 years.\"}}}"
+}

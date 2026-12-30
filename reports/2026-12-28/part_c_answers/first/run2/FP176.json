@@ -1,0 +1,33 @@
+{
+ "ref": "FP176",
+ "way": "first",
+ "run": 2,
+ "prompt_version": "2026-12-30.1",
+ "pages": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6
+ ],
+ "model": "gpt-4.1-mini-2025-04-14",
+ "fingerprint": "fp_9f78d4b1c6",
+ "usage": {
+  "completion_tokens": 540,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens": 4562,
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cached_tokens": 4352
+  },
+  "total_tokens": 5102
+ },
+ "settings_refused": [],
+ "text": "{\"fields\": {\"title\": {\"value\": \"Hydro-agricultural development with smart agriculture practices resilient to climate change in Niger\", \"page\": 1, \"quote\": \"FP176: Hydro-agricultural development with smart agriculture practices resilient to climate change in Niger\"}, \"entity\": {\"value\": \"Banque Ouest Africaine de Développement (BOAD)\", \"page\": 1, \"quote\": \"Niger (the) | Banque Ouest Africaine de Développement (BOAD)\"}, \"countries\": {\"value\": [\"Niger\"], \"page\": 1, \"quote\": \"FP176: Hydro-agricultural development with smart agriculture practices resilient to climate change in Niger\"}, \"sector\": {\"value\": \"Public\", \"page\": 3, \"quote\": \"A.2. Public or private sector Public\"}, \"theme\": {\"value\": \"Cross-cutting\", \"page\": 3, \"quote\": \"Mitigation: Reduced emissions from: ☒ Energy access and power generation: ... Adaptation: Increased resilience of: ☒ Most vulnerable people, communities, and regions: ☒ Health and well-being, and food and water security:\"}, \"size\": {\"value\": \"Medium\", \"page\": 3, \"quote\": \"A.9. Project size Medium (Up to USD 250 million)\"}, \"risk_category\": {\"value\": \"B\", \"page\": 3, \"quote\": \"A.14. ESS category B\"}, \"result_areas\": {\"value\": [\"Energy generation and access\", \"Livelihoods of people and communities\", \"Health, food, and water security\"], \"page\": 3, \"quote\": \"Mitigation: Reduced emissions from: ☒ Energy access and power generation: ... Adaptation: Increased resilience of: ☒ Most vulnerable people, communities, and regions: ☒ Health and well-being, and food and water security:\"}, \"gcf_funding\": {\"value\": {\"amount\": 30138772, \"currency\": \"EUR\"}, \"page\": 3, \"quote\": \"A.8. Total GCF funding requested 30,138,772 Euros\"}, \"direct_beneficiaries\": {\"value\": 121615, \"page\": 3, \"quote\": \"A.6. Expected adaptation impact 1 121 615 (121 615 Direct beneficiary and 1 000 000 indirect beneficiaries)\"}, \"lifetime_co2_t\": {\"value\": 227551, \"page\": 3, \"quote\": \"A.5. Expected mitigation impact 227,551 tCO2eq\"}}}"
+}
