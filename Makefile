@@ -1,6 +1,6 @@
 SNAPSHOT ?= 2026-12-28
 
-.PHONY: install test part-a part-b check-b metadata changes fixtures
+.PHONY: install test part-a part-b check-b part-c-rules part-c-report metadata changes fixtures
 
 install:
 	python -m pip install -e ".[dev]"
@@ -19,6 +19,14 @@ part-b:
 # work the Part B statistics out again and compare them with the saved tables
 check-b:
 	python -m gcf_portfolio.part_b --snapshot $(SNAPSHOT) --check
+
+# Part C without a model: page texts, rule-based baseline, scores and report
+part-c-rules:
+	python -m gcf_portfolio.part_c rules --snapshot $(SNAPSHOT)
+
+# Part C scores and report again from the kept model answers
+part-c-report:
+	python -m gcf_portfolio.part_c report --snapshot $(SNAPSHOT)
 
 # rewrite metadata/ from the code
 metadata:
