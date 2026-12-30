@@ -1,0 +1,14 @@
+table,one_row_is,key,columns,source
+projects,One funded activity (project or programme),ref,26,Funded-activities file saved from https://api.gcfund.org/v1/projects
+project_countries,One project and one of its countries,"ref, iso3",11,"Funded-activities file saved from https://api.gcfund.org/v1/projects, the Countries list of each project"
+project_entities,One project and its accredited entity,"ref, entity_id",11,"Funded-activities file saved from https://api.gcfund.org/v1/projects, the Entities list of each project"
+funding_lines,"One funding line of a project, as listed under one Board meeting","budget_id, board_meeting",11,"Funded-activities file saved from https://api.gcfund.org/v1/projects, the Funding list of each project"
+disbursements,One disbursement row of a project,disbursement_id,9,"Funded-activities file saved from https://api.gcfund.org/v1/projects, the Disbursements list of each project"
+result_areas,One project and one result area,"ref, area",4,"Funded-activities file saved from https://api.gcfund.org/v1/projects, the ResultAreas list of each project"
+project_summary,"One project, with values worked out from the other tables",ref,56,"The tables above, grouped and merged"
+odl_funded_activities,One project in the Open Data Library's list of funded activities,ref,13,Open Data Library export (https://data.greenclimate.fund/public/data/projects)
+readiness,One row of the Readiness export,row,16,Open Data Library export (https://data.greenclimate.fund/public/data/readiness)
+readiness_countries,One Readiness row and one country named in it,"row, country",6,"The readiness table, with multi-country rows split"
+accredited_entities,One entity in the Entities export,entity_acronym,12,Open Data Library export (https://data.greenclimate.fund/public/data/entities)
+countries,One country in the Countries export,iso3,10,Open Data Library export (https://data.greenclimate.fund/public/data/countries)
+parse_issues,One source value that could not be read,,4,Written while the tables are built

@@ -1,0 +1,1335 @@
+[
+ {
+  "ApprovalDate": "2022-03-17T00:00:00.000Z",
+  "ApprovedRef": "FP901",
+  "BoardMeeting": "B.31",
+  "Countries": [
+   {
+    "CountryID": 1,
+    "CountryName": "Kenya",
+    "ISO3": "KEN",
+    "Region": "Africa",
+    "LDCs": false,
+    "SIDS": false,
+    "Financing": [
+     {
+      "CoFinancing": 2000000,
+      "Currency": "USD",
+      "GCF": 10000000,
+      "Total": 12000000
+     }
+    ]
+   }
+  ],
+  "DateCancelled": null,
+  "DateClosing": "2027-09-01T00:00:00.000Z",
+  "DateCompletion": "2027-09-01T00:00:00.000Z",
+  "DateImplementationStart": "2022-09-01T00:00:00.000Z",
+  "DirectBeneficiaries": 1000,
+  "Disbursements": [
+   {
+    "AmountDisbursed": 3000000,
+    "AmountDisbursedUSDeq": 3000000,
+    "Currency": "USD",
+    "CurrentExchangeRate": {
+     "CurrencyCode": "USD",
+     "EffectiveDate": "2026-12-15",
+     "ExchangeRate": 1,
+     "Source": "Made-up"
+    },
+    "Entity": "MNE",
+    "ProjectDisbursementID": 1,
+    "DateEffective": "2022-10-05"
+   },
+   {
+    "AmountDisbursed": 2500000.0,
+    "AmountDisbursedUSDeq": 2500000.0,
+    "Currency": "USD",
+    "CurrentExchangeRate": {
+     "CurrencyCode": "USD",
+     "EffectiveDate": "2026-12-15",
+     "ExchangeRate": 1,
+     "Source": "Made-up"
+    },
+    "Entity": "MNE",
+    "ProjectDisbursementID": 2,
+    "DateEffective": "2023-11-20"
+   }
+  ],
+  "DurationMonths": 60,
+  "EndDate": null,
+  "Entities": [
+   {
+    "Access": "Direct",
+    "AccreditationDate": "2019-07-08",
+    "Acronym": "MNE",
+    "ESS": "Made-up category",
+    "EntityID": 11,
+    "Name": "Made-up National Entity",
+    "Sector": "Public",
+    "Type": "National",
+    "FiduciaryStandards": [
+     {
+      "FiduciaryStandard": "Basic",
+      "Size": "Small"
+     },
+     {
+      "FiduciaryStandard": "Project Management",
+      "Size": "Small"
+     }
+    ]
+   }
+  ],
+  "Funding": [
+   {
+    "BM": "B.31",
+    "Budget": 10000000,
+    "BudgetUSDeq": 10000000,
+    "Currency": "USD",
+    "CurrentExchangeRate": {
+     "CurrencyCode": "USD",
+     "EffectiveDate": "2026-12-15",
+     "ExchangeRate": 1,
+     "Source": "Made-up"
+    },
+    "Instrument": "Grants",
+    "ProjectBudgetID": 1,
+    "Source": "GCF",
+    "SourceID": 5
+   },
+   {
+    "BM": "B.31",
+    "Budget": 2000000,
+    "BudgetUSDeq": 2000000,
+    "Currency": "USD",
+    "CurrentExchangeRate": {
+     "CurrencyCode": "USD",
+     "EffectiveDate": "2026-12-15",
+     "ExchangeRate": 1,
+     "Source": "Made-up"
+    },
+    "Instrument": "in-kind",
+    "ProjectBudgetID": 2,
+    "Source": "Co-Financing",
+    "SourceID": 9
+   }
+  ],
+  "IndirectBeneficiaries": 5000,
+  "LifeTimeCO2": null,
+  "ProjectName": "Made-up test project 1",
+  "ProjectURL": "https://example.org/made-up/FP901",
+  "ProjectsID": 90001,
+  "ResultAreas": [
+   {
+    "Area": "Energy generation and access",
+    "Type": "Mitigation",
+    "Value": "0.00%"
+   },
+   {
+    "Area": "Transport",
+    "Type": "Mitigation",
+    "Value": "0.00%"
+   },
+   {
+    "Area": "Buildings, cities, industries, and appliances",
+    "Type": "Mitigation",
+    "Value": "0.00%"
+   },
+   {
+    "Area": "Forest and land use",
+    "Type": "Mitigation",
+    "Value": "0.00%"
+   },
+   {
+    "Area": "Livelihoods of people and communities",
+    "Type": "Adaptation",
+    "Value": "60.00%"
+   },
+   {
+    "Area": "Health, food, and water security",
+    "Type": "Adaptation",
+    "Value": "40.00%"
+   },
+   {
+    "Area": "Infrastructure and built environment",
+    "Type": "Adaptation",
+    "Value": "0.00%"
+   },
+   {
+    "Area": "Ecosystems and ecosystem services",
+    "Type": "Adaptation",
+    "Value": "0.00%"
+   }
+  ],
+  "RiskCategory": "Category B",
+  "Sector": "Public",
+  "Size": "Small",
+  "StartDate": null,
+  "Status": "Under Implementation",
+  "Theme": "Adaptation",
+  "TotalCoFinancing": 2000000,
+  "TotalGCFFunding": 10000000,
+  "TotalValue": 12000000
+ },
+ {
+  "ApprovalDate": "2019-11-13T00:00:00.000Z",
+  "ApprovedRef": "FP902",
+  "BoardMeeting": "B.24",
+  "Countries": [
+   {
+    "CountryID": 2,
+    "CountryName": "Fiji",
+    "ISO3": "FJI",
+    "Region": "Asia and the Pacific",
+    "LDCs": false,
+    "SIDS": true,
+    "Financing": [
+     {
+      "CoFinancing": 60000000,
+      "Currency": "USD",
+      "GCF": 30000000,
+      "Total": 90000000
+     }
+    ]
+   },
+   {
+    "CountryID": 3,
+    "CountryName": "Malawi",
+    "ISO3": "MWI",
+    "Region": "Africa",
+    "LDCs": true,
+    "SIDS": false,
+    "Financing": [
+     {
+      "CoFinancing": 60000000,
+      "Currency": "USD",
+      "GCF": 30000000,
+      "Total": 90000000
+     }
+    ]
+   },
+   {
+    "CountryID": 4,
+    "CountryName": "Ghana",
+    "ISO3": "GHA",
+    "Region": "Africa",
+    "LDCs": false,
+    "SIDS": false,
+    "Financing": [
+     {
+      "CoFinancing": 80000000,
+      "Currency": "USD",
+      "GCF": 40000000,
+      "Total": 120000000
+     }
+    ]
+   }
+  ],
+  "DateCancelled": null,
+  "DateClosing": "2030-08-20T00:00:00.000Z",
+  "DateCompletion": "2030-08-20T00:00:00.000Z",
+  "DateImplementationStart": "2020-08-20T00:00:00.000Z",
+  "DirectBeneficiaries": 2000,
+  "Disbursements": [
+   {
+    "AmountDisbursed": 20000000,
+    "AmountDisbursedUSDeq": 20000000,
+    "Currency": "USD",
+    "CurrentExchangeRate": {
+     "CurrencyCode": "USD",
+     "EffectiveDate": "2026-12-15",
+     "ExchangeRate": 1,
+     "Source": "Made-up"
+    },
+    "Entity": "MIB",
+    "ProjectDisbursementID": 3,
+    "DateEffective": "2020-12-01"
+   },
+   {
+    "AmountDisbursed": 10000000,
+    "AmountDisbursedUSDeq": 12500000.0,
+    "Currency": "EUR",
+    "CurrentExchangeRate": {
+     "CurrencyCode": "EUR",
+     "EffectiveDate": "2026-12-15",
+     "ExchangeRate": 0.8,
+     "Source": "Made-up"
+    },
+    "Entity": "MIB",
+    "ProjectDisbursementID": 4,
+    "DateEffective": "2021-06-15"
+   },
+   {
+    "AmountDisbursed": 0,
+    "AmountDisbursedUSDeq": 0,
+    "Currency": "USD",
+    "CurrentExchangeRate": {
+     "CurrencyCode": "USD",
+     "EffectiveDate": "2026-12-15",
+     "ExchangeRate": 1,
+     "Source": "Made-up"
+    },
+    "Entity": "MIB",
+    "ProjectDisbursementID": 5
+   }
+  ],
+  "DurationMonths": 60,
+  "EndDate": null,
+  "Entities": [
+   {
+    "Access": "International",
+    "AccreditationDate": "2016-03-09",
+    "Acronym": "MIB",
+    "ESS": "Made-up category",
+    "EntityID": 12,
+    "Name": "Made-up International Bank",
+    "Sector": "Private",
+    "Type": "International",
+    "FiduciaryStandards": [
+     {
+      "FiduciaryStandard": "Basic",
+      "Size": "Small"
+     },
+     {
+      "FiduciaryStandard": "Project Management",
+      "Size": "Small"
+     }
+    ]
+   }
+  ],
+  "Funding": [
+   {
+    "BM": "B.24",
+    "Budget": 40000000,
+    "BudgetUSDeq": 50000000.0,
+    "Currency": "EUR",
+    "CurrentExchangeRate": {
+     "CurrencyCode": "EUR",
+     "EffectiveDate": "2026-12-15",
+     "ExchangeRate": 0.8,
+     "Source": "Made-up"
+    },
+    "Instrument": "Senior Loans",
+    "ProjectBudgetID": 3,
+    "Source": "GCF",
+    "SourceID": 5
+   },
+   {
+    "BM": "B.24",
+    "Budget": 50000000,
+    "BudgetUSDeq": 50000000,
+    "Currency": "USD",
+    "CurrentExchangeRate": {
+     "CurrencyCode": "USD",
+     "EffectiveDate": "2026-12-15",
+     "ExchangeRate": 1,
+     "Source": "Made-up"
+    },
+    "Instrument": "Equity",
+    "ProjectBudgetID": 4,
+    "Source": "GCF",
+    "SourceID": 5
+   },
+   {
+    "BM": "B.24",
+    "Budget": 200000000,
+    "BudgetUSDeq": 200000000,
+    "Currency": "USD",
+    "CurrentExchangeRate": {
+     "CurrencyCode": "USD",
+     "EffectiveDate": "2026-12-15",
+     "ExchangeRate": 1,
+     "Source": "Made-up"
+    },
+    "Instrument": "Senior Loans",
+    "ProjectBudgetID": 5,
+    "Source": "Co-Financing",
+    "SourceID": 9
+   }
+  ],
+  "IndirectBeneficiaries": 10000,
+  "LifeTimeCO2": 250000,
+  "ProjectName": "Made-up test project 2",
+  "ProjectURL": "https://example.org/made-up/FP902",
+  "ProjectsID": 90002,
+  "ResultAreas": [
+   {
+    "Area": "Energy generation and access",
+    "Type": "Mitigation",
+    "Value": "50.00%"
+   },
+   {
+    "Area": "Transport",
+    "Type": "Mitigation",
+    "Value": "0.00%"
+   },
+   {
+    "Area": "Buildings, cities, industries, and appliances",
+    "Type": "Mitigation",
+    "Value": "0.00%"
+   },
+   {
+    "Area": "Forest and land use",
+    "Type": "Mitigation",
+    "Value": "0.00%"
+   },
+   {
+    "Area": "Livelihoods of people and communities",
+    "Type": "Adaptation",
+    "Value": "0.00%"
+   },
+   {
+    "Area": "Health, food, and water security",
+    "Type": "Adaptation",
+    "Value": "50.00%"
+   },
+   {
+    "Area": "Infrastructure and built environment",
+    "Type": "Adaptation",
+    "Value": "0.00%"
+   },
+   {
+    "Area": "Ecosystems and ecosystem services",
+    "Type": "Adaptation",
+    "Value": "0.00%"
+   }
+  ],
+  "RiskCategory": "Intermediation 2",
+  "Sector": "Private",
+  "Size": "Large",
+  "StartDate": null,
+  "Status": "Under Implementation",
+  "Theme": "Cross-cutting",
+  "TotalCoFinancing": 200000000,
+  "TotalGCFFunding": 100000000,
+  "TotalValue": 300000000
+ },
+ {
+  "ApprovalDate": "2026-10-28T00:00:00.000Z",
+  "ApprovedRef": "SAP903",
+  "BoardMeeting": "B.46",
+  "Countries": [
+   {
+    "CountryID": 5,
+    "CountryName": "Nepal",
+    "ISO3": "NPL",
+    "Region": "Asia and the Pacific",
+    "LDCs": true,
+    "SIDS": false,
+    "Financing": [
+     {
+      "CoFinancing": 0,
+      "Currency": "USD",
+      "GCF": 9000000,
+      "Total": 9000000
+     }
+    ]
+   }
+  ],
+  "DateCancelled": null,
+  "DateClosing": null,
+  "DateCompletion": null,
+  "DateImplementationStart": null,
+  "DirectBeneficiaries": 3000,
+  "Disbursements": null,
+  "DurationMonths": 60,
+  "EndDate": null,
+  "Entities": [
+   {
+    "Access": "Direct",
+    "AccreditationDate": "2021-02-01",
+    "Acronym": "MRE",
+    "ESS": "Made-up category",
+    "EntityID": 13,
+    "Name": "Made-up Regional Entity",
+    "Sector": "Public",
+    "Type": "Regional",
+    "FiduciaryStandards": [
+     {
+      "FiduciaryStandard": "Basic",
+      "Size": "Small"
+     },
+     {
+      "FiduciaryStandard": "Project Management",
+      "Size": "Small"
+     }
+    ]
+   }
+  ],
+  "Funding": [
+   {
+    "BM": "B.46",
+    "Budget": 9000000,
+    "BudgetUSDeq": 9000000,
+    "Currency": "USD",
+    "CurrentExchangeRate": {
+     "CurrencyCode": "USD",
+     "EffectiveDate": "2026-12-15",
+     "ExchangeRate": 1,
+     "Source": "Made-up"
+    },
+    "Instrument": "Grants",
+    "ProjectBudgetID": 6,
+    "Source": "GCF",
+    "SourceID": 5
+   }
+  ],
+  "IndirectBeneficiaries": 15000,
+  "LifeTimeCO2": null,
+  "ProjectName": "Made-up test project 3",
+  "ProjectURL": "https://example.org/made-up/SAP903",
+  "ProjectsID": 90003,
+  "ResultAreas": [
+   {
+    "Area": "Energy generation and access",
+    "Type": "Mitigation",
+    "Value": "0.00%"
+   },
+   {
+    "Area": "Transport",
+    "Type": "Mitigation",
+    "Value": "0.00%"
+   },
+   {
+    "Area": "Buildings, cities, industries, and appliances",
+    "Type": "Mitigation",
+    "Value": "0.00%"
+   },
+   {
+    "Area": "Forest and land use",
+    "Type": "Mitigation",
+    "Value": "0.00%"
+   },
+   {
+    "Area": "Livelihoods of people and communities",
+    "Type": "Adaptation",
+    "Value": "0.00%"
+   },
+   {
+    "Area": "Health, food, and water security",
+    "Type": "Adaptation",
+    "Value": "0.00%"
+   },
+   {
+    "Area": "Infrastructure and built environment",
+    "Type": "Adaptation",
+    "Value": "0.00%"
+   },
+   {
+    "Area": "Ecosystems and ecosystem services",
+    "Type": "Adaptation",
+    "Value": "100.00%"
+   }
+  ],
+  "RiskCategory": "Category C",
+  "Sector": "Public",
+  "Size": "Micro",
+  "StartDate": null,
+  "Status": "Approved",
+  "Theme": "Adaptation",
+  "TotalCoFinancing": null,
+  "TotalGCFFunding": 9000000,
+  "TotalValue": 9000000
+ },
+ {
+  "ApprovalDate": "2020-11-13T00:00:00.000Z",
+  "ApprovedRef": "FP904B",
+  "BoardMeeting": "B.27",
+  "Countries": [
+   {
+    "CountryID": 6,
+    "CountryName": "Peru",
+    "ISO3": "PER",
+    "Region": "Latin America and the Caribbean",
+    "LDCs": false,
+    "SIDS": false,
+    "Financing": [
+     {
+      "CoFinancing": 5000000,
+      "Currency": "USD",
+      "GCF": 20000000,
+      "Total": 25000000
+     }
+    ]
+   }
+  ],
+  "DateCancelled": null,
+  "DateClosing": null,
+  "DateCompletion": null,
+  "DateImplementationStart": null,
+  "DirectBeneficiaries": 4000,
+  "Disbursements": null,
+  "DurationMonths": 60,
+  "EndDate": null,
+  "Entities": [
+   {
+    "Access": "International",
+    "AccreditationDate": "2015-07-09",
+    "Acronym": "MIA",
+    "ESS": "Made-up category",
+    "EntityID": 14,
+    "Name": "Made-up International Agency",
+    "Sector": "Public",
+    "Type": "International",
+    "FiduciaryStandards": [
+     {
+      "FiduciaryStandard": "Basic",
+      "Size": "Small"
+     },
+     {
+      "FiduciaryStandard": "Project Management",
+      "Size": "Small"
+     }
+    ]
+   }
+  ],
+  "Funding": null,
+  "IndirectBeneficiaries": 20000,
+  "LifeTimeCO2": 250000,
+  "ProjectName": "Made-up test project 4",
+  "ProjectURL": "https://example.org/made-up/FP904B",
+  "ProjectsID": 90004,
+  "ResultAreas": [
+   {
+    "Area": "Energy generation and access",
+    "Type": "Mitigation",
+    "Value": "0.00%"
+   },
+   {
+    "Area": "Transport",
+    "Type": "Mitigation",
+    "Value": "n/a"
+   },
+   {
+    "Area": "Buildings, cities, industries, and appliances",
+    "Type": "Mitigation",
+    "Value": "0.00%"
+   },
+   {
+    "Area": "Forest and land use",
+    "Type": "Mitigation",
+    "Value": "100.00%"
+   },
+   {
+    "Area": "Livelihoods of people and communities",
+    "Type": "Adaptation",
+    "Value": "0.00%"
+   },
+   {
+    "Area": "Health, food, and water security",
+    "Type": "Adaptation",
+    "Value": "0.00%"
+   },
+   {
+    "Area": "Infrastructure and built environment",
+    "Type": "Adaptation",
+    "Value": "0.00%"
+   },
+   {
+    "Area": "Ecosystems and ecosystem services",
+    "Type": "Adaptation",
+    "Value": "0.00%"
+   }
+  ],
+  "RiskCategory": "Category B",
+  "Sector": "Public",
+  "Size": "Small",
+  "StartDate": null,
+  "Status": "Under Implementation",
+  "Theme": "Mitigation",
+  "TotalCoFinancing": 5000000,
+  "TotalGCFFunding": 20000000,
+  "TotalValue": 25000000
+ },
+ {
+  "ApprovalDate": "2018-10-20T00:00:00.000Z",
+  "ApprovedRef": "FP905",
+  "BoardMeeting": "B.21",
+  "Countries": [
+   {
+    "CountryID": 7,
+    "CountryName": "Viet Nam",
+    "ISO3": "VNM",
+    "Region": "Asia and the Pacific",
+    "LDCs": false,
+    "SIDS": false,
+    "Financing": [
+     {
+      "CoFinancing": 40000000,
+      "Currency": "USD",
+      "GCF": 60000000,
+      "Total": 100000000
+     }
+    ]
+   }
+  ],
+  "DateCancelled": "2021-05-05T00:00:00.000Z",
+  "DateClosing": null,
+  "DateCompletion": null,
+  "DateImplementationStart": "2018-06-01T00:00:00.000Z",
+  "DirectBeneficiaries": 5000,
+  "Disbursements": [
+   {
+    "AmountDisbursed": 30000000,
+    "AmountDisbursedUSDeq": 30000000,
+    "Currency": "USD",
+    "CurrentExchangeRate": {
+     "CurrencyCode": "USD",
+     "EffectiveDate": "2026-12-15",
+     "ExchangeRate": 1,
+     "Source": "Made-up"
+    },
+    "Entity": "MA5",
+    "ProjectDisbursementID": 6,
+    "DateEffective": "2018-09-01"
+   },
+   {
+    "AmountDisbursed": 35000000,
+    "AmountDisbursedUSDeq": 35000000,
+    "Currency": "USD",
+    "CurrentExchangeRate": {
+     "CurrencyCode": "USD",
+     "EffectiveDate": "2026-12-15",
+     "ExchangeRate": 1,
+     "Source": "Made-up"
+    },
+    "Entity": "MA5",
+    "ProjectDisbursementID": 7,
+    "DateEffective": "2019-03-01"
+   }
+  ],
+  "DurationMonths": 60,
+  "EndDate": null,
+  "Entities": [
+   {
+    "Access": "Direct",
+    "AccreditationDate": "2019-02-28",
+    "Acronym": "MA5",
+    "ESS": "Made-up category",
+    "EntityID": 15,
+    "Name": "Made-up Agency Five",
+    "Sector": "Public",
+    "Type": "International",
+    "FiduciaryStandards": [
+     {
+      "FiduciaryStandard": "Basic",
+      "Size": "Small"
+     },
+     {
+      "FiduciaryStandard": "Project Management",
+      "Size": "Small"
+     }
+    ]
+   }
+  ],
+  "Funding": [
+   {
+    "BM": "B.21",
+    "Budget": 60000000,
+    "BudgetUSDeq": 60000000,
+    "Currency": "USD",
+    "CurrentExchangeRate": {
+     "CurrencyCode": "USD",
+     "EffectiveDate": "2026-12-15",
+     "ExchangeRate": 1,
+     "Source": "Made-up"
+    },
+    "Instrument": "Grants",
+    "ProjectBudgetID": 7,
+    "Source": "GCF",
+    "SourceID": 5
+   },
+   {
+    "BM": "B.21",
+    "Budget": 40000000,
+    "BudgetUSDeq": 40000000,
+    "Currency": "USD",
+    "CurrentExchangeRate": {
+     "CurrencyCode": "USD",
+     "EffectiveDate": "2026-12-15",
+     "ExchangeRate": 1,
+     "Source": "Made-up"
+    },
+    "Instrument": "Grants",
+    "ProjectBudgetID": 8,
+    "Source": "Co-Financing",
+    "SourceID": 9
+   }
+  ],
+  "IndirectBeneficiaries": 25000,
+  "LifeTimeCO2": 250000,
+  "ProjectName": "Made-up test project 5",
+  "ProjectURL": "https://example.org/made-up/FP905",
+  "ProjectsID": 90005,
+  "ResultAreas": [
+   {
+    "Area": "Energy generation and access",
+    "Type": "Mitigation",
+    "Value": "100.00%"
+   },
+   {
+    "Area": "Transport",
+    "Type": "Mitigation",
+    "Value": "0.00%"
+   },
+   {
+    "Area": "Buildings, cities, industries, and appliances",
+    "Type": "Mitigation",
+    "Value": "0.00%"
+   },
+   {
+    "Area": "Forest and land use",
+    "Type": "Mitigation",
+    "Value": "0.00%"
+   },
+   {
+    "Area": "Livelihoods of people and communities",
+    "Type": "Adaptation",
+    "Value": "0.00%"
+   },
+   {
+    "Area": "Health, food, and water security",
+    "Type": "Adaptation",
+    "Value": "0.00%"
+   },
+   {
+    "Area": "Infrastructure and built environment",
+    "Type": "Adaptation",
+    "Value": "0.00%"
+   },
+   {
+    "Area": "Ecosystems and ecosystem services",
+    "Type": "Adaptation",
+    "Value": "0.00%"
+   }
+  ],
+  "RiskCategory": "Category B",
+  "Sector": "Public",
+  "Size": "Medium",
+  "StartDate": null,
+  "Status": "Discontinued",
+  "Theme": "Mitigation",
+  "TotalCoFinancing": 40000000,
+  "TotalGCFFunding": 60000000,
+  "TotalValue": 90000000
+ },
+ {
+  "ApprovalDate": "2023-10-25T00:00:00.000Z",
+  "ApprovedRef": "FP906",
+  "BoardMeeting": "B.37",
+  "Countries": [
+   {
+    "CountryID": 8,
+    "CountryName": "Samoa",
+    "ISO3": "WSM",
+    "Region": "Asia and the Pacific",
+    "LDCs": false,
+    "SIDS": true,
+    "Financing": [
+     {
+      "CoFinancing": 5000000,
+      "Currency": "USD",
+      "GCF": 10000000,
+      "Total": 15000000
+     }
+    ]
+   },
+   {
+    "CountryID": 9,
+    "CountryName": "Tonga",
+    "ISO3": "TON",
+    "Region": "Asia and the Pacific",
+    "LDCs": false,
+    "SIDS": true,
+    "Financing": [
+     {
+      "CoFinancing": 5000000,
+      "Currency": "USD",
+      "GCF": 10000000,
+      "Total": 15000000
+     }
+    ]
+   }
+  ],
+  "DateCancelled": null,
+  "DateClosing": "2023-12-31T00:00:00.000Z",
+  "DateCompletion": "2023-12-31T00:00:00.000Z",
+  "DateImplementationStart": "2024-02-01T00:00:00.000Z",
+  "DirectBeneficiaries": 6000,
+  "Disbursements": [
+   {
+    "AmountDisbursed": 1000000,
+    "AmountDisbursedUSDeq": 1000000,
+    "Currency": "USD",
+    "CurrentExchangeRate": {
+     "CurrencyCode": "USD",
+     "EffectiveDate": "2026-12-15",
+     "ExchangeRate": 1,
+     "Source": "Made-up"
+    },
+    "Entity": "MA6",
+    "ProjectDisbursementID": 8,
+    "DateEffective": "2031-01-15"
+   }
+  ],
+  "DurationMonths": 60,
+  "EndDate": null,
+  "Entities": [
+   {
+    "Access": "International",
+    "AccreditationDate": "2017-10-02",
+    "Acronym": "MA6",
+    "ESS": "Made-up category",
+    "EntityID": 16,
+    "Name": "Made-up Agency Six",
+    "Sector": "Public",
+    "Type": "International",
+    "FiduciaryStandards": [
+     {
+      "FiduciaryStandard": "Basic",
+      "Size": "Small"
+     },
+     {
+      "FiduciaryStandard": "Project Management",
+      "Size": "Small"
+     }
+    ]
+   }
+  ],
+  "Funding": [
+   {
+    "BM": "B.37",
+    "Budget": 25000000,
+    "BudgetUSDeq": 25000000,
+    "Currency": "USD",
+    "CurrentExchangeRate": {
+     "CurrencyCode": "USD",
+     "EffectiveDate": "2026-12-15",
+     "ExchangeRate": 1,
+     "Source": "Made-up"
+    },
+    "Instrument": "Undefined",
+    "ProjectBudgetID": 9,
+    "Source": "GCF",
+    "SourceID": 5
+   },
+   {
+    "BM": "B.37",
+    "Budget": 10000000,
+    "BudgetUSDeq": 10000000,
+    "Currency": "USD",
+    "CurrentExchangeRate": {
+     "CurrencyCode": "USD",
+     "EffectiveDate": "2026-12-15",
+     "ExchangeRate": 1,
+     "Source": "Made-up"
+    },
+    "Instrument": "in-kind",
+    "ProjectBudgetID": 10,
+    "Source": "Co-Financing",
+    "SourceID": 9
+   }
+  ],
+  "IndirectBeneficiaries": 30000,
+  "LifeTimeCO2": null,
+  "ProjectName": "Made-up test project 6",
+  "ProjectURL": "https://example.org/made-up/FP906",
+  "ProjectsID": 90006,
+  "ResultAreas": [
+   {
+    "Area": "Energy generation and access",
+    "Type": "Mitigation",
+    "Value": "0.00%"
+   },
+   {
+    "Area": "Transport",
+    "Type": "Mitigation",
+    "Value": "30.00%"
+   },
+   {
+    "Area": "Buildings, cities, industries, and appliances",
+    "Type": "Mitigation",
+    "Value": "0.00%"
+   },
+   {
+    "Area": "Forest and land use",
+    "Type": "Mitigation",
+    "Value": "0.00%"
+   },
+   {
+    "Area": "Livelihoods of people and communities",
+    "Type": "Adaptation",
+    "Value": "70.00%"
+   },
+   {
+    "Area": "Health, food, and water security",
+    "Type": "Adaptation",
+    "Value": "0.00%"
+   },
+   {
+    "Area": "Infrastructure and built environment",
+    "Type": "Adaptation",
+    "Value": "0.00%"
+   },
+   {
+    "Area": "Ecosystems and ecosystem services",
+    "Type": "Adaptation",
+    "Value": "0.00%"
+   }
+  ],
+  "RiskCategory": "Category B",
+  "Sector": "Public",
+  "Size": "Tiny",
+  "StartDate": null,
+  "Status": "Approved",
+  "Theme": "Adaptation",
+  "TotalCoFinancing": 10000000,
+  "TotalGCFFunding": 30000000,
+  "TotalValue": 40000000
+ },
+ {
+  "ApprovalDate": "2017-10-02T00:00:00.000Z",
+  "ApprovedRef": "FP907",
+  "BoardMeeting": "B.18",
+  "Countries": [
+   {
+    "CountryID": 4,
+    "CountryName": "Ghana",
+    "ISO3": "GHA",
+    "Region": "Africa",
+    "LDCs": false,
+    "SIDS": false,
+    "Financing": [
+     {
+      "CoFinancing": 0,
+      "Currency": "USD",
+      "GCF": 15000000,
+      "Total": 15000000
+     }
+    ]
+   }
+  ],
+  "DateCancelled": null,
+  "DateClosing": null,
+  "DateCompletion": null,
+  "DateImplementationStart": null,
+  "DirectBeneficiaries": 7000,
+  "Disbursements": null,
+  "DurationMonths": 60,
+  "EndDate": null,
+  "Entities": [
+   {
+    "Access": "Direct",
+    "AccreditationDate": "2016-12-14",
+    "Acronym": "MLE",
+    "ESS": "Made-up category",
+    "EntityID": 17,
+    "Name": "Made-up Local Entity",
+    "Sector": "Private",
+    "Type": "National",
+    "FiduciaryStandards": [
+     {
+      "FiduciaryStandard": "Basic",
+      "Size": "Small"
+     },
+     {
+      "FiduciaryStandard": "Project Management",
+      "Size": "Small"
+     }
+    ]
+   }
+  ],
+  "Funding": [
+   {
+    "BM": "B.18",
+    "Budget": 15000000,
+    "BudgetUSDeq": 15000000,
+    "Currency": "USD",
+    "CurrentExchangeRate": {
+     "CurrencyCode": "USD",
+     "EffectiveDate": "2026-12-15",
+     "ExchangeRate": 1,
+     "Source": "Made-up"
+    },
+    "Instrument": "Senior Loans",
+    "ProjectBudgetID": 11,
+    "Source": "GCF",
+    "SourceID": 5
+   }
+  ],
+  "IndirectBeneficiaries": 35000,
+  "LifeTimeCO2": 250000,
+  "ProjectName": "Made-up test project 7",
+  "ProjectURL": "https://example.org/made-up/FP907",
+  "ProjectsID": 90007,
+  "ResultAreas": [
+   {
+    "Area": "Energy generation and access",
+    "Type": "Mitigation",
+    "Value": "100.00%"
+   },
+   {
+    "Area": "Transport",
+    "Type": "Mitigation",
+    "Value": "0.00%"
+   },
+   {
+    "Area": "Buildings, cities, industries, and appliances",
+    "Type": "Mitigation",
+    "Value": "0.00%"
+   },
+   {
+    "Area": "Forest and land use",
+    "Type": "Mitigation",
+    "Value": "0.00%"
+   },
+   {
+    "Area": "Livelihoods of people and communities",
+    "Type": "Adaptation",
+    "Value": "0.00%"
+   },
+   {
+    "Area": "Health, food, and water security",
+    "Type": "Adaptation",
+    "Value": "0.00%"
+   },
+   {
+    "Area": "Infrastructure and built environment",
+    "Type": "Adaptation",
+    "Value": "0.00%"
+   },
+   {
+    "Area": "Ecosystems and ecosystem services",
+    "Type": "Adaptation",
+    "Value": "0.00%"
+   }
+  ],
+  "RiskCategory": "Category B",
+  "Sector": "Private",
+  "Size": "Medium",
+  "StartDate": null,
+  "Status": "Lapsed",
+  "Theme": "Mitigation",
+  "TotalCoFinancing": 0,
+  "TotalGCFFunding": 15000000,
+  "TotalValue": 15000000
+ },
+ {
+  "ApprovalDate": "2024-10-23T00:00:00.000Z",
+  "ApprovedRef": "FP908",
+  "BoardMeeting": "B.40",
+  "Countries": [
+   {
+    "CountryID": 6,
+    "CountryName": "Peru",
+    "ISO3": "PER",
+    "Region": "Latin America and the Caribbean",
+    "LDCs": false,
+    "SIDS": false,
+    "Financing": [
+     {
+      "CoFinancing": 2000000,
+      "Currency": "USD",
+      "GCF": 8000000,
+      "Total": 10000000
+     }
+    ]
+   }
+  ],
+  "DateCancelled": null,
+  "DateClosing": "2029-10-23T00:00:00.000Z",
+  "DateCompletion": "2029-10-23T00:00:00.000Z",
+  "DateImplementationStart": "2024-10-23T00:00:00.000Z",
+  "DirectBeneficiaries": 8000,
+  "Disbursements": [
+   {
+    "AmountDisbursed": 2000000,
+    "AmountDisbursedUSDeq": 2000000,
+    "Currency": "USD",
+    "CurrentExchangeRate": {
+     "CurrencyCode": "USD",
+     "EffectiveDate": "2026-12-15",
+     "ExchangeRate": 1,
+     "Source": "Made-up"
+    },
+    "Entity": "MXX",
+    "ProjectDisbursementID": 9,
+    "DateEffective": "2025-01-10"
+   },
+   {
+    "AmountDisbursed": -500000.0,
+    "AmountDisbursedUSDeq": -500000.0,
+    "Currency": "USD",
+    "CurrentExchangeRate": {
+     "CurrencyCode": "USD",
+     "EffectiveDate": "2026-12-15",
+     "ExchangeRate": 1,
+     "Source": "Made-up"
+    },
+    "Entity": "MXX",
+    "ProjectDisbursementID": 10,
+    "DateEffective": "2025-06-30"
+   },
+   {
+    "AmountDisbursed": 1000000,
+    "AmountDisbursedUSDeq": 1400000.0,
+    "Currency": "EUR",
+    "CurrentExchangeRate": {
+     "CurrencyCode": "EUR",
+     "EffectiveDate": "2026-12-15",
+     "ExchangeRate": 0.8,
+     "Source": "Made-up"
+    },
+    "Entity": "MXX",
+    "ProjectDisbursementID": 11,
+    "DateEffective": "2025-09-01"
+   }
+  ],
+  "DurationMonths": 60,
+  "EndDate": null,
+  "Entities": [
+   {
+    "Access": "International",
+    "AccreditationDate": null,
+    "Acronym": "MXX",
+    "ESS": "Made-up category",
+    "EntityID": 18,
+    "Name": "Made-up Unlisted Fund",
+    "Sector": "Private",
+    "Type": "International",
+    "FiduciaryStandards": [
+     {
+      "FiduciaryStandard": "Basic",
+      "Size": "Small"
+     },
+     {
+      "FiduciaryStandard": "Project Management",
+      "Size": "Small"
+     }
+    ]
+   }
+  ],
+  "Funding": [
+   {
+    "BM": "B.40",
+    "Budget": 8000000,
+    "BudgetUSDeq": 8000000,
+    "Currency": "USD",
+    "CurrentExchangeRate": {
+     "CurrencyCode": "USD",
+     "EffectiveDate": "2026-12-15",
+     "ExchangeRate": 1,
+     "Source": "Made-up"
+    },
+    "Instrument": "Grants",
+    "ProjectBudgetID": 12,
+    "Source": "GCF",
+    "SourceID": 5
+   },
+   {
+    "BM": "B.40",
+    "Budget": 2000000,
+    "BudgetUSDeq": 2000000,
+    "Currency": "USD",
+    "CurrentExchangeRate": {
+     "CurrencyCode": "USD",
+     "EffectiveDate": "2026-12-15",
+     "ExchangeRate": 1,
+     "Source": "Made-up"
+    },
+    "Instrument": "Grants",
+    "ProjectBudgetID": 13,
+    "Source": "Co-Financing",
+    "SourceID": 9
+   },
+   {
+    "BM": "B.42",
+    "Budget": 8000000,
+    "BudgetUSDeq": 8000000,
+    "Currency": "USD",
+    "CurrentExchangeRate": {
+     "CurrencyCode": "USD",
+     "EffectiveDate": "2026-12-15",
+     "ExchangeRate": 1,
+     "Source": "Made-up"
+    },
+    "Instrument": "Grants",
+    "ProjectBudgetID": 12,
+    "Source": "GCF",
+    "SourceID": 5
+   },
+   {
+    "BM": "B.42",
+    "Budget": 500000.0,
+    "BudgetUSDeq": 500000.0,
+    "Currency": "USD",
+    "CurrentExchangeRate": {
+     "CurrencyCode": "USD",
+     "EffectiveDate": "2026-12-15",
+     "ExchangeRate": 1,
+     "Source": "Made-up"
+    },
+    "Instrument": "in-kind",
+    "ProjectBudgetID": 14,
+    "Source": "Co-Financing",
+    "SourceID": 9
+   }
+  ],
+  "IndirectBeneficiaries": 40000,
+  "LifeTimeCO2": null,
+  "ProjectName": "Made-up test project 8",
+  "ProjectURL": "https://example.org/made-up/FP908",
+  "ProjectsID": 90008,
+  "ResultAreas": [
+   {
+    "Area": "Energy generation and access",
+    "Type": "Mitigation",
+    "Value": "0.00%"
+   },
+   {
+    "Area": "Transport",
+    "Type": "Mitigation",
+    "Value": "0.00%"
+   },
+   {
+    "Area": "Buildings, cities, industries, and appliances",
+    "Type": "Mitigation",
+    "Value": "0.00%"
+   },
+   {
+    "Area": "Forest and land use",
+    "Type": "Mitigation",
+    "Value": "0.00%"
+   },
+   {
+    "Area": "Livelihoods of people and communities",
+    "Type": "Adaptation",
+    "Value": "0.00%"
+   },
+   {
+    "Area": "Health, food, and water security",
+    "Type": "Adaptation",
+    "Value": "0.00%"
+   },
+   {
+    "Area": "Infrastructure and built environment",
+    "Type": "Adaptation",
+    "Value": "100.00%"
+   },
+   {
+    "Area": "Ecosystems and ecosystem services",
+    "Type": "Adaptation",
+    "Value": "0.00%"
+   }
+  ],
+  "RiskCategory": "Category C",
+  "Sector": "Public",
+  "Size": "Small",
+  "StartDate": null,
+  "Status": "Under Implementation",
+  "Theme": "Adaptation",
+  "TotalCoFinancing": 2000000,
+  "TotalGCFFunding": 8000000,
+  "TotalValue": 10000000
+ }
+]

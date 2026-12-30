@@ -1,0 +1,190 @@
+table,column,type,source_field,description
+projects,ref,text,ApprovedRef,"Project reference, for example FP001 or SAP004"
+projects,project_id,integer,ProjectsID,The source's numeric identifier of the project
+projects,project_name,text,ProjectName,Project title
+projects,board_meeting,text,BoardMeeting,"Board meeting at which the project was approved, for example B.11"
+projects,status,text,Status,"Approved, Under Implementation, Completed, Lapsed or Discontinued"
+projects,theme,text,Theme,"Adaptation, Mitigation or Cross-cutting"
+projects,sector,text,Sector,Public or Private
+projects,size,text,Size,"Project size category: Micro, Small, Medium or Large"
+projects,risk_category,text,RiskCategory,Environmental and social safeguards category: Category A to C or Intermediation 1 to 3
+projects,duration_months,number,DurationMonths,"Duration in months, as published"
+projects,gcf_funding,number,TotalGCFFunding,GCF funding in US dollar equivalents
+projects,cofinancing,number,TotalCoFinancing,Co-financing in US dollar equivalents; missing where the source gives none
+projects,total_value,number,TotalValue,Total project value in US dollar equivalents
+projects,direct_beneficiaries,number,DirectBeneficiaries,"Anticipated direct beneficiaries (people), as published"
+projects,indirect_beneficiaries,number,IndirectBeneficiaries,"Anticipated indirect beneficiaries (people), as published"
+projects,lifetime_co2_t,number,LifeTimeCO2,"Anticipated tonnes of CO2 equivalent avoided over the lifetime, as published"
+projects,project_url,text,ProjectURL,Link to the project page
+projects,approval_date,date,ApprovalDate,Date of Board approval
+projects,implementation_start,date,DateImplementationStart,Date implementation started; missing for projects not yet started
+projects,closing_date,date,DateClosing,As published; the source does not say how it differs from completion_date
+projects,completion_date,date,DateCompletion,"Completion date, as published"
+projects,cancelled_date,date,DateCancelled,"Date of cancellation, where there is one"
+projects,start_date,date,StartDate,As published; the source does not say how it differs from implementation_start
+projects,end_date,date,EndDate,"End date, as published"
+projects,ref_prefix,text,derived,"Letters at the start of the reference, for example FP or SAP"
+projects,approval_year,integer,derived,Calendar year of approval_date
+project_countries,ref,text,ApprovedRef,Project reference
+project_countries,country_id,integer,Countries.CountryID,The source's numeric identifier of the country
+project_countries,country,text,Countries.CountryName,Country name
+project_countries,iso3,text,Countries.ISO3,Three-letter country code
+project_countries,region,text,Countries.Region,GCF region of the country
+project_countries,ldc,yes/no,Countries.LDCs,Least developed country
+project_countries,sids,yes/no,Countries.SIDS,Small island developing State
+project_countries,gcf_financing,number,Countries.Financing.GCF,GCF financing attributed to this country
+project_countries,cofinancing,number,Countries.Financing.CoFinancing,Co-financing attributed to this country
+project_countries,total_financing,number,Countries.Financing.Total,Total financing attributed to this country
+project_countries,financing_currency,text,Countries.Financing.Currency,Currency of the three country amounts
+project_entities,ref,text,ApprovedRef,Project reference
+project_entities,entity_id,integer,Entities.EntityID,The source's numeric identifier of the entity
+project_entities,entity_name,text,Entities.Name,Full name of the entity
+project_entities,entity_acronym,text,Entities.Acronym,Short name; the Open Data Library lists use the same short names
+project_entities,access,text,Entities.Access,Access modality: Direct or International
+project_entities,entity_type,text,Entities.Type,"National, Regional or International"
+project_entities,accreditation_date,date,Entities.AccreditationDate,Date of accreditation; missing for some entities
+project_entities,entity_sector,text,Entities.Sector,Public or Private
+project_entities,entity_ess,text,Entities.ESS,"Safeguards category recorded for the entity, as published"
+project_entities,n_fiduciary_standards,integer,derived,Number of entries in the entity's list of fiduciary standards
+project_entities,fiduciary_standards,text,Entities.FiduciaryStandards,"The fiduciary standards and their size, joined with semicolons"
+funding_lines,ref,text,ApprovedRef,Project reference
+funding_lines,budget_id,integer,Funding.ProjectBudgetID,The source's numeric identifier of the funding line
+funding_lines,board_meeting,text,Funding.BM,Board meeting recorded on the line
+funding_lines,source,text,Funding.Source,Who provides the money: GCF or Co-Financing
+funding_lines,instrument,text,Funding.Instrument,"Financial instrument, for example Grants, Senior Loans, Equity or Guarantees"
+funding_lines,budget,number,Funding.Budget,Amount in the line's own currency
+funding_lines,budget_usd_eq,number,Funding.BudgetUSDeq,Amount in US dollar equivalents
+funding_lines,currency,text,Funding.Currency,Currency of budget
+funding_lines,exchange_rate,number,Funding.CurrentExchangeRate.ExchangeRate,Units of the currency per US dollar; 1 for US dollar lines
+funding_lines,exchange_rate_date,date,Funding.CurrentExchangeRate.EffectiveDate,Date of that exchange rate
+funding_lines,repeats_earlier_line,yes/no,derived,The same budget_id is already in an earlier row of the file
+disbursements,ref,text,ApprovedRef,Project reference
+disbursements,disbursement_id,integer,Disbursements.ProjectDisbursementID,The source's numeric identifier of the row
+disbursements,date_effective,date,Disbursements.DateEffective,Effective date of the disbursement
+disbursements,amount,number,Disbursements.AmountDisbursed,Amount in its own currency; zero and negative rows are kept as published
+disbursements,amount_usd_eq,number,Disbursements.AmountDisbursedUSDeq,"Amount in US dollar equivalents, as published"
+disbursements,currency,text,Disbursements.Currency,Currency of amount
+disbursements,entity,text,Disbursements.Entity,Short name of the entity paid
+disbursements,exchange_rate,number,Disbursements.CurrentExchangeRate.ExchangeRate,Units of the currency per US dollar; 1 for US dollar rows
+disbursements,exchange_rate_date,date,Disbursements.CurrentExchangeRate.EffectiveDate,Date of that exchange rate
+result_areas,ref,text,ApprovedRef,Project reference
+result_areas,area,text,ResultAreas.Area,Name of the result area
+result_areas,area_type,text,ResultAreas.Type,Adaptation or Mitigation
+result_areas,value_pct,number,ResultAreas.Value,"Share of the project attributed to the area, in per cent (""80.00%"" is stored as 80.0)"
+project_summary,ref,text,ApprovedRef,"Project reference, for example FP001 or SAP004"
+project_summary,project_id,integer,ProjectsID,The source's numeric identifier of the project
+project_summary,project_name,text,ProjectName,Project title
+project_summary,board_meeting,text,BoardMeeting,"Board meeting at which the project was approved, for example B.11"
+project_summary,status,text,Status,"Approved, Under Implementation, Completed, Lapsed or Discontinued"
+project_summary,theme,text,Theme,"Adaptation, Mitigation or Cross-cutting"
+project_summary,sector,text,Sector,Public or Private
+project_summary,size,text,Size,"Project size category: Micro, Small, Medium or Large"
+project_summary,risk_category,text,RiskCategory,Environmental and social safeguards category: Category A to C or Intermediation 1 to 3
+project_summary,duration_months,number,DurationMonths,"Duration in months, as published"
+project_summary,gcf_funding,number,TotalGCFFunding,GCF funding in US dollar equivalents
+project_summary,cofinancing,number,TotalCoFinancing,Co-financing in US dollar equivalents; missing where the source gives none
+project_summary,total_value,number,TotalValue,Total project value in US dollar equivalents
+project_summary,direct_beneficiaries,number,DirectBeneficiaries,"Anticipated direct beneficiaries (people), as published"
+project_summary,indirect_beneficiaries,number,IndirectBeneficiaries,"Anticipated indirect beneficiaries (people), as published"
+project_summary,lifetime_co2_t,number,LifeTimeCO2,"Anticipated tonnes of CO2 equivalent avoided over the lifetime, as published"
+project_summary,project_url,text,ProjectURL,Link to the project page
+project_summary,approval_date,date,ApprovalDate,Date of Board approval
+project_summary,implementation_start,date,DateImplementationStart,Date implementation started; missing for projects not yet started
+project_summary,closing_date,date,DateClosing,As published; the source does not say how it differs from completion_date
+project_summary,completion_date,date,DateCompletion,"Completion date, as published"
+project_summary,cancelled_date,date,DateCancelled,"Date of cancellation, where there is one"
+project_summary,start_date,date,StartDate,As published; the source does not say how it differs from implementation_start
+project_summary,end_date,date,EndDate,"End date, as published"
+project_summary,ref_prefix,text,derived,"Letters at the start of the reference, for example FP or SAP"
+project_summary,approval_year,integer,derived,Calendar year of approval_date
+project_summary,n_countries,integer,derived,Number of distinct countries
+project_summary,n_regions,integer,derived,Number of distinct regions among those countries
+project_summary,any_sids,yes/no,derived,At least one of the countries is a small island developing State
+project_summary,any_ldc,yes/no,derived,At least one of the countries is a least developed country
+project_summary,country_gcf_financing,number,derived,Sum of gcf_financing over the project's countries
+project_summary,region,text,derived,"The region when all countries share one, otherwise ""Multiple regions"""
+project_summary,n_entities,integer,derived,Number of entity rows
+project_summary,entity_acronym,text,derived,"Short name of the project's entity (the first one, if there were several)"
+project_summary,access,text,derived,Access modality of that entity
+project_summary,entity_type,text,derived,Type of that entity
+project_summary,accreditation_date,date,derived,Accreditation date of that entity
+project_summary,gcf_lines_usd_eq,number,derived,Sum of budget_usd_eq over the funding lines whose source is GCF
+project_summary,gcf_lines_once_usd_eq,number,derived,"The same sum over GCF lines, with every budget_id counted once"
+project_summary,cofinancing_lines_usd_eq,number,derived,Sum of budget_usd_eq over the funding lines whose source is Co-Financing
+project_summary,n_funding_lines,integer,derived,Number of funding lines
+project_summary,gcf_instruments,text,derived,"Instruments of the GCF funding lines, in alphabetical order, joined with semicolons"
+project_summary,n_disbursement_rows,integer,derived,"Number of disbursement rows, whatever their amount"
+project_summary,n_undated_rows,integer,derived,Number of disbursement rows without a date
+project_summary,n_zero_or_negative_rows,integer,derived,Number of disbursement rows whose amount is zero or below
+project_summary,disbursed_usd_eq,number,derived,Net sum of amount_usd_eq over all rows (negative rows reduce it)
+project_summary,n_disbursements,integer,derived,Number of disbursement rows with an amount above zero
+project_summary,first_disbursement,date,derived,Earliest date among the rows with an amount above zero
+project_summary,last_disbursement,date,derived,Latest date among the rows with an amount above zero
+project_summary,adaptation_share_pct,number,derived,Sum of value_pct over the adaptation result areas
+project_summary,mitigation_share_pct,number,derived,Sum of value_pct over the mitigation result areas
+project_summary,is_multi_country,yes/no,derived,The project has more than one country
+project_summary,days_approval_to_implementation,integer,derived,Days from approval_date to implementation_start
+project_summary,days_approval_to_first_disbursement,integer,derived,Days from approval_date to first_disbursement
+project_summary,disbursed_share,number,derived,disbursed_usd_eq divided by gcf_funding
+project_summary,in_open_data_library,yes/no,derived,The reference is also in the Open Data Library's list of funded activities
+odl_funded_activities,row,integer,derived,Row number in the spreadsheet (the header is row 1)
+odl_funded_activities,ref,text,Ref #,Project reference
+odl_funded_activities,modality,text,Modality,"Approval modality, as published (PAP or SAP)"
+odl_funded_activities,project_name,text,Project Name,Project title
+odl_funded_activities,entity_acronym,text,Entity,Short name of the accredited entity
+odl_funded_activities,countries,text,Countries,"Country names, separated by commas"
+odl_funded_activities,board_meeting,text,BM,Board meeting at which the project was approved
+odl_funded_activities,sector,text,Sector,Public or Private
+odl_funded_activities,theme,text,Theme,"Adaptation, Mitigation or Cross-cutting"
+odl_funded_activities,size,text,Project Size,Project size category
+odl_funded_activities,ess_category,text,ESS Category,Environmental and social safeguards category
+odl_funded_activities,gcf_funding,number,FA Financing,GCF funding in US dollar equivalents
+odl_funded_activities,n_countries,integer,derived,Number of names in countries
+readiness,row,integer,derived,Row number in the spreadsheet (the header is row 1)
+readiness,ref,text,Ref #,"Grant reference, for example MLI-RS-001; some rows carry a label instead, or nothing"
+readiness,activity,text,Activity,Activity type; empty on many rows
+readiness,title,text,Project Title,Title of the grant
+readiness,country,text,Country,"Country name, or several names separated by commas"
+readiness,delivery_partner,text,Delivery Partner,Short name of the delivery partner
+readiness,region_code,text,Region,"Region code: AFR, APAC, ECM or LAC"
+readiness,sids,yes/no,SIDS,Small island developing State
+readiness,ldc,yes/no,LDCs,Least developed country
+readiness,nap,yes/no,NAP,"The NAP column of the export (adaptation planning), as published"
+readiness,status,text,Status,"Status of the grant, as published"
+readiness,approved_date,date,Approved Date,"Approval date (""1 May 2015"" is stored as 2015-05-01)"
+readiness,financing,number,Financing,"Financing in US dollars, as published"
+readiness,approved_date_format,text,derived,"How the date was written, with digits replaced by # (for example ""# Sept #"")"
+readiness,n_countries,integer,derived,Number of names in country
+readiness,approved_year,integer,derived,Calendar year of approved_date
+readiness_countries,row,integer,derived,Row number of the Readiness export
+readiness_countries,ref,text,Ref #,Grant reference of that row
+readiness_countries,country,text,Country,One country name from the row
+readiness_countries,iso3,text,derived,Three-letter code from the countries table; missing when the name is not in that table
+readiness_countries,n_countries_in_row,integer,derived,Number of countries named in the row
+readiness_countries,row_financing,number,Financing,Financing of the whole row (it is not divided between the countries)
+accredited_entities,row,integer,derived,Row number in the spreadsheet (the header is row 1)
+accredited_entities,entity_acronym,text,Entity,Short name of the entity
+accredited_entities,entity_name,text,Name,Full name of the entity
+accredited_entities,country,text,Country,Country of the entity
+accredited_entities,dae,yes/no,DAE,Direct access entity
+accredited_entities,entity_type,text,Type,"National, Regional or International"
+accredited_entities,stage,text,Stage,"Accreditation stage, as published"
+accredited_entities,board_meeting,text,BM,"Board meeting, as published; empty on many rows"
+accredited_entities,size,text,Size,Size category; some rows list several and some have none
+accredited_entities,sector,text,Sector,Public or Private
+accredited_entities,n_approved,integer,# Approved,Number of approved projects
+accredited_entities,gcf_funding,number,FA Financing,GCF funding of those projects in US dollar equivalents
+countries,row,integer,derived,Row number in the spreadsheet (the header is row 1)
+countries,iso3,text,ISO3,Three-letter country code
+countries,country,text,Country Name,Country name
+countries,region,text,Region,GCF region of the country
+countries,sids,yes/no,SIDS,Small island developing State
+countries,ldc,yes/no,LDCs,Least developed country
+countries,n_readiness,integer,# RP,Number of Readiness grants
+countries,n_funded_activities,integer,# FA,Number of funded activities
+countries,readiness_financing,number,RP Financing $,Readiness financing in US dollars
+countries,gcf_funding,number,FA Financing $,GCF funding of funded activities in US dollar equivalents
+parse_issues,table,text,derived,Table the value belongs to
+parse_issues,ref,text,derived,"Project reference, or the spreadsheet row"
+parse_issues,field,text,derived,Column the value belongs to
+parse_issues,raw_value,text,derived,The value exactly as it was in the source

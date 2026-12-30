@@ -1,0 +1,54 @@
+rule_id,kind,checked_item,what_should_hold,what_a_flag_asks
+P01,structure,project,Every project reference appears once,Which record is the current one?
+P02,structure,project,References are FP or SAP followed by three digits,Is the reference a variant of another project?
+P03,completeness,project,"Name, Board meeting, status, theme, sector, size and safeguards category are filled",Is the value missing in the source system or only in the download?
+P04,completeness,project,Every project has an approval date that can be read,Is the value missing in the source system or only in the download?
+P05,timing,project,Implementation does not start before approval,"Was implementation under way before approval, or is one of the dates a correction?"
+P06,timing,project,Completion is not before the implementation start,Which of the two dates is current?
+P07,consistency,project,A project under implementation or completed has an implementation start date,"Has implementation started, or is the status ahead of the dates?"
+P08,consistency,project,A project with status 'Approved' has no implementation start date and no payment,Is the status waiting to be updated?
+P09,amounts,project,Total value equals GCF funding plus co-financing,Which of the three amounts was updated last?
+P10,amounts,project,The result-area shares can all be read and add up to 100,Is the share that cannot be read a zero?
+P11,consistency,project,The theme agrees with the result-area shares,Is the theme set separately from the result-area shares?
+P12,structure,project,"Status, theme, sector, size and safeguards category use known values",Is this a new category?
+P13,timing,project,Implementation does not start on the day of approval,"Did implementation start on the approval day, or does the approval date stand in until a start date is entered?"
+C01,completeness,project,Every project has at least one country,Which country does the project belong to?
+C02,amounts,project,GCF financing by country adds up to the project's GCF funding,Was the project's funding changed after approval without the country amounts being updated?
+F01,completeness,project,Every project has at least one funding line,Is the funding breakdown held somewhere else?
+F02,amounts,project,The GCF funding lines add up to the project's GCF funding,Do the lines include amendments that replace earlier lines instead of adding to them?
+F03,completeness,funding line,Every funding line names its instrument,Which instrument does the line use?
+F04,consistency,funding line,Every funding line carries the Board meeting at which the project was approved,"Is the line an amendment from a later Board meeting, and does it replace or add to the earlier lines?"
+F05,structure,funding-line identifier,No funding line is listed more than once,Should a line that is listed again under a later Board meeting be counted once?
+D01,completeness,disbursement row,Every disbursement row has a date,What does a row without a date record?
+D02,timing,disbursement row,No payment is dated before the project's approval,Was this an advance?
+D03,timing,disbursement row,No disbursement row is dated after the download,Is the date a typing slip or a scheduled payment?
+D04,amounts,project and currency,"In each currency, payments do not exceed the GCF funding lines in that currency",Was the funding reduced after the payments were made?
+D05,amounts,disbursement row,Every disbursement row has an amount above zero,"What do zero-amount rows record, and are negative rows refunds?"
+D06,consistency,project and currency,Payments are made in a currency of the project's GCF funding lines,Was the payment made in a different currency from the approved line?
+D07,amounts,disbursement row,The US dollar equivalent of a row is its amount at the recorded exchange rate,Was a different exchange rate used for this row?
+E01,timing,project and entity,The entity was accredited before the project was approved,Was the project approved before the accreditation was complete?
+E02,consistency,project and entity,The access modality agrees with the entity type,Which of the two fields is right?
+E03,completeness,project and entity,The project's entity has an accreditation date,"Is the entity accredited, and if so when?"
+R01,completeness,Readiness row,Every Readiness row has a reference,What is the grant's reference?
+R02,structure,Readiness row,Readiness references look like MLI-RS-001 or GHA-DAE-001,"Is the row a grant, or support delivered through a roster firm?"
+R03,structure,Readiness reference,No Readiness reference is used by more than one row,Are these separate grants that share a label?
+R04,structure,Readiness row,Approved dates are all written the same way,Is the date stored as text in the source?
+R05,completeness,Readiness row,Every Readiness row names its activity type,Is the activity type no longer recorded for newer grants?
+R06,completeness,Readiness row,Every Readiness row names its delivery partner,Is the delivery partner still to be assigned?
+R07,structure,Readiness row,The region is one of the four region codes,Does the row cover more than one region?
+R08,structure,Readiness row,No two Readiness rows are the same in every column,"Are these two grants, or one grant listed twice?"
+R09,consistency,Readiness row and country,Every country named in a Readiness row is in the country list,Should the country or territory be in the country list?
+N01,structure,entity,Every entity has exactly one size,Which size applies?
+K01,structure,country,Every country belongs to one of the four regions,Is the row meant to be in the list?
+X01,reconciliation,project,Every project in the API file is in the Open Data Library's list,Does the Open Data Library leave these projects out on purpose?
+X02,reconciliation,listed project,Every project in the Open Data Library's list is in the API file,Is the project missing from the API?
+X03,reconciliation,project in both lists,GCF funding is the same in both project lists,Which source is updated first?
+X04,reconciliation,project in both lists,"Theme, sector, size, Board meeting, safeguards category and entity are the same in both project lists",Which source is updated first?
+X05,reconciliation,project in both lists,The number of countries is the same in both project lists,Which source is updated first?
+X06,reconciliation,entity,The entity list's number of approved projects equals the entity's projects in the API file,Does the entity list count a project that the API file assigns to another entity?
+X07,reconciliation,entity,The entity list's GCF funding equals the GCF funding of the entity's projects in the API file,Does the entity list count a project that the API file assigns to another entity?
+X08,reconciliation,project,Every project's entity is in the entity list,Is the entity left out of the entity list on purpose?
+X09,reconciliation,country,The country list's number of funded activities equals the projects in both lists that name the country,Which projects does the country list count?
+X10,reconciliation,country,The country list's GCF funding equals the country amounts of the projects in both lists,How does the country list divide a multi-country project between its countries?
+X11,reconciliation,country,The country list's number of Readiness grants equals the Readiness rows that name the country,Which Readiness rows does the country list count?
+X12,reconciliation,country named only in single-country Readiness rows,The country list's Readiness financing equals the financing of the country's Readiness rows,Which Readiness rows does the country list add up?
