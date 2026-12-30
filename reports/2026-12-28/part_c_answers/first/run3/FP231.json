@@ -1,0 +1,33 @@
+{
+ "ref": "FP231",
+ "way": "first",
+ "run": 3,
+ "prompt_version": "2026-12-30.1",
+ "pages": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6
+ ],
+ "model": "gpt-4.1-mini-2025-04-14",
+ "fingerprint": "fp_9f78d4b1c6",
+ "usage": {
+  "completion_tokens": 419,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens": 3273,
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cached_tokens": 3072
+  },
+  "total_tokens": 3692
+ },
+ "settings_refused": [],
+ "text": "{\"fields\": {\"title\": {\"value\": \"Accelerating Solar Action Program (ASAP)\", \"page\": 2, \"quote\": \"Project/Programme title: Accelerating Solar Action Program (ASAP)\"}, \"entity\": {\"value\": \"Ecobank Ghana Limited\", \"page\": 2, \"quote\": \"Accredited Entity: Ecobank Ghana Limited\"}, \"countries\": {\"value\": [\"Ghana\"], \"page\": 2, \"quote\": \"Country(ies): Ghana\"}, \"sector\": {\"value\": \"Private\", \"page\": 4, \"quote\": \"A.2. Public or private sector Private\"}, \"theme\": {\"value\": \"Mitigation\", \"page\": 4, \"quote\": \"Mitigation total 100 % 100 % ☒ Energy generation and access 100 % 100 %\"}, \"size\": {\"value\": \"Small\", \"page\": 4, \"quote\": \"A.9. Project size Small (Upto USD 50 million)\"}, \"risk_category\": {\"value\": \"I-2\", \"page\": 5, \"quote\": \"A.14. ESS category I-2\"}, \"result_areas\": {\"value\": [\"Energy generation and access\"], \"page\": 4, \"quote\": \"☒ Energy generation and access 100 % 100 %\"}, \"gcf_funding\": {\"value\": {\"amount\": 16190000, \"currency\": \"USD\"}, \"page\": 4, \"quote\": \"A.8. Total GCF funding requested _____ USD 16.19 Million\"}, \"direct_beneficiaries\": {\"value\": 2382, \"page\": 6, \"quote\": \"reaching a total of 2,382 household and MSME beneficiaries (including the special subset of Irrigation Cooperatives)\"}, \"lifetime_co2_t\": {\"value\": 417452, \"page\": 4, \"quote\": \"417,452 tCO2 eq over the lifetime of the solar systems installed.\"}}}"
+}

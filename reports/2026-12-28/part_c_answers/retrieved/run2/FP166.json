@@ -1,0 +1,37 @@
+{
+ "ref": "FP166",
+ "way": "retrieved",
+ "run": 2,
+ "prompt_version": "2026-12-30.1",
+ "pages": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  38,
+  39,
+  49,
+  54
+ ],
+ "model": "gpt-4.1-mini-2025-04-14",
+ "fingerprint": "fp_9f78d4b1c6",
+ "usage": {
+  "completion_tokens": 472,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens": 7525,
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cached_tokens": 7296
+  },
+  "total_tokens": 7997
+ },
+ "settings_refused": [],
+ "text": "{\"fields\": {\"title\": {\"value\": \"Light Rail Transit for the Greater Metropolitan Area (GAM)\", \"page\": 1, \"quote\": \"FP166: Light Rail Transit for the Greater Metropolitan Area (GAM)\"}, \"entity\": {\"value\": \"Central American Bank for Economic Integration (CABEI)\", \"page\": 1, \"quote\": \"Costa Rica | Central American Bank for Economic Integration (CABEI) | Decision B.29/02\"}, \"countries\": {\"value\": [\"Costa Rica\"], \"page\": 3, \"quote\": \"The executing entity is the “Instituto Costarricense de Ferrocarriles” (INCOFER) ... Costa Rica's state-owned rail authority INCOFER\"}, \"sector\": {\"value\": \"Public\", \"page\": 2, \"quote\": \"A.2. Public or private sector Public\"}, \"theme\": {\"value\": \"Mitigation\", \"page\": 2, \"quote\": \"Mitigation: Reduced emissions from: ... ☒ Low-emission transport: ... Adaptation: Increased resilience of: ... ☐\"}, \"size\": {\"value\": \"Large\", \"page\": 2, \"quote\": \"A.9. Project size Large (Over USD 250 million)\"}, \"risk_category\": {\"value\": \"A\", \"page\": 2, \"quote\": \"A.14. ESS category A\"}, \"result_areas\": {\"value\": [\"Transport\"], \"page\": 2, \"quote\": \"Mitigation: Reduced emissions from: ... ☒ Low-emission transport:\"}, \"gcf_funding\": {\"value\": {\"amount\": 271300000, \"currency\": \"USD\"}, \"page\": 2, \"quote\": \"A.8. Total GCF funding requested 271,300,000 USD\"}, \"direct_beneficiaries\": {\"value\": 2700000, \"page\": 3, \"quote\": \"transporting annually 63 million passengers and benefitting around 2.7 million inhabitants or 52% of Costa Rica’s population.\"}, \"lifetime_co2_t\": {\"value\": 7622805, \"page\": 2, \"quote\": \"A.5. Expected mitigation impact 7,622,805 tCO2e\"}}}"
+}

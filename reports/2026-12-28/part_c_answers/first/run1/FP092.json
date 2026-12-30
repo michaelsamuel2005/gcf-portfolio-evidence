@@ -1,0 +1,33 @@
+{
+ "ref": "FP092",
+ "way": "first",
+ "run": 1,
+ "prompt_version": "2026-12-30.1",
+ "pages": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6
+ ],
+ "model": "gpt-4.1-mini-2025-04-14",
+ "fingerprint": "fp_9f78d4b1c6",
+ "usage": {
+  "completion_tokens": 440,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens": 2253,
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cached_tokens": 0
+  },
+  "total_tokens": 2693
+ },
+ "settings_refused": [],
+ "text": "{\"fields\": {\"title\": {\"value\": \"Programme for Integrated Development and Adaptation to Climate Change in the Niger Basin (PIDACC/NB)\", \"page\": 1, \"quote\": \"FP092: Programme for Integrated Development and Adaptation to Climate Change in the Niger Basin (PIDACC/NB)\"}, \"entity\": {\"value\": \"African Development Bank\", \"page\": 3, \"quote\": \"Accredited Entity: African Development Bank\"}, \"countries\": {\"value\": [\"Benin\", \"Burkina Faso\", \"Côte d’Ivoire\", \"Guinea\", \"Mali\", \"Niger\", \"Nigeria\", \"Cameroon\", \"Chad\"], \"page\": 3, \"quote\": \"West Africa (Benin, Burkina Faso, Côte d’Ivoire, Guinea, Mali, Niger, and Nigeria), Central Africa (Cameroon and Chad).\"}, \"sector\": {\"value\": \"Public\", \"page\": null, \"quote\": null}, \"theme\": {\"value\": \"Cross-cutting\", \"page\": 5, \"quote\": \"☐ Mitigation ☒ Adaptation ☒ Cross-cutting\"}, \"size\": {\"value\": \"Medium\", \"page\": 5, \"quote\": \"☐ Micro (≤10) ☒ Medium (50<x≤250) ☐ Small (10<x≤50) ☐ Large (>250)\"}, \"risk_category\": {\"value\": null, \"page\": null, \"quote\": null}, \"result_areas\": {\"value\": [\"Forest and land use\", \"Health, food, and water security\", \"Ecosystems and ecosystem services\"], \"page\": 5, \"quote\": \"☒ Forestry and land use ... ☒ Health and well-being, and food and water security ... Ecosystem and ecosystem services ☒\"}, \"gcf_funding\": {\"value\": null, \"page\": null, \"quote\": null}, \"direct_beneficiaries\": {\"value\": null, \"page\": null, \"quote\": null}, \"lifetime_co2_t\": {\"value\": null, \"page\": null, \"quote\": null}}}"
+}

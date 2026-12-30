@@ -1,0 +1,39 @@
+{
+ "ref": "FP106",
+ "way": "retrieved",
+ "run": 2,
+ "prompt_version": "2026-12-30.1",
+ "pages": [
+  1,
+  2,
+  6,
+  8,
+  9,
+  19,
+  27,
+  39,
+  47,
+  48,
+  54,
+  61
+ ],
+ "model": "gpt-4.1-mini-2025-04-14",
+ "fingerprint": "fp_9f78d4b1c6",
+ "usage": {
+  "completion_tokens": 450,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens": 7155,
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cached_tokens": 6912
+  },
+  "total_tokens": 7605
+ },
+ "settings_refused": [],
+ "text": "{\"fields\": {\"title\": {\"value\": \"Embedded Generation Investment Programme (“EGIP”)\", \"page\": 2, \"quote\": \"Project/Programme Title: Embedded Generation Investment Programme (“EGIP”) \"}, \"entity\": {\"value\": \"Development Bank of Southern Africa (“DBSA”)\", \"page\": 2, \"quote\": \"Accredited Entity: Development Bank of Southern Africa (“DBSA”) \"}, \"countries\": {\"value\": [\"South Africa\"], \"page\": 6, \"quote\": \"A.1.3. Country (ies) / region South Africa\"}, \"sector\": {\"value\": \"Public\", \"page\": 6, \"quote\": \"A.1.2. Project or programme programme\"}, \"theme\": {\"value\": \"Mitigation\", \"page\": 6, \"quote\": \"A.1.8. Mitigation / adaptation focus ☒ Mitigation ☐ Adaptation ☐ Cross-cutting\"}, \"size\": {\"value\": \"Large\", \"page\": 6, \"quote\": \"A.1.7. Project size category (Total investment, million US$) ☒ Large (>250)\"}, \"risk_category\": {\"value\": \"B\", \"page\": 54, \"quote\": \"The DBSA anticipates that all projects under this Programme will fall under Category B.\"}, \"result_areas\": {\"value\": [\"Energy generation and access\"], \"page\": 6, \"quote\": \"A.1.11. Results areas (mark all that apply) ☒ Energy access and power generation\"}, \"gcf_funding\": {\"value\": {\"amount\": 100000000, \"currency\": \"USD\"}, \"page\": 9, \"quote\": \"The total GCF funding contribution to the Programme will be US$100 million\"}, \"direct_beneficiaries\": {\"value\": 251000, \"page\": 39, \"quote\": \"Total 251,000 households will be provided with low-emission power\"}, \"lifetime_co2_t\": {\"value\": 14355888, \"page\": 61, \"quote\": \"Final 14,355,888 tCO2 eq\"}}}"
+}

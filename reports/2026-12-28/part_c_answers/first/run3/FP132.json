@@ -1,0 +1,33 @@
+{
+ "ref": "FP132",
+ "way": "first",
+ "run": 3,
+ "prompt_version": "2026-12-30.1",
+ "pages": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6
+ ],
+ "model": "gpt-4.1-mini-2025-04-14",
+ "fingerprint": "fp_9f78d4b1c6",
+ "usage": {
+  "completion_tokens": 423,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens": 3553,
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cached_tokens": 3328
+  },
+  "total_tokens": 3976
+ },
+ "settings_refused": [],
+ "text": "{\"fields\": {\"title\": {\"value\": \"Enabling Implementation of Forest Sector Reform in Georgia to Reduce GHG Emissions from Forest Degradation\", \"page\": 1, \"quote\": \"FP132: Enabling Implementation of Forest Sector Reform in Georgia to Reduce GHG Emissions from Forest Degradation\"}, \"entity\": {\"value\": \"Deutsche Gesellschaft für Internationale Zusammenarbeit (GIZ) GmbH\", \"page\": 2, \"quote\": \"Accredited Entity: Deutsche Gesellschaft für Internationale Zusammenarbeit (GIZ) GmbH\"}, \"countries\": {\"value\": [\"Georgia\"], \"page\": 2, \"quote\": \"Country: Georgia\"}, \"sector\": {\"value\": \"Public\", \"page\": 4, \"quote\": \"A.2. Public or private sector Public\"}, \"theme\": {\"value\": \"Mitigation\", \"page\": 4, \"quote\": \"Mitigation: Reduced emissions from: Forestry and land use: ☒\"}, \"size\": {\"value\": \"Medium\", \"page\": 4, \"quote\": \"A.9. Project size Medium (Upto USD 250 million)\"}, \"risk_category\": {\"value\": \"B\", \"page\": 4, \"quote\": \"A.14. ESS category B\"}, \"result_areas\": {\"value\": [\"Forest and land use\"], \"page\": 4, \"quote\": \"Mitigation: Reduced emissions from: Forestry and land use: ☒\"}, \"gcf_funding\": {\"value\": {\"amount\": 32790000, \"currency\": \"EUR\"}, \"page\": 4, \"quote\": \"A.8. Total GCF funding requested 32.79 million Euros\"}, \"direct_beneficiaries\": {\"value\": 98337, \"page\": 4, \"quote\": \"Direct beneficiaries: 98,337\"}, \"lifetime_co2_t\": {\"value\": 16140000, \"page\": 4, \"quote\": \"A.5. Expected mitigation impact 16.14 million tCO2eq\"}}}"
+}

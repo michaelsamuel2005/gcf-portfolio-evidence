@@ -1,0 +1,39 @@
+{
+ "ref": "SAP027",
+ "way": "retrieved",
+ "run": 2,
+ "prompt_version": "2026-12-30.1",
+ "pages": [
+  1,
+  2,
+  5,
+  6,
+  7,
+  22,
+  25,
+  26,
+  27,
+  31,
+  33,
+  35
+ ],
+ "model": "gpt-4.1-mini-2025-04-14",
+ "fingerprint": "fp_9f78d4b1c6",
+ "usage": {
+  "completion_tokens": 606,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens": 9845,
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cached_tokens": 9600
+  },
+  "total_tokens": 10451
+ },
+ "settings_refused": [],
+ "text": "{\n  \"fields\": {\n    \"title\": {\n      \"value\": \"Solomon Islands Knowledge-Action-Sustainability for Resilient Villages (SOLKAS) Project\",\n      \"page\": 1,\n      \"quote\": \"SAP027: Solomon Islands Knowledge-Action-Sustainability for Resilient Villages (SOLKAS) Project\"\n    },\n    \"entity\": {\n      \"value\": \"Save the Children Australia (SCA)\",\n      \"page\": 1,\n      \"quote\": \"Solomon Islands | Save the Children Australia (SCA) | Decision B.36/05\"\n    },\n    \"countries\": {\n      \"value\": [\"Solomon Islands\"],\n      \"page\": 6,\n      \"quote\": \"Entity: Government of the Solomon Islands acting through its Ministry of Environment, Climate Change, Disaster Management, and Meteorology (MECDM)\"\n    },\n    \"sector\": {\n      \"value\": \"Public\",\n      \"page\": 5,\n      \"quote\": \"A.4. Public or private sector ☒ Public sector ☐ Private sector\"\n    },\n    \"theme\": {\n      \"value\": \"Adaptation\",\n      \"page\": 5,\n      \"quote\": \"☒ Most vulnerable people and communities 60 % 60 % ☒ Health and well-being, and food and water security 40 % 40 %\"\n    },\n    \"size\": {\n      \"value\": \"Small\",\n      \"page\": 2,\n      \"quote\": \"The Simplified Approval Process Pilot Scheme (SAP) supports projects and programmes with a GCF contribution of up to USD 25 million\"\n    },\n    \"risk_category\": {\n      \"value\": \"C\",\n      \"page\": 5,\n      \"quote\": \"A.2. Is the Environmental and Social Safeguards Category C or I-3? Yes ☒ No ☐\"\n    },\n    \"result_areas\": {\n      \"value\": [\n        \"Livelihoods of people and communities\",\n        \"Health, food, and water security\"\n      ],\n      \"page\": 5,\n      \"quote\": \"☒ Most vulnerable people and communities 60 % 60 % ☒ Health and well-being, and food and water security 40 % 40 %\"\n    },\n    \"gcf_funding\": {\n      \"value\": {\n        \"amount\": 24965114,\n        \"currency\": \"USD\"\n      },\n      \"page\": 6,\n      \"quote\": \"A.8.2 Total GCF funding requested Amount: 24,965,114 USD\"\n    },\n    \"direct_beneficiaries\": {\n      \"value\": 185102,\n      \"page\": 5,\n      \"quote\": \"185,102 direct beneficiaries\"\n    },\n    \"lifetime_co2_t\": {\n      \"value\": null,\n      \"page\": null,\n      \"quote\": null\n    }\n  }\n}"
+}

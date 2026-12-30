@@ -1,0 +1,33 @@
+{
+ "ref": "FP113",
+ "way": "first",
+ "run": 1,
+ "prompt_version": "2026-12-30.1",
+ "pages": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6
+ ],
+ "model": "gpt-4.1-mini-2025-04-14",
+ "fingerprint": "fp_9f78d4b1c6",
+ "usage": {
+  "completion_tokens": 449,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens": 2852,
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cached_tokens": 0
+  },
+  "total_tokens": 3301
+ },
+ "settings_refused": [],
+ "text": "{\"fields\": {\"title\": {\"value\": \"TWENDE Towards Ending Drought Emergencies: Ecosystem Based Adaptation in Kenya’s Arid and Semi-Arid Rangelands\", \"page\": 2, \"quote\": \"Project/Programme Title: TWENDE1 Towards Ending Drought Emergencies: Ecosystem Based Adaptation in Kenya’s Arid and Semi-Arid Rangelands\"}, \"entity\": {\"value\": \"IUCN (International Union for Conservation of Nature)\", \"page\": 2, \"quote\": \"Accredited Entity: IUCN (International Union for Conservation of Nature)\"}, \"countries\": {\"value\": [\"Kenya\"], \"page\": 4, \"quote\": \"Country (ies) / region Kenya\"}, \"sector\": {\"value\": \"Public\", \"page\": null, \"quote\": null}, \"theme\": {\"value\": \"Adaptation\", \"page\": 4, \"quote\": \"☐ Mitigation ☒ Adaptation ☐ Cross-cutting\"}, \"size\": {\"value\": \"Small\", \"page\": 4, \"quote\": \"☐ Micro (≤10) ☐ Medium (50<x≤250) X Small (10<x≤50) ☐ Large (>250)\"}, \"risk_category\": {\"value\": null, \"page\": null, \"quote\": null}, \"result_areas\": {\"value\": [\"Livelihoods of people and communities\", \"Ecosystems and ecosystem services\"], \"page\": 4, \"quote\": \"Increased resilience of: ☒ Most vulnerable people and communities ... Ecosystem and ecosystem services ☒\"}, \"gcf_funding\": {\"value\": {\"amount\": 11000000, \"currency\": \"USD\"}, \"page\": 6, \"quote\": \"TOTAL 5,514,313 ... Output 2: ... 3,617,914\"}, \"direct_beneficiaries\": {\"value\": 620000, \"page\": 5, \"quote\": \"The project will benefit 620,000 people in 104,000 households\"}, \"lifetime_co2_t\": {\"value\": null, \"page\": null, \"quote\": null}}}"
+}

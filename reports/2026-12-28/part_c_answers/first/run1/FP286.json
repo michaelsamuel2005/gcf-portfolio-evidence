@@ -1,0 +1,33 @@
+{
+ "ref": "FP286",
+ "way": "first",
+ "run": 1,
+ "prompt_version": "2026-12-30.1",
+ "pages": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6
+ ],
+ "model": "gpt-4.1-mini-2025-04-14",
+ "fingerprint": "fp_9f78d4b1c6",
+ "usage": {
+  "completion_tokens": 452,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens": 3416,
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cached_tokens": 0
+  },
+  "total_tokens": 3868
+ },
+ "settings_refused": [],
+ "text": "{\"fields\": {\"title\": {\"value\": \"Mandala Capital SSEA Food Programme (\\\"MCSSEAFP\\\")\", \"page\": 2, \"quote\": \"Project/Programme title: Mandala Capital SSEA Food Programme (“MCSSEAFP”)1\"}, \"entity\": {\"value\": \"Mandala Capital Limited\", \"page\": 2, \"quote\": \"Accredited Entity: Mandala Capital Limited\"}, \"countries\": {\"value\": [\"Indonesia\", \"Thailand\", \"Philippines\"], \"page\": 2, \"quote\": \"Country(ies): Indonesia, Thailand, Philippines\"}, \"sector\": {\"value\": \"Private\", \"page\": 4, \"quote\": \"A.2. Public or private sector Private\"}, \"theme\": {\"value\": \"Adaptation\", \"page\": 4, \"quote\": \"Mitigation total 0 % 0 % Adaptation total 100 % 100% ☒ Most vulnerable people and communities ☒ Health and well-being, and food and water security\"}, \"size\": {\"value\": \"Medium\", \"page\": 4, \"quote\": \"A.9. Project size Medium (Upto USD 250 million)\"}, \"risk_category\": {\"value\": \"I-2\", \"page\": 5, \"quote\": \"A.14. ESS category I-2\"}, \"result_areas\": {\"value\": [\"Livelihoods of people and communities\", \"Health, food, and water security\"], \"page\": 4, \"quote\": \"☒ Most vulnerable people and communities 50 % 50% ☒ Health and well-being, and food and water security 50 % 50 %\"}, \"gcf_funding\": {\"value\": {\"amount\": 36000000, \"currency\": \"USD\"}, \"page\": 4, \"quote\": \"A.8. Total GCF funding requested 36,000,000 USD\"}, \"direct_beneficiaries\": {\"value\": 1416504, \"page\": 4, \"quote\": \"Direct beneficiaries 1,416,504\"}, \"lifetime_co2_t\": {\"value\": null, \"page\": null, \"quote\": null}}}"
+}

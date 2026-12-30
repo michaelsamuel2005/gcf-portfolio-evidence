@@ -1,0 +1,33 @@
+{
+ "ref": "FP198",
+ "way": "first",
+ "run": 2,
+ "prompt_version": "2026-12-30.1",
+ "pages": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6
+ ],
+ "model": "gpt-4.1-mini-2025-04-14",
+ "fingerprint": "fp_9f78d4b1c6",
+ "usage": {
+  "completion_tokens": 674,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens": 2631,
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cached_tokens": 2432
+  },
+  "total_tokens": 3305
+ },
+ "settings_refused": [],
+ "text": "{\"fields\": {\"title\": {\"value\": \"CATALI.5°T Initiative: Concerted Action To Accelerate Local I.5° Technologies – Latin America and West Africa\", \"page\": 2, \"quote\": \"Programme title: CATALI.5°T Initiative: Concerted Action To Accelerate Local I.5° Technologies – Latin America and West Africa\"}, \"entity\": {\"value\": \"Deutsche Gesellschaft fuer Internationalen Zusammenarbeit (GIZ) GmbH\", \"page\": 2, \"quote\": \"Accredited Entity: Deutsche Gesellschaft fuer Internationalen Zusammenarbeit (GIZ) GmbH\"}, \"countries\": {\"value\": [\"Argentina\", \"Costa Rica\", \"Dominican Republic\", \"Honduras\", \"Mexico\", \"Benin\", \"Burkina Faso\", \"Côte d’Ivoire\", \"Guinea\", \"Mauritania\", \"Niger\", \"Senegal\", \"Togo\"], \"page\": 2, \"quote\": \"Latin America: Argentina, Costa Rica, Dominican Republic, Honduras, Mexico West Africa: Benin, Burkina Faso, Côte d’Ivoire, Guinea, Mauritania, Niger, Senegal, Togo\"}, \"sector\": {\"value\": \"Private\", \"page\": 4, \"quote\": \"A.2. Public or pri-vate sector Private\"}, \"theme\": {\"value\": \"Mitigation\", \"page\": 4, \"quote\": \"Mitigation total 100 % 100 % ☒ Energy generation and access 25 % 25 % ☒ Low-emission transport 20 % 20 % ☒ Buildings, cities, industries and appliances 25 % 25 % ☒ Forestry and land use 30 % 30 % Adaptation total ☐ Most vulnerable people and communities ☐ Health and well-being, and food and water secu-rity ☐ Infrastructure and built environment ☐ Ecosystems and ecosystem services\"}, \"size\": {\"value\": \"Small\", \"page\": 4, \"quote\": \"A.9. Programme size Small (Upto USD 50 million)\"}, \"risk_category\": {\"value\": \"I-2\", \"page\": 5, \"quote\": \"A.14. ESS cate-gory I-2\"}, \"result_areas\": {\"value\": [\"Energy generation and access\", \"Transport\", \"Buildings, cities, industries, and appliances\", \"Forest and land use\"], \"page\": 4, \"quote\": \"☒ Energy generation and access 25 % 25 % ☒ Low-emission transport 20 % 20 % ☒ Buildings, cities, industries and appliances 25 % 25 % ☒ Forestry and land use 30 % 30 %\"}, \"gcf_funding\": {\"value\": {\"amount\": 26800000, \"currency\": \"EUR\"}, \"page\": 4, \"quote\": \"A.8. Total GCF funding requested 26.8 million Euros\"}, \"direct_beneficiaries\": {\"value\": null, \"page\": null, \"quote\": null}, \"lifetime_co2_t\": {\"value\": 3800000, \"page\": 4, \"quote\": \"A.5. Expected mitigation outcome 3.8 MtCO2e over 20-year programco-me lifespan\"}}}"
+}

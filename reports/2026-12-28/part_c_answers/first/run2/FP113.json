@@ -1,0 +1,33 @@
+{
+ "ref": "FP113",
+ "way": "first",
+ "run": 2,
+ "prompt_version": "2026-12-30.1",
+ "pages": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6
+ ],
+ "model": "gpt-4.1-mini-2025-04-14",
+ "fingerprint": "fp_9f78d4b1c6",
+ "usage": {
+  "completion_tokens": 517,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens": 2852,
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cached_tokens": 2688
+  },
+  "total_tokens": 3369
+ },
+ "settings_refused": [],
+ "text": "{\"fields\": {\"title\": {\"value\": \"TWENDE Towards Ending Drought Emergencies: Ecosystem Based Adaptation in Kenya’s Arid and Semi-Arid Rangelands\", \"page\": 2, \"quote\": \"Project/Programme Title: TWENDE1 Towards Ending Drought Emergencies: Ecosystem Based Adaptation in Kenya’s Arid and Semi-Arid Rangelands\"}, \"entity\": {\"value\": \"IUCN (International Union for Conservation of Nature)\", \"page\": 2, \"quote\": \"Accredited Entity: IUCN (International Union for Conservation of Nature)\"}, \"countries\": {\"value\": [\"Kenya\"], \"page\": 4, \"quote\": \"Country (ies) / region Kenya\"}, \"sector\": {\"value\": \"Public\", \"page\": null, \"quote\": null}, \"theme\": {\"value\": \"Adaptation\", \"page\": 4, \"quote\": \"A.1.8. Mitigation / adaptation focus ☐ Mitigation ☒ Adaptation ☐ Cross-cutting\"}, \"size\": {\"value\": \"Small\", \"page\": 4, \"quote\": \"A.1.7. Project size category (Total investment, million USD) ☐ Micro (≤10) ☐ Medium (50<x≤250) X Small (10<x≤50) ☐ Large (>250)\"}, \"risk_category\": {\"value\": null, \"page\": null, \"quote\": null}, \"result_areas\": {\"value\": [\"Livelihoods of people and communities\", \"Ecosystems and ecosystem services\"], \"page\": 4, \"quote\": \"A.1.11. Results areas (mark all that apply) Increased resilience of: ☒ Most vulnerable people and communities ... Ecosystem and ecosystem services ☒\"}, \"gcf_funding\": {\"value\": {\"amount\": 5514313, \"currency\": \"USD\"}, \"page\": 6, \"quote\": \"Output 1: Coordinated transboundary rangeland management decisions ... TOTAL 5,514,313 2,400,000 7,914,313\"}, \"direct_beneficiaries\": {\"value\": 620000, \"page\": 5, \"quote\": \"The project will benefit 620,000 people in 104,000 households and will protect or restore 500,000 hectares of rangelands\"}, \"lifetime_co2_t\": {\"value\": null, \"page\": null, \"quote\": null}}}"
+}

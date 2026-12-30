@@ -1,0 +1,39 @@
+{
+ "ref": "FP198",
+ "way": "retrieved",
+ "run": 3,
+ "prompt_version": "2026-12-30.1",
+ "pages": [
+  1,
+  2,
+  4,
+  5,
+  9,
+  18,
+  20,
+  61,
+  77,
+  78,
+  86,
+  147
+ ],
+ "model": "gpt-4.1-mini-2025-04-14",
+ "fingerprint": "fp_9f78d4b1c6",
+ "usage": {
+  "completion_tokens": 783,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens": 9095,
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cached_tokens": 8960
+  },
+  "total_tokens": 9878
+ },
+ "settings_refused": [],
+ "text": "{\n  \"fields\": {\n    \"title\": {\n      \"value\": \"CATALI.5°T Initiative: Concerted Action To Accelerate Local I.5° Technologies – Latin America and West Africa\",\n      \"page\": 2,\n      \"quote\": \"Programme title: CATALI.5°T Initiative: Concerted Action To Accelerate Local I.5° Technologies – Latin America and West Africa\"\n    },\n    \"entity\": {\n      \"value\": \"Deutsche Gesellschaft fuer Internationalen Zusammenarbeit (GIZ) GmbH\",\n      \"page\": 2,\n      \"quote\": \"Accredited Entity: Deutsche Gesellschaft fuer Internationalen Zusammenarbeit (GIZ) GmbH\"\n    },\n    \"countries\": {\n      \"value\": [\n        \"Argentina\",\n        \"Costa Rica\",\n        \"Dominican Republic\",\n        \"Honduras\",\n        \"Mexico\",\n        \"Benin\",\n        \"Burkina Faso\",\n        \"Côte d’Ivoire\",\n        \"Guinea\",\n        \"Mauritania\",\n        \"Niger\",\n        \"Senegal\",\n        \"Togo\"\n      ],\n      \"page\": 2,\n      \"quote\": \"Latin America: Argentina, Costa Rica, Dominican Republic, Honduras, Mexico West Africa: Benin, Burkina Faso, Côte d’Ivoire, Guinea, Mauritania, Niger, Senegal, Togo\"\n    },\n    \"sector\": {\n      \"value\": \"Private\",\n      \"page\": 4,\n      \"quote\": \"A.2. Public or pri-vate sector Private\"\n    },\n    \"theme\": {\n      \"value\": \"Mitigation\",\n      \"page\": 4,\n      \"quote\": \"Mitigation total 100 % 100 % ☒ Energy generation and access 25 % 25 % ☒ Low-emission transport 20 % 20 % ☒ Buildings, cities, industries and appliances 25 % 25 % ☒ Forestry and land use 30 % 30 % Adaptation total ☐ Most vulnerable people and communities ☐ Health and well-being, and food and water secu-rity ☐ Infrastructure and built environment ☐ Ecosystems and ecosystem services\"\n    },\n    \"size\": {\n      \"value\": \"Small\",\n      \"page\": 4,\n      \"quote\": \"A.9. Programme size Small (Upto USD 50 million)\"\n    },\n    \"risk_category\": {\n      \"value\": \"I-2\",\n      \"page\": 5,\n      \"quote\": \"A.14. ESS cate-gory I-2\"\n    },\n    \"result_areas\": {\n      \"value\": [\n        \"Energy generation and access\",\n        \"Transport\",\n        \"Buildings, cities, industries, and appliances\",\n        \"Forest and land use\"\n      ],\n      \"page\": 4,\n      \"quote\": \"☒ Energy generation and access 25 % 25 % ☒ Low-emission transport 20 % 20 % ☒ Buildings, cities, industries and appliances 25 % 25 % ☒ Forestry and land use 30 % 30 %\"\n    },\n    \"gcf_funding\": {\n      \"value\": {\n        \"amount\": 26800000,\n        \"currency\": \"EUR\"\n      },\n      \"page\": 4,\n      \"quote\": \"A.8. Total GCF funding requested 26.8 million Euros\"\n    },\n    \"direct_beneficiaries\": {\n      \"value\": null,\n      \"page\": null,\n      \"quote\": null\n    },\n    \"lifetime_co2_t\": {\n      \"value\": 3800000,\n      \"page\": 4,\n      \"quote\": \"A.5. Expected mitigation outcome 3.8 MtCO2e over 20-year programco-me lifespan\"\n    }\n  }\n}"
+}

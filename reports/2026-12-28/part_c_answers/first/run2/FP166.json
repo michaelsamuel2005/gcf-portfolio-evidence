@@ -1,0 +1,33 @@
+{
+ "ref": "FP166",
+ "way": "first",
+ "run": 2,
+ "prompt_version": "2026-12-30.1",
+ "pages": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6
+ ],
+ "model": "gpt-4.1-mini-2025-04-14",
+ "fingerprint": "fp_9f78d4b1c6",
+ "usage": {
+  "completion_tokens": 495,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens": 5017,
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cached_tokens": 4864
+  },
+  "total_tokens": 5512
+ },
+ "settings_refused": [],
+ "text": "{\"fields\": {\"title\": {\"value\": \"Light Rail Transit for the Greater Metropolitan Area (GAM)\", \"page\": 1, \"quote\": \"FP166: Light Rail Transit for the Greater Metropolitan Area (GAM)\"}, \"entity\": {\"value\": \"Central American Bank for Economic Integration (CABEI)\", \"page\": 1, \"quote\": \"Costa Rica | Central American Bank for Economic Integration (CABEI)\"}, \"countries\": {\"value\": [\"Costa Rica\"], \"page\": 1, \"quote\": \"FP166: Light Rail Transit for the Greater Metropolitan Area (GAM)\\nCosta Rica\"}, \"sector\": {\"value\": \"Public\", \"page\": 2, \"quote\": \"A.2. Public or private sector Public\"}, \"theme\": {\"value\": \"Mitigation\", \"page\": 2, \"quote\": \"Mitigation: Reduced emissions from:\\n☐ Energy access and power generation:\\n☒ Low-emission transport:\\n☐ Buildings, cities, industries and appliances:\\n☐ Forestry and land use:\"}, \"size\": {\"value\": \"Large\", \"page\": 2, \"quote\": \"A.9. Project size Large (Over USD 250 million)\"}, \"risk_category\": {\"value\": \"A\", \"page\": 2, \"quote\": \"A.14. ESS category A\"}, \"result_areas\": {\"value\": [\"Transport\"], \"page\": 2, \"quote\": \"Mitigation: Reduced emissions from:\\n☐ Energy access and power generation:\\n☒ Low-emission transport:\\n☐ Buildings, cities, industries and appliances:\\n☐ Forestry and land use:\"}, \"gcf_funding\": {\"value\": {\"amount\": 271300000, \"currency\": \"USD\"}, \"page\": 2, \"quote\": \"A.8. Total GCF funding requested 271,300,000 USD\"}, \"direct_beneficiaries\": {\"value\": 2700000, \"page\": 3, \"quote\": \"transporting annually 63 million passengers and benefitting around 2.7 million inhabitants or 52% of Costa Rica’s population.\"}, \"lifetime_co2_t\": {\"value\": 7622805, \"page\": 2, \"quote\": \"A.5. Expected mitigation impact 7,622,805 tCO2e\"}}}"
+}

@@ -1,0 +1,33 @@
+{
+ "ref": "FP325",
+ "way": "first",
+ "run": 1,
+ "prompt_version": "2026-12-30.1",
+ "pages": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6
+ ],
+ "model": "gpt-4.1-mini-2025-04-14",
+ "fingerprint": "fp_9f78d4b1c6",
+ "usage": {
+  "completion_tokens": 513,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens": 3624,
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cached_tokens": 0
+  },
+  "total_tokens": 4137
+ },
+ "settings_refused": [],
+ "text": "{\"fields\": {\"title\": {\"value\": \"Climate Actions for Building Resilience in Coastal Communities (CABRIC) in the Caribbean\", \"page\": 1, \"quote\": \"FP325: Climate Actions for Building Resilience in Coastal Communities (CABRIC) in the Caribbean\"}, \"entity\": {\"value\": \"Caribbean Community Climate Change Centre (CCCCC)\", \"page\": 5, \"quote\": \"Caribbean Community Climate Change Centre (CCCCC): The Caribbean Community Climate Change Centre (CCCCC) coordinates the Caribbean region’s response to climate change\"}, \"countries\": {\"value\": [\"Bahamas\", \"Belize\", \"Grenada\", \"Jamaica\", \"Saint Lucia\"], \"page\": 1, \"quote\": \"Bahamas, Belize, Grenada, Jamaica, Saint Lucia | Caribbean Community Climate Change Centre (CCCCC)\"}, \"sector\": {\"value\": \"Public\", \"page\": 3, \"quote\": \"A.2. Public or private sector Public\"}, \"theme\": {\"value\": \"Adaptation\", \"page\": 3, \"quote\": \"Mitigation total 0 % 0 % Adaptation total 100 % 100 %\"}, \"size\": {\"value\": \"Small\", \"page\": 3, \"quote\": \"A.9. Project size Small (Upto USD 50 million)\"}, \"risk_category\": {\"value\": null, \"page\": null, \"quote\": null}, \"result_areas\": {\"value\": [\"Livelihoods of people and communities\", \"Health, food, and water security\", \"Infrastructure and built environment\", \"Ecosystems and ecosystem services\"], \"page\": 3, \"quote\": \"☒ Most vulnerable people and communities 25 % ☒ Health and well-being, and food and water security 25 % ☒ Infrastructure and built environment 25 % ☒ Ecosystems and ecosystem services 25 %\"}, \"gcf_funding\": {\"value\": {\"amount\": 42037511, \"currency\": \"USD\"}, \"page\": 3, \"quote\": \"A.8. Total GCF funding requested $USD 42,037,511\"}, \"direct_beneficiaries\": {\"value\": 51559, \"page\": 3, \"quote\": \"51,559 direct (of which 27,563 female)\"}, \"lifetime_co2_t\": {\"value\": null, \"page\": 3, \"quote\": \"A.5. Expected mitigation outcome N/A\"}}}"
+}

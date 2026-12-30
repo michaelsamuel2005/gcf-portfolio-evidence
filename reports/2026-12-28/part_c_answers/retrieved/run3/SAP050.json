@@ -1,0 +1,35 @@
+{
+ "ref": "SAP050",
+ "way": "retrieved",
+ "run": 3,
+ "prompt_version": "2026-12-30.1",
+ "pages": [
+  1,
+  3,
+  5,
+  7,
+  22,
+  30,
+  34,
+  35
+ ],
+ "model": "gpt-4.1-mini-2025-04-14",
+ "fingerprint": "fp_9f78d4b1c6",
+ "usage": {
+  "completion_tokens": 563,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens": 7617,
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cached_tokens": 7424
+  },
+  "total_tokens": 8180
+ },
+ "settings_refused": [],
+ "text": "{\"fields\": {\"title\": {\"value\": \"SAP050: Toward Risk-Aware and Climate-resilienT communities (TRACT) - Strengthening climate services and impact-based multi-hazard early warning in Maldives\", \"page\": 1, \"quote\": \"SAP050: Toward Risk-Aware and Climate-resilienT communities (TRACT) - Strengthening climate services and impact-based multi-hazard early warning in Maldives\"}, \"entity\": {\"value\": \"United Nations Environment Programme (UNEP)\", \"page\": 1, \"quote\": \"Maldives | United Nations Environment Programme (UNEP) | Decision B.42/06\"}, \"countries\": {\"value\": [\"Maldives\"], \"page\": 1, \"quote\": \"Maldives | United Nations Environment Programme (UNEP) | Decision B.42/06\"}, \"sector\": {\"value\": \"Public\", \"page\": 3, \"quote\": \"A.4. Public or private sector ☒ Public sector ☐ Private sector\"}, \"theme\": {\"value\": \"Adaptation\", \"page\": 3, \"quote\": \"☐ Energy generation and access ... ☒ Most vulnerable people and communities 50 % 50 % ☒ Health and well-being, and food and water security 50 % 50 %\"}, \"size\": {\"value\": null, \"page\": null, \"quote\": null}, \"risk_category\": {\"value\": \"C\", \"page\": 3, \"quote\": \"A.2. Is the Environmental and Social Safeguards Category C or I-3? Yes ☒ No ☐\"}, \"result_areas\": {\"value\": [\"Livelihoods of people and communities\", \"Health, food, and water security\"], \"page\": 3, \"quote\": \"☒ Most vulnerable people and communities 50 % 50 % ☒ Health and well-being, and food and water security 50 % 50 %\"}, \"gcf_funding\": {\"value\": {\"amount\": 25000000, \"currency\": \"USD\"}, \"page\": 3, \"quote\": \"A.8.2 Total GCF funding requested (max USD 25M) Amount: 25,000,000 USD\"}, \"direct_beneficiaries\": {\"value\": 515132, \"page\": 3, \"quote\": \"A.7.2 Expected adaptation outcome ... The project aims to increase the resilience and reduce the vulnerability of up to 515,132 beneficiaries\"}, \"lifetime_co2_t\": {\"value\": null, \"page\": 3, \"quote\": \"A.7.1. Expected mitigation outcome (Core indicator 1: GHG emissions reduced, avoided or removed / sequestered) N/A\"}}}"
+}

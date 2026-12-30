@@ -1,0 +1,33 @@
+{
+ "ref": "SAP020",
+ "way": "first",
+ "run": 1,
+ "prompt_version": "2026-12-30.1",
+ "pages": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6
+ ],
+ "model": "gpt-4.1-mini-2025-04-14",
+ "fingerprint": "fp_9f78d4b1c6",
+ "usage": {
+  "completion_tokens": 535,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens": 3122,
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cached_tokens": 0
+  },
+  "total_tokens": 3657
+ },
+ "settings_refused": [],
+ "text": "{\"fields\": {\"title\": {\"value\": \"Climate resilient food security for farming households across the Federated States of Micronesia (FSM)\", \"page\": 2, \"quote\": \"Project/Programme title: Climate resilient food security for farming households across the Federated States of Micronesia (FSM)\"}, \"entity\": {\"value\": \"Micronesia Conservation Trust (MCT)\", \"page\": 2, \"quote\": \"Accredited Entity: Micronesia Conservation Trust (MCT)\"}, \"countries\": {\"value\": [\"Federated States of Micronesia (FSM)\"], \"page\": 2, \"quote\": \"Country(ies): Federated States of Micronesia (FSM)\"}, \"sector\": {\"value\": \"Public\", \"page\": 5, \"quote\": \"A.4. Public or private sector ☒ Public sector ☐ Private sector\"}, \"theme\": {\"value\": \"Adaptation\", \"page\": 5, \"quote\": \"Mitigation: Reduced emissions from: ☐ ... Adaptation: Increased resilience of: ☒ Most vulnerable people and communities: 45 % ☒ Health and well-being, and food and water security: 55 %\"}, \"size\": {\"value\": \"Small\", \"page\": 4, \"quote\": \"The Simplified Approval Process Pilot Scheme (SAP) supports projects and programmes with a GCF contribution of up to USD 10 million\"}, \"risk_category\": {\"value\": \"C\", \"page\": 5, \"quote\": \"A.2. Is the Environmental and Social Safeguards Category C or I-3? Yes ☒ No ☐\"}, \"result_areas\": {\"value\": [\"Livelihoods of people and communities\", \"Health, food, and water security\"], \"page\": 5, \"quote\": \"Adaptation: Increased resilience of: ☒ Most vulnerable people and communities: 45 % ☒ Health and well-being, and food and water security: 55 %\"}, \"gcf_funding\": {\"value\": {\"amount\": 8583350, \"currency\": \"USD\"}, \"page\": 5, \"quote\": \"A.a.1 Total GCF funding requested Amount: 8,583,350USD\"}, \"direct_beneficiaries\": {\"value\": 68250, \"page\": 6, \"quote\": \"The proposal will target all households in the FSM high islands undertaking some form of farming approximately 68,250 direct beneficiaries\"}, \"lifetime_co2_t\": {\"value\": null, \"page\": null, \"quote\": null}}}"
+}

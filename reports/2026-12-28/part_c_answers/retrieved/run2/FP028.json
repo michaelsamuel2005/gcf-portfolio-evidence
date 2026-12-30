@@ -1,0 +1,39 @@
+{
+ "ref": "FP028",
+ "way": "retrieved",
+ "run": 2,
+ "prompt_version": "2026-12-30.1",
+ "pages": [
+  1,
+  2,
+  3,
+  4,
+  28,
+  32,
+  35,
+  40,
+  43,
+  45,
+  51,
+  54
+ ],
+ "model": "gpt-4.1-mini-2025-04-14",
+ "fingerprint": "fp_9f78d4b1c6",
+ "usage": {
+  "completion_tokens": 490,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens": 6149,
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cached_tokens": 6016
+  },
+  "total_tokens": 6639
+ },
+ "settings_refused": [],
+ "text": "{\"fields\": {\"title\": {\"value\": \"Business Loan Program for GHG Emission Reduction\", \"page\": 4, \"quote\": \"A.1.1. Project / program title Business Loan Program for GHG Emission Reduction\"}, \"entity\": {\"value\": \"XacBank LLC\", \"page\": 2, \"quote\": \"Accredited Entity: XacBank LLC\"}, \"countries\": {\"value\": [\"Mongolia\"], \"page\": 4, \"quote\": \"A.1.3. Country (ies) / region Mongolia\"}, \"sector\": {\"value\": \"Private\", \"page\": null, \"quote\": null}, \"theme\": {\"value\": \"Mitigation\", \"page\": 4, \"quote\": \"A.1.8. Mitigation / adaptation focus ☒ Mitigation ☐ Adaptation ☐ Cross-cutting\"}, \"size\": {\"value\": \"Small\", \"page\": 4, \"quote\": \"A.1.7. Project size category (Total investment, million USD) ☒ Micro (≤10) ☐ Medium (50<x≤250) ☒ Small (10<x≤50) ☐ Large (>250)\"}, \"risk_category\": {\"value\": null, \"page\": null, \"quote\": null}, \"result_areas\": {\"value\": [\"Energy generation and access\", \"Buildings, cities, industries, and appliances\", \"Forest and land use\"], \"page\": 4, \"quote\": \"A.1.11. Results areas (mark all that apply) Reduced emissions from: ☒ Energy access and power generation ... ☒ Buildings, cities and industries and appliances ... ☒ Forestry and land use\"}, \"gcf_funding\": {\"amount\": 20000000, \"currency\": \"USD\", \"page\": 45, \"quote\": \"(b) Requested GCF amount US$20,000,000.00\"}, \"direct_beneficiaries\": {\"value\": null, \"page\": 28, \"quote\": \"Expected total number of direct beneficiaries of the program o Annual USD in EE and RE loans disbursed (See financial model)\"}, \"lifetime_co2_t\": {\"value\": 1194324, \"page\": 45, \"quote\": \"(c) Expected lifetime emission reductions overtime 1,194,323.98 tCO2eq\"}}}"
+}

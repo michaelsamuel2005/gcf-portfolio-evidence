@@ -1,0 +1,33 @@
+{
+ "ref": "FP028",
+ "way": "first",
+ "run": 2,
+ "prompt_version": "2026-12-30.1",
+ "pages": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6
+ ],
+ "model": "gpt-4.1-mini-2025-04-14",
+ "fingerprint": "fp_9f78d4b1c6",
+ "usage": {
+  "completion_tokens": 478,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens": 2654,
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cached_tokens": 2432
+  },
+  "total_tokens": 3132
+ },
+ "settings_refused": [],
+ "text": "{\"fields\": {\"title\": {\"value\": \"Business Loan Program for GHG Emission Reduction\", \"page\": 4, \"quote\": \"A.1.1. Project / program title Business Loan Program for GHG Emission Reduction\"}, \"entity\": {\"value\": \"XacBank LLC\", \"page\": 2, \"quote\": \"Accredited Entity: XacBank LLC\"}, \"countries\": {\"value\": [\"Mongolia\"], \"page\": 4, \"quote\": \"A.1.3. Country (ies) / region Mongolia\"}, \"sector\": {\"value\": \"Private\", \"page\": null, \"quote\": null}, \"theme\": {\"value\": \"Mitigation\", \"page\": 4, \"quote\": \"A.1.8. Mitigation / adaptation focus ☒ Mitigation ☐ Adaptation ☐ Cross-cutting\"}, \"size\": {\"value\": \"Small\", \"page\": 4, \"quote\": \"A.1.7. Project size category (Total investment, million USD) ☒ Small (10<x≤50)\"}, \"risk_category\": {\"value\": null, \"page\": null, \"quote\": null}, \"result_areas\": {\"value\": [\"Energy generation and access\", \"Buildings, cities, industries, and appliances\", \"Forest and land use\"], \"page\": 4, \"quote\": \"A.1.11. Results areas (mark all that apply) Reduced emissions from: ☒ Energy access and power generation ... ☒ Buildings, cities and industries and appliances ... ☒ Forestry and land use\"}, \"gcf_funding\": {\"value\": {\"amount\": 20000000, \"currency\": \"USD\"}, \"page\": 6, \"quote\": \"The program will provide XacBank with a US$20 million credit facility for energy efficiency (EE) and renewable energy (RE) projects.\"}, \"direct_beneficiaries\": {\"value\": null, \"page\": null, \"quote\": null}, \"lifetime_co2_t\": {\"value\": 1200000, \"page\": 5, \"quote\": \"By implementing this program, it is estimated that the Bank would be able to finance projects to reduce carbon emissions by more than 1.2 million tons over its lifespan of 8 years.\"}}}"
+}

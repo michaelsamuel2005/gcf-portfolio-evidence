@@ -1,0 +1,33 @@
+{
+ "ref": "FP191",
+ "way": "first",
+ "run": 1,
+ "prompt_version": "2026-12-30.1",
+ "pages": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6
+ ],
+ "model": "gpt-4.1-mini-2025-04-14",
+ "fingerprint": "fp_9f78d4b1c6",
+ "usage": {
+  "completion_tokens": 457,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens": 3731,
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cached_tokens": 0
+  },
+  "total_tokens": 4188
+ },
+ "settings_refused": [],
+ "text": "{\"fields\": {\"title\": {\"value\": \"Enhancing Adaptation and Community Resilience by Improving Water Security in Vanuatu\", \"page\": 1, \"quote\": \"FP191: Enhancing Adaptation and Community Resilience by Improving Water Security in Vanuatu\"}, \"entity\": {\"value\": \"Pacific Community (SPC)\", \"page\": 1, \"quote\": \"Vanuatu | Pacific Community (SPC) | Decision B.34/10\"}, \"countries\": {\"value\": [\"Vanuatu\"], \"page\": 1, \"quote\": \"FP191: Enhancing Adaptation and Community Resilience by Improving Water Security in Vanuatu\"}, \"sector\": {\"value\": \"Public\", \"page\": 3, \"quote\": \"A.2. Public or private sector Public\"}, \"theme\": {\"value\": \"Adaptation\", \"page\": 3, \"quote\": \"Adaptation total 100% 100% %\"}, \"size\": {\"value\": \"Small\", \"page\": 3, \"quote\": \"A.9. Project size Small (Upto USD 50 million)\"}, \"risk_category\": {\"value\": null, \"page\": null, \"quote\": null}, \"result_areas\": {\"value\": [\"Livelihoods of people and communities\", \"Health, food, and water security\", \"Infrastructure and built environment\"], \"page\": 3, \"quote\": \"☒ Most vulnerable people and communities 34 % 34 % ☒ Health and well-being, and food and water security 33 % 33 % ☒ Infrastructure and built environment 33 % 33 %\"}, \"gcf_funding\": {\"value\": {\"amount\": 23325033, \"currency\": \"USD\"}, \"page\": 3, \"quote\": \"A.8. Total GCF funding requested 23,325,033 USD\"}, \"direct_beneficiaries\": {\"value\": 85650, \"page\": 3, \"quote\": \"Direct: 85,650 (including 42,825 women)\"}, \"lifetime_co2_t\": {\"value\": null, \"page\": 3, \"quote\": \"A.5. Expected mitigation outcome Not applicable.\"}}}"
+}

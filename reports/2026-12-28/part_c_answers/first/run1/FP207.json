@@ -1,0 +1,33 @@
+{
+ "ref": "FP207",
+ "way": "first",
+ "run": 1,
+ "prompt_version": "2026-12-30.1",
+ "pages": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6
+ ],
+ "model": "gpt-4.1-mini-2025-04-14",
+ "fingerprint": "fp_9f78d4b1c6",
+ "usage": {
+  "completion_tokens": 518,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens": 4467,
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cached_tokens": 0
+  },
+  "total_tokens": 4985
+ },
+ "settings_refused": [],
+ "text": "{\"fields\": {\"title\": {\"value\": \"Recharge Pakistan: Building Pakistan’s resilience to climate change through Ecosystem-based Adaptation (EbA) and Green Infrastructure for integrated flood risk management\", \"page\": 1, \"quote\": \"FP207: Recharge Pakistan: Building Pakistan’s resilience to climate change through Ecosystem-based Adaptation (EbA) and Green Infrastructure for integrated flood risk management\"}, \"entity\": {\"value\": \"World Wildlife Fund, Inc. (WWF)\", \"page\": 1, \"quote\": \"Pakistan | World Wildlife Fund, Inc. (WWF) | Decision B.36/05\"}, \"countries\": {\"value\": [\"Pakistan\"], \"page\": 1, \"quote\": \"Pakistan | World Wildlife Fund, Inc. (WWF) | Decision B.36/05\"}, \"sector\": {\"value\": \"Public\", \"page\": 3, \"quote\": \"A.2. Public or private sector Public\"}, \"theme\": {\"value\": \"Adaptation\", \"page\": 3, \"quote\": \"☒ Most vulnerable people and communities 16% 42% ... ☒ Ecosystems and ecosystem services 84% 58%\"}, \"size\": {\"value\": \"Medium\", \"page\": 3, \"quote\": \"A.9. Project size Medium (Up to USD 250 million)\"}, \"risk_category\": {\"value\": \"B\", \"page\": 4, \"quote\": \"A.14. ESS category Refer to the AE’s safeguard policy and GCF ESS Standards to assess your FP category. B\"}, \"result_areas\": {\"value\": [\"Livelihoods of people and communities\", \"Ecosystems and ecosystem services\"], \"page\": 3, \"quote\": \"☒ Most vulnerable people and communities 16% 42% ... ☒ Ecosystems and ecosystem services 84% 58%\"}, \"gcf_funding\": {\"value\": {\"amount\": 66000000, \"currency\": \"USD\"}, \"page\": 3, \"quote\": \"A.8. Total GCF funding requested 66 million USD\"}, \"direct_beneficiaries\": {\"value\": 687336, \"page\": 3, \"quote\": \"687,336 people (357,414 men and 329,922 women)\"}, \"lifetime_co2_t\": {\"value\": 1037928, \"page\": 3, \"quote\": \"1,037,928 tons of CO2 (over ~40 years)\"}}}"
+}

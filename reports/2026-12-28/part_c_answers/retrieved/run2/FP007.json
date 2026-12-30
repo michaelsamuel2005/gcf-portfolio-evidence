@@ -1,0 +1,39 @@
+{
+ "ref": "FP007",
+ "way": "retrieved",
+ "run": 2,
+ "prompt_version": "2026-12-30.1",
+ "pages": [
+  1,
+  3,
+  4,
+  5,
+  6,
+  23,
+  25,
+  28,
+  35,
+  36,
+  46,
+  50
+ ],
+ "model": "gpt-4.1-mini-2025-04-14",
+ "fingerprint": "fp_9f78d4b1c6",
+ "usage": {
+  "completion_tokens": 534,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens": 9345,
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cached_tokens": 9216
+  },
+  "total_tokens": 9879
+ },
+ "settings_refused": [],
+ "text": "{\"fields\": {\"title\": {\"value\": \"Supporting vulnerable communities in Maldives to manage climate change-induced water shortages\", \"page\": 4, \"quote\": \"A.1.1. Project / programme title Supporting vulnerable communities in Maldives to manage climate change-induced water shortages\"}, \"entity\": {\"value\": \"United Nations Development Programme (UNDP)\", \"page\": 4, \"quote\": \"A.1.5. Accredited entity United Nations Development Programme (UNDP)\"}, \"countries\": {\"value\": [\"Maldives\"], \"page\": 4, \"quote\": \"A.1.3. Country (ies) / region Maldives\"}, \"sector\": {\"value\": \"Public\", \"page\": null, \"quote\": null}, \"theme\": {\"value\": \"Adaptation\", \"page\": 4, \"quote\": \"A.1.8. Mitigation / adaptation focus \\u001a Mitigation \\u001b Adaptation \\u001a Cross-cutting\"}, \"size\": {\"value\": \"Small\", \"page\": 4, \"quote\": \"A.1.7. Project size category (Total investment, million USD) \\u001a Micro (\\u00013) \\u001a Medium (50<x\\u0001350) \\u001b Small (10<x\\u000150) \\u001a Large (\\u0001350)\"}, \"risk_category\": {\"value\": null, \"page\": null, \"quote\": null}, \"result_areas\": {\"value\": [\"Health, food, and water security\"], \"page\": 5, \"quote\": \"A.1.11. Results areas (mark all that apply) \\u001a Most vulnerable people and communities \\u001b Health and well-being, and food and water security \\u001a Infrastructure and built environment \\u001a Ecosystem and ecosystem services\"}, \"gcf_funding\": {\"value\": {\"amount\": 23636000, \"currency\": \"USD\"}, \"page\": 6, \"quote\": \"Total1 23.636 million USD ($) 354.545 million Maldivian Rufiyaa\"}, \"direct_beneficiaries\": {\"value\": 105000, \"page\": 28, \"quote\": \"Expected total number of direct and indirect beneficiaries (reduced vulnerability or increased resilience); number of beneficiaries relative to total population (adaptation only) Total 105,000 people\"}, \"lifetime_co2_t\": {\"value\": null, \"page\": null, \"quote\": null}}}"
+}

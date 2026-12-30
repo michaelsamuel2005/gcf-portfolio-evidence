@@ -1,0 +1,33 @@
+{
+ "ref": "FP301",
+ "way": "first",
+ "run": 3,
+ "prompt_version": "2026-12-30.1",
+ "pages": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6
+ ],
+ "model": "gpt-4.1-mini-2025-04-14",
+ "fingerprint": "fp_9f78d4b1c6",
+ "usage": {
+  "completion_tokens": 476,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens": 3452,
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cached_tokens": 3328
+  },
+  "total_tokens": 3928
+ },
+ "settings_refused": [],
+ "text": "{\"fields\": {\"title\": {\"value\": \"Responsible Commodities Facility - Deforestation and Conversion Free: Finance for soy production in the Cerrado, Brazil (RCF-DCF Project)\", \"page\": 1, \"quote\": \"FP301: Responsible Commodities Facility - Deforestation and Conversion Free: Finance for soy production in the Cerrado, Brazil (RCF-DCF Project)\"}, \"entity\": {\"value\": \"Sustainable Investment Management Limited (SIM)\", \"page\": 5, \"quote\": \"Sustainable Investment Management Limited (SIM, or SIM UK) will be the Accredited Entity for the project under the Project Specific Assessment Approach (PSAA) modality.\"}, \"countries\": {\"value\": [\"Brazil\"], \"page\": 1, \"quote\": \"Brazil | Sustainable Investment Management Limited (SIM) | Decision B.44/11\"}, \"sector\": {\"value\": \"Private\", \"page\": 3, \"quote\": \"A.2. Public or private sector Private\"}, \"theme\": {\"value\": \"Mitigation\", \"page\": 3, \"quote\": \"Mitigation total 100 % 100 % ... ☒ Forestry and land use 100 % 100 %\"}, \"size\": {\"value\": \"Large\", \"page\": 3, \"quote\": \"A.9. Project size Large (Over USD 250 million)\"}, \"risk_category\": {\"value\": \"I-2\", \"page\": 4, \"quote\": \"A.14. ESS category ... I-2\"}, \"result_areas\": {\"value\": [\"Forest and land use\"], \"page\": 3, \"quote\": \"☒ Forestry and land use 100 % 100 %\"}, \"gcf_funding\": {\"value\": {\"amount\": 85000000, \"currency\": \"USD\"}, \"page\": 3, \"quote\": \"A.8. Total GCF funding requested USD 85,000,000\"}, \"direct_beneficiaries\": {\"value\": null, \"page\": 3, \"quote\": \"Indicate number of direct beneficiaries\"}, \"lifetime_co2_t\": {\"value\": 25580079, \"page\": 3, \"quote\": \"A.5. Expected mitigation outcome ... 25,580,079 tCO2eq\"}}}"
+}
