@@ -19,6 +19,7 @@ import re
 import sys
 from pathlib import Path
 
+import numpy as np
 import pandas as pd
 
 from . import fields, llm, model_extract, proposal_text, retrieve, rules_extract, score, store
@@ -27,6 +28,7 @@ from .report import ATTRIBUTION, LABEL
 RUNS = 3
 DEV, HELD = "development", "held back"
 NUMBER = re.compile(r"(\d{1,3}(?: \d{3})+|\d[\d,]*\.?\d*)\s*(billion|bn|million|mn|mio|m\b)?", re.IGNORECASE)
+QUOTE_CHECKS = ["exact", "shortened", "not found", "no quote"]
 FIGURE_FIELDS = ("gcf_funding", "direct_beneficiaries", "lifetime_co2_t")
 
 
@@ -148,6 +150,41 @@ def consistency(pairs: pd.DataFrame) -> pd.DataFrame:
     return pd.DataFrame(rows)
 
 
+def by_run(pairs: pd.DataFrame) -> pd.DataFrame:
+    """Pairs that agree in each run of each system and set."""
+    table = score.summarise(pairs, ["system", "set", "run"])
+    table["agree"] = table["agrees"] + table["both none"]
+    return table[["system", "set", "run", "agree", "pairs", "agreement"]]
+
+
+def differences(pairs: pd.DataFrame, primary: str, draws: int = 10000, seed: int = 20261230) -> pd.DataFrame:
+    """The chosen model system minus every other system: agreement averaged over runs, with a 95% interval from
+    resampling whole documents, because the 11 facts of one document are not independent of each other."""
+    good = pairs.assign(good=pairs["outcome"].isin(["agrees", "both none"]))
+    share = good.groupby(["set", "ref", "system"])["good"].mean().unstack("system")
+    rows = []
+    for name in (DEV, HELD):
+        part = share.loc[name]
+        for other in [c for c in share.columns if c != primary]:
+            gap = (part[primary] - part[other]).to_numpy(dtype=float)
+            picks = np.random.default_rng(seed).integers(0, len(gap), size=(draws, len(gap)))
+            low, high = np.percentile(gap[picks].mean(axis=1), [2.5, 97.5])
+            rows.append({"system": primary, "compared_with": other, "set": name, "documents": len(gap),
+                         "difference": float(gap.mean()), "low": float(low), "high": float(high)})
+    return pd.DataFrame(rows)
+
+
+def quote_checks(inputs: Inputs, answers: dict) -> pd.DataFrame:
+    """How many values of each model system came with a quote that is exact, shortened, not found or absent."""
+    rows = [{"system": f"model, {way} pages", "set": inputs.sets[ref], "check": item["quote_check"]}
+            for (way, _), found in answers.items() for ref, answer in found.items() for name, item in answer.items()
+            if item["quote_check"] and fields.show(name, fields.normalise(name, item["value"], inputs.lookup)) != ""]
+    if not rows:
+        return pd.DataFrame(columns=["system", "set"] + QUOTE_CHECKS)
+    table = pd.DataFrame(rows).groupby(["system", "set"])["check"].value_counts().unstack(fill_value=0)
+    return table.reindex(columns=QUOTE_CHECKS, fill_value=0).reset_index()
+
+
 def review_list(pairs: pd.DataFrame, system: str) -> pd.DataFrame:
     """The pairs of one system (first run) that do not agree with the published value, for a person to check."""
     rows = pairs[(pairs["system"] == system) & (pairs["run"] <= 1) & ~pairs["outcome"].isin(["agrees", "both none"])]
@@ -176,7 +213,7 @@ def _score_rows(pairs: pd.DataFrame, system: str, name: str) -> dict:
 
 
 def render(inputs: Inputs, pairs: pd.DataFrame, choice: pd.DataFrame, texts: pd.DataFrame, steady: pd.DataFrame,
-           chosen, facts: dict) -> str:
+           chosen, facts: dict, runs=None, gaps=None, quotes=None, unreadable=()) -> str:
     n_dev, n_held = len(inputs.of_set(DEV)), len(inputs.of_set(HELD))
     systems = [s for s in ["rules"] + [f"model, {way} pages" for way in retrieve.WAYS] if s in set(pairs["system"])]
     has_model = len(systems) > 1
@@ -236,12 +273,33 @@ def render(inputs: Inputs, pairs: pd.DataFrame, choice: pd.DataFrame, texts: pd.
                   f"The way was chosen on the development documents only, by a rule fixed before any run: the higher "
                   f"agreement over all runs wins and a tie goes to the first six pages. Chosen: **{chosen} pages**. "
                   f"The held-back table above is the test of that choice.", "",
+                  "## All three runs, not only the first", ""]
+        lines += _md(["System", "Documents", "Agreeing pairs in each run", "Average"],
+                     [[system.capitalize(), name, ", ".join(str(v) for v in part["agree"])
+                       + f" of {int(part['pairs'].iloc[0])}", _share(part["agreement"].mean())]
+                      for (system, name), part in runs.groupby(["system", "set"], sort=True)])
+        lines += ["Difference in agreement, averaged over runs, in percentage points. The interval comes from "
+                  "resampling whole documents (10,000 times). An interval that includes zero does not settle which "
+                  "system is better on that set.", ""]
+        lines += _md(["Chosen system compared with", "Documents", "Difference", "95% interval"],
+                     [[r["compared_with"].capitalize(), f"{r['set']} ({r['documents']})",
+                       f"{100 * r['difference']:+.1f}", f"{100 * r['low']:+.1f} to {100 * r['high']:+.1f}"]
+                      for r in gaps.to_dict("records")])
+        lines += [f"**Unreadable answers.** {len(unreadable)} of {facts.get('answers', 0)} answers could not be read "
+                  "as JSON" + (" (" + "; ".join(unreadable) + "). All their facts count as not given." if unreadable
+                               else "."), "",
                   "## Is the model steady, and does it show its evidence?", ""]
         lines += _md(["System", "Documents", "Pairs with three runs", "Same value in every run",
                       "Values given", "Quote found on the cited page"],
                      [[r["system"].capitalize(), r["set"], r["pairs_with_all_runs"],
                        f"{r['same_in_every_run']} ({_share(r['share_same'])})", r["values_given"],
                        f"{r['values_grounded']} ({_share(r['share_grounded'])})"] for r in steady.to_dict("records")])
+        lines += ["The last column is the strict test: the quote must be on the page word for word. The next table "
+                  "says what happened to the others. \"Shortened\" means that the model left words out with an "
+                  "ellipsis and every remaining piece is on the cited page.", ""]
+        lines += _md(["System", "Documents", "Exact", "Shortened, all pieces on the page", "Not found", "No quote"],
+                     [[r["system"].capitalize(), r["set"]] + [r[c] for c in QUOTE_CHECKS]
+                      for r in quotes.to_dict("records")])
         lines += [f"Model as named by the service: {facts.get('model', 'n/a')}. Prompt version "
                   f"{model_extract.PROMPT_VERSION}. Settings asked for: temperature 0, a fixed seed, JSON output"
                   + (f"; refused by the service and not used: {facts['refused']}." if facts.get("refused") else ".")
@@ -254,6 +312,8 @@ def render(inputs: Inputs, pairs: pd.DataFrame, choice: pd.DataFrame, texts: pd.
               "## Limits", "",
               "- One download and 40 documents, chosen by rule but few. The held-back set has ten.",
               "- The published value is the reference, not the truth about the document.",
+              "- The tables by run, the intervals and the breakdown of quotes were added after the model run. The "
+              "rules for what agrees, the prompt and the choice of pages were not changed after it.",
               "- The rule-based baseline was written from the development documents and knows three layouts of the "
               "proposal form.",
               "- It is not an evaluation of the Green Climate Fund or of any project or entity.", "",
@@ -283,15 +343,23 @@ def write(inputs: Inputs, reports_root: Path, facts: dict = None) -> dict:
         facts["tokens_in"] = sum(int(r.get("usage", {}).get("prompt_tokens", 0) or 0) for r in records)
         facts["tokens_out"] = sum(int(r.get("usage", {}).get("completion_tokens", 0) or 0) for r in records)
     scores = score.summarise(pairs, ["system", "run", "set", "field"])
+    runs = by_run(pairs)
+    gaps = differences(pairs, primary) if chosen else None
+    quotes = quote_checks(inputs, answers) if chosen else None
+    unreadable = [f"{r['ref']}, {r['way']} pages, run {r['run']}" for r in records
+                  if not model_extract.readable(r.get("text", ""))]
     tables = {"part_c_pairs.csv": pairs, "part_c_scores.csv": scores, "part_c_page_choice.csv": choice,
               "part_c_texts.csv": texts, "part_c_consistency.csv": steady,
               "part_c_review.csv": review_list(pairs, primary),
               "part_c_facts.csv": pd.DataFrame([{"fact": k, "value": v} for k, v in
                                                 {"primary_system": primary, "chosen_way": chosen or "",
                                                  "prompt_version": model_extract.PROMPT_VERSION, **facts}.items()])}
+    if chosen:
+        tables.update({"part_c_runs.csv": runs, "part_c_differences.csv": gaps, "part_c_quotes.csv": quotes})
     for name, frame in tables.items():
         frame.to_csv(out / name, index=False, lineterminator="\n", float_format="%.6g")
-    (out / "PART_C_REPORT.md").write_text(render(inputs, pairs, choice, texts, steady, chosen, facts),
+    (out / "PART_C_REPORT.md").write_text(render(inputs, pairs, choice, texts, steady, chosen, facts, runs, gaps,
+                                                 quotes, unreadable),
                                           encoding="utf-8")
     return {"pairs": pairs, "chosen": chosen, "primary": primary, "folder": out, "answers": len(records)}
 

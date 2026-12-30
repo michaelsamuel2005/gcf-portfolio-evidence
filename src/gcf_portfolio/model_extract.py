@@ -81,6 +81,32 @@ def grounded(item: dict, pages: list, positions: list):
     return quote in fields.squeeze(pages[page - 1])
 
 
+def readable(text: str) -> bool:
+    """False if the answer is not a JSON object, for example because it ran on until the length limit."""
+    try:
+        return isinstance(json.loads(text or ""), dict)
+    except ValueError:
+        return False
+
+
+def quote_check(item: dict, pages: list, positions: list):
+    """What became of a quote: "exact" (on the cited page word for word), "shortened" (the model left words out with
+    an ellipsis and every remaining piece is on the cited page), "not found", "no quote", or None without a value."""
+    if item.get("value") is None:
+        return None
+    if grounded(item, pages, positions):
+        return "exact"
+    quote, page = item.get("quote") or "", item.get("page")
+    if len(fields.squeeze(quote)) < 4:
+        return "no quote"
+    pieces = [fields.squeeze(piece) for piece in re.split(r"\.\.\.|\u2026", quote)]
+    if len(pieces) > 1 and page is not None and (page - 1) in positions:
+        text = fields.squeeze(pages[page - 1])
+        if all(piece in text for piece in pieces):
+            return "shortened"
+    return "not found"
+
+
 def saved_path(folder: Path, way: str, run: int, ref: str) -> Path:
     return Path(folder) / way / f"run{run}" / f"{ref}.json"
 
@@ -109,6 +135,7 @@ def read_record(record: dict, pages: list) -> dict:
     answers = parse(record.get("text", ""))
     for item in answers.values():
         item["grounded"] = grounded(item, pages, positions)
+        item["quote_check"] = quote_check(item, pages, positions)
     return answers
 
 
