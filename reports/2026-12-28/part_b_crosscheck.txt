@@ -1,0 +1,15 @@
+ok   Kaplan-Meier median and limits, all: ours [419.0, 396.0, 473.0], lifelines [419.0, 396.0, 473.0]
+ok   average wait within 1,095 days, all: ours 504.990831, lifelines 504.990831
+ok   share still waiting after 365 days, all: ours 0.589407, lifelines 0.589407
+ok   Kaplan-Meier median and limits, one country: ours [386.0, 343.0, 419.0], lifelines [386.0, 343.0, 419.0]
+ok   average wait within 1,095 days, one country: ours 473.241078, lifelines 473.241078
+ok   share still waiting after 365 days, one country: ours 0.530885, lifelines 0.530885
+ok   Kaplan-Meier median and limits, more than one: ours [588.0, 504.0, 662.0], lifelines [588.0, 504.0, 662.0]
+ok   average wait within 1,095 days, more than one: ours 603.546773, lifelines 603.546773
+ok   share still waiting after 365 days, more than one: ours 0.773331, lifelines 0.773331
+ok   log-rank chi-square: ours 6.078924, lifelines 6.078924
+ok   adjusted Cox model, hazard ratios: ours [0.852508, 0.571828, 0.752358, 0.680865, 1.40302, 0.910118, 0.674012, 1.0892, 0.99819], lifelines [0.85251, 0.571848, 0.752358, 0.680871, 1.403023, 0.910118, 0.674019, 1.089203, 0.998189]
+ok   adjusted Cox model, standard errors: ours [0.157997, 0.168226, 0.157577, 0.214686, 0.141808, 0.161425, 0.2605, 0.171684, 0.145395], lifelines [0.157997, 0.168225, 0.157577, 0.214686, 0.141808, 0.161426, 0.260499, 0.171684, 0.145395]
+ok   Cox model cut at one year, hazard ratios: ours [0.471902, 1.20629, 0.591527, 0.751315, 0.709085, 1.40076, 0.891363, 0.666509, 1.06324, 1.00236], lifelines [0.471902, 1.206291, 0.591527, 0.751315, 0.709085, 1.400763, 0.891363, 0.666509, 1.063238, 1.002359]
+ok   Cox model cut at one year, standard errors: ours [0.264172, 0.187061, 0.169189, 0.158371, 0.214291, 0.141886, 0.162248, 0.261453, 0.171936, 0.145021], lifelines [0.264172, 0.187061, 0.169189, 0.158371, 0.214291, 0.141886, 0.162248, 0.261453, 0.171936, 0.145021]
+lifelines 0.30.3: 14 of 14 comparisons agree
