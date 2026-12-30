@@ -39,13 +39,19 @@ and three figures into `reports/<snapshot>/`:
 python -m gcf_portfolio.part_b --snapshot 2026-12-28
 ```
 
+Part C reads 11 facts from each of 40 approved funding proposals and scores them against the published values:
+
+```
+python -m gcf_portfolio.part_c rules --snapshot 2026-12-28
+```
+
 ## Status
 
 | Part | What | State |
 | --- | --- | --- |
 | A | Tidy, validated tables with metadata | Built, and run on the download of 28 December 2026 |
 | B | Statistics: time from Board approval to first payment, for projects in one country and in more than one | Built, and run on the download of 28 December 2026 ([report](reports/2026-12-28/PART_B_REPORT.md), [method](docs/PART_B_METHODS.md)) |
-| C | Structured extraction from approved funding proposals, scored against the published values | Step 1 only: the 40 documents are chosen by rule and a download script is ready ([`docs/PART_C_DOCUMENTS.md`](docs/PART_C_DOCUMENTS.md)). Nothing extracted yet |
+| C | Structured extraction from approved funding proposals, scored against the published values | Steps 1 and 2: the 40 documents are chosen by rule and downloaded ([`docs/PART_C_DOCUMENTS.md`](docs/PART_C_DOCUMENTS.md)); 11 facts per document are read by a rule-based baseline and scored ([report](reports/2026-12-28/PART_C_REPORT.md), [method](docs/PART_C_METHOD.md)). The language-model runs are the next step and are not in the report until they have been made |
 
 ## What the download of 28 December 2026 showed
 
@@ -124,6 +130,9 @@ src/gcf_portfolio/
   part_a.py      everything above in one command
   sample.py      Part C: the 40 projects whose funding proposals are read, chosen by rule
   fetch_proposals.py  Part C: a gentle download of those 40 documents
+  proposal_text.py, fields.py   Part C: page texts of the proposals; the fields and when a value agrees
+  retrieve.py, rules_extract.py, score.py   Part C: page choice, rule-based baseline, scoring
+  llm.py, model_extract.py, part_c.py   Part C: model client, extraction with evidence, the one-command run
   survival.py    Part B: Kaplan-Meier, restricted mean, log-rank and Cox regression for unfinished waits
   timing.py      Part B: waiting times per project and the whole analysis
   timing_report.py, figures.py, part_b.py   Part B: report, figures and the one-command run
@@ -137,7 +146,8 @@ docs/            where the data comes from and how to download it
 ## Data and attribution
 
 The raw downloads (`data_raw/`) and the tidy tables (`data/`) are not in this repository: they are GCF's data, and
-`docs/DATA_SOURCES.md` says how to download them. `reports/` holds small summaries derived from them. The SHA-256
+`docs/DATA_SOURCES.md` says how to download them. `reports/` holds small summaries derived from them. The funding proposals and their page texts stay out of the
+repository as well; the model answers that are kept contain short quotes from them. The SHA-256
 of every raw file is in `reports/<snapshot>/raw_files.csv`, so a result can be tied to the exact download behind it.
 
 The data was first published by the Green Climate Fund, https://www.greenclimate.fund.

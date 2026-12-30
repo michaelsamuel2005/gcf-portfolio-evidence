@@ -1,0 +1,90 @@
+ref,set,field,pages_stating_the_figure,read_by_first,read_by_retrieved
+FP007,development,gcf_funding,2,True,True
+FP007,development,direct_beneficiaries,8,True,True
+FP021,development,gcf_funding,2,True,True
+FP021,development,direct_beneficiaries,1,False,True
+FP026,held back,gcf_funding,0,False,False
+FP026,held back,direct_beneficiaries,5,False,True
+FP026,held back,lifetime_co2_t,8,True,True
+FP028,held back,gcf_funding,7,True,True
+FP028,held back,lifetime_co2_t,4,True,True
+FP059,development,gcf_funding,3,True,True
+FP059,development,direct_beneficiaries,4,True,True
+FP060,held back,gcf_funding,3,False,True
+FP060,held back,direct_beneficiaries,2,False,False
+FP060,held back,lifetime_co2_t,5,False,True
+FP075,development,gcf_funding,5,False,True
+FP075,development,direct_beneficiaries,3,False,True
+FP085,development,gcf_funding,2,False,False
+FP085,development,lifetime_co2_t,4,True,True
+FP092,development,gcf_funding,0,False,False
+FP092,development,direct_beneficiaries,4,False,True
+FP092,development,lifetime_co2_t,2,False,True
+FP106,development,gcf_funding,3,False,True
+FP106,development,lifetime_co2_t,5,False,True
+FP113,development,gcf_funding,4,False,True
+FP113,development,direct_beneficiaries,2,False,True
+FP116,held back,gcf_funding,6,False,True
+FP116,held back,direct_beneficiaries,3,True,True
+FP116,held back,lifetime_co2_t,18,False,True
+FP132,development,gcf_funding,5,True,True
+FP132,development,lifetime_co2_t,6,True,True
+FP133,development,gcf_funding,5,True,True
+FP133,development,direct_beneficiaries,6,True,True
+FP148,development,gcf_funding,14,True,True
+FP148,development,lifetime_co2_t,11,True,True
+FP166,development,gcf_funding,0,False,False
+FP166,development,lifetime_co2_t,5,True,True
+FP176,development,gcf_funding,6,True,True
+FP176,development,direct_beneficiaries,12,True,True
+FP176,development,lifetime_co2_t,8,True,True
+FP187,held back,gcf_funding,1,False,False
+FP187,held back,direct_beneficiaries,9,True,True
+FP187,held back,lifetime_co2_t,9,True,True
+FP191,development,gcf_funding,3,True,True
+FP191,development,direct_beneficiaries,8,True,True
+FP198,development,gcf_funding,6,True,True
+FP198,development,lifetime_co2_t,2,False,False
+FP207,held back,gcf_funding,5,True,True
+FP207,held back,direct_beneficiaries,9,True,True
+FP211,held back,gcf_funding,3,True,True
+FP211,held back,direct_beneficiaries,17,True,True
+FP211,held back,lifetime_co2_t,12,True,True
+FP231,development,gcf_funding,2,True,True
+FP231,development,lifetime_co2_t,5,True,True
+FP234,development,gcf_funding,3,True,True
+FP234,development,direct_beneficiaries,5,True,True
+FP241,development,gcf_funding,5,True,True
+FP241,development,lifetime_co2_t,8,True,True
+FP259,development,gcf_funding,2,True,True
+FP259,development,direct_beneficiaries,8,True,True
+FP272,development,gcf_funding,4,True,True
+FP272,development,direct_beneficiaries,7,True,True
+FP278,development,gcf_funding,2,True,True
+FP278,development,direct_beneficiaries,9,True,True
+FP286,development,gcf_funding,3,True,True
+FP286,development,direct_beneficiaries,7,True,True
+FP301,held back,gcf_funding,6,True,True
+FP301,held back,lifetime_co2_t,7,True,True
+FP316,held back,gcf_funding,5,True,True
+FP316,held back,direct_beneficiaries,12,True,True
+FP316,held back,lifetime_co2_t,5,True,True
+FP320,development,gcf_funding,6,True,True
+FP320,development,direct_beneficiaries,3,True,True
+FP320,development,lifetime_co2_t,6,True,True
+FP325,development,gcf_funding,3,True,True
+FP325,development,direct_beneficiaries,5,True,True
+SAP002,development,gcf_funding,1,False,True
+SAP002,development,direct_beneficiaries,5,True,True
+SAP015,development,gcf_funding,5,True,True
+SAP015,development,lifetime_co2_t,5,True,True
+SAP020,held back,gcf_funding,3,True,True
+SAP020,held back,direct_beneficiaries,6,True,True
+SAP027,development,gcf_funding,4,True,True
+SAP027,development,direct_beneficiaries,5,True,True
+SAP046,development,gcf_funding,4,True,True
+SAP046,development,direct_beneficiaries,2,True,True
+SAP050,development,gcf_funding,5,True,True
+SAP050,development,direct_beneficiaries,1,True,True
+SAP070,development,gcf_funding,3,True,True
+SAP070,development,direct_beneficiaries,3,True,True
