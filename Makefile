@@ -1,6 +1,6 @@
 SNAPSHOT ?= 2026-12-28
 
-.PHONY: install test part-a metadata changes fixtures
+.PHONY: install test part-a part-b check-b metadata changes fixtures
 
 install:
 	python -m pip install -e ".[dev]"
@@ -11,6 +11,14 @@ test:
 # tidy tables, checks and report for one download: make part-a SNAPSHOT=2026-12-28
 part-a:
 	python -m gcf_portfolio.part_a --snapshot $(SNAPSHOT)
+
+# statistics, figures and report on the time from approval to first payment: make part-b SNAPSHOT=2026-12-28
+part-b:
+	python -m gcf_portfolio.part_b --snapshot $(SNAPSHOT)
+
+# work the Part B statistics out again and compare them with the saved tables
+check-b:
+	python -m gcf_portfolio.part_b --snapshot $(SNAPSHOT) --check
 
 # rewrite metadata/ from the code
 metadata:
