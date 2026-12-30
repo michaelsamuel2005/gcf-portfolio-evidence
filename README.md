@@ -38,7 +38,7 @@ python -m gcf_portfolio.changes --old data/2026-12-28 --new data/2027-01-02
 | --- | --- | --- |
 | A | Tidy, validated tables with metadata | Built, and run on the download of 28 December 2026 |
 | B | Statistics: time from Board approval to implementation and to first disbursement | Not started |
-| C | Structured extraction from approved funding proposals, scored against the published values | Not started |
+| C | Structured extraction from approved funding proposals, scored against the published values | Step 1 only: the 40 documents are chosen by rule and a download script is ready ([`docs/PART_C_DOCUMENTS.md`](docs/PART_C_DOCUMENTS.md)). Nothing extracted yet |
 
 ## What the download of 28 December 2026 showed
 
@@ -89,6 +89,8 @@ src/gcf_portfolio/
   store.py       CSV out and back in, with the same types
   changes.py     what changed between two downloads
   part_a.py      everything above in one command
+  sample.py      Part C: the 40 projects whose funding proposals are read, chosen by rule
+  fetch_proposals.py  Part C: a gentle download of those 40 documents
 tests/           the test suite and the made-up download
 metadata/        data dictionary, table catalogue, list of checks (written by the code)
 reports/         results per download
