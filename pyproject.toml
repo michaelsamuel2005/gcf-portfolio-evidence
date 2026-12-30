@@ -4,10 +4,10 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "gcf-portfolio-evidence"
-version = "0.2.0"
-description = "Independent practice project on the Green Climate Fund's public portfolio data: tidy tables, metadata, checks, a comparison of the published lists, and statistics on the time from approval to first payment."
+version = "0.3.0"
+description = "Independent practice project on the Green Climate Fund's public portfolio data: tidy tables, metadata, checks, a comparison of the published lists, statistics on the time from approval to first payment, and scored extraction of facts from funding proposals."
 requires-python = ">=3.10"
-dependencies = ["pandas>=2.2", "numpy>=1.26", "openpyxl>=3.1", "scipy>=1.11", "statsmodels>=0.14", "matplotlib>=3.8"]
+dependencies = ["pandas>=2.2", "numpy>=1.26", "openpyxl>=3.1", "scipy>=1.11", "statsmodels>=0.14", "matplotlib>=3.8", "pypdfium2==5.14.0"]
 
 [project.optional-dependencies]
 dev = ["pytest>=8"]
