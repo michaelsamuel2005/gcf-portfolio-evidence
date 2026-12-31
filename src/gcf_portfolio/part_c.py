@@ -233,7 +233,8 @@ def render(inputs: Inputs, pairs: pd.DataFrame, choice: pd.DataFrame, texts: pd.
              "document either agrees with it or does not. \"Does not agree\" is not \"wrong\": the published value "
              "may have changed since the proposal was approved, so those cases are listed for a person to check.",
              "- **Agreement.** Choices must be the same choice; lists of countries and result areas the same set; "
-             "title and entity the same words; GCF funding the same currency and within 0.5%; beneficiaries and "
+             "titles at least 90% alike, ignoring case, accents and punctuation; entities alike in the same way by "
+             "full name, or the same by short name; GCF funding the same currency and within 0.5%; beneficiaries and "
              "emissions within 5%. Where GCF publishes no value, giving none counts as agreement.",
              "- **Systems.** A rule-based extraction with no model (the baseline)"
              + (", and a language model that must give a page and a quote for every value, once reading the first "
