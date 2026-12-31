@@ -18,8 +18,9 @@ simplified approval process), state some facts as ticked boxes and some as figur
 ## The reference, and what "agrees" means
 
 The reference is the value GCF publishes for the project (Part A's tidy tables). `src/gcf_portfolio/fields.py`
-holds one rule per kind of field: the same choice; the same set of countries or result areas; the same words for
-title and entity; the same currency and an amount within 0.5% for GCF funding; within 5% for beneficiaries and
+holds one rule per kind of field: the same choice; the same set of countries or result areas; for a title, at
+least 90% alike after dropping case, accents and punctuation, so that "Program" and "Programme" agree; for an entity,
+alike in the same way by its full name, or a match by its full name or short name inside what was read; the same currency and an amount within 0.5% for GCF funding; within 5% for beneficiaries and
 emissions, which documents often round. Where GCF publishes no value, giving none counts as agreement.
 
 A value that does not agree is not called wrong. The published value can have changed after approval. Every such
@@ -57,6 +58,9 @@ how often a page that states the published figure is among the pages each way re
   that choice.
 - **Kept answers.** Every answer is saved under `reports/<snapshot>/part_c_answers/`. Scores can be worked out
   again from them without the model (`python -m gcf_portfolio.part_c report`), and an interrupted run continues.
+- **A recount by separate code.** `checks/recount_part_c.py` uses only files in this repository and the standard
+  library. It traces the comparison table back to the kept answers, judges every pair again and counts every score
+  again. The model behind the answers will be retired (the README gives the dates); this check does not need it.
 - **No secrets in files.** The key is read from an environment variable set at a hidden prompt for one run. The
   key and the address of the endpoint are never printed, logged or saved.
 - **A pinned reader.** The PDF library is pinned to one version, and the hash of every document's text is saved

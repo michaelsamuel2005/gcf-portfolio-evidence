@@ -8,7 +8,7 @@ tables of Part A, and ``compare`` says whether an extracted value agrees with it
 
 * choices (sector, theme, size, safeguards category): the same choice after normalising the wording
 * countries and result areas: exactly the same set
-* title and entity: the same words after dropping case, accents and punctuation (entity: or the same short name)
+* title and entity: at least 90% alike after dropping case, accents and punctuation (entity: or the same short name)
 * GCF funding: the same currency and an amount within 0.5%
 * beneficiaries and emissions: a number within 5%, because documents often give them rounded
 """

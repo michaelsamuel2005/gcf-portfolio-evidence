@@ -9,7 +9,7 @@ This page is written by `python -m gcf_portfolio.part_c`. Every number comes fro
 - **Documents.** The approved funding proposals of 40 projects, chosen by rule in step 1: 30 development documents, on which the method was worked out, and 10 held-back documents, which were not opened while the method was written. Together they have 3,291 pages; 3 pages have almost no text.
 - **Fields.** 11 facts per document: title, entity, countries, sector, theme, size, risk category, result areas, gcf funding, direct beneficiaries, lifetime co2 t.
 - **Reference.** The value GCF publishes for the project in the download. A value read from the document either agrees with it or does not. "Does not agree" is not "wrong": the published value may have changed since the proposal was approved, so those cases are listed for a person to check.
-- **Agreement.** Choices must be the same choice; lists of countries and result areas the same set; title and entity the same words; GCF funding the same currency and within 0.5%; beneficiaries and emissions within 5%. Where GCF publishes no value, giving none counts as agreement.
+- **Agreement.** Choices must be the same choice; lists of countries and result areas the same set; titles at least 90% alike, ignoring case, accents and punctuation; entities alike in the same way by full name, or the same by short name; GCF funding the same currency and within 0.5%; beneficiaries and emissions within 5%. Where GCF publishes no value, giving none counts as agreement.
 - **Systems.** A rule-based extraction with no model (the baseline), and a language model that must give a page and a quote for every value, once reading the first six pages and once reading pages found by search.
 
 ## Which pages hold the figures
