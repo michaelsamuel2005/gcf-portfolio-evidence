@@ -59,7 +59,9 @@ All figures are from [`reports/2026-12-28/PART_A_REPORT.md`](reports/2026-12-28/
 download only.
 
 - The API file has 394 projects and the Open Data Library's list has 379. The other 15 are lapsed (10) or
-  discontinued (5).
+  discontinued (5). 379 is also the total in GCF's own
+  [report to the 2026 UN climate conference](https://unfccc.int/sites/default/files/resource/cp2026_09a01_adv.pdf),
+  after Board meeting B.46.
 - The published lists do not all count the same projects. The entity list's project counts agree with the API file
   for 192 of 193 entities, and with the Open Data Library's own project list for 181. The country list's project
   counts agree with the 379 listed projects for all 155 countries, and with all 394 for 110.
@@ -110,6 +112,23 @@ the value GCF publishes, which can have changed since a proposal was approved.
 - Evidence is the weak point: 69% of the values given for held-back documents came with a quote that is on the
   cited page word for word. Most of the others left words out with an ellipsis or could not be found.
 
+### Checking these scores without the model
+
+The scores do not depend on the model still being available. The repository keeps all 240 answers as the model gave
+them (`reports/2026-12-28/part_c_answers/`) and, for every fact, what was read, what GCF published on that day and
+whether the two agree (`reports/2026-12-28/part_c_pairs.csv`). One command traces that table back to the answers,
+judges every pair again with separate code and counts every score again. It needs only Python, no key and no download:
+
+```
+python checks/recount_part_c.py reports/2026-12-28
+```
+
+The run of 30 December 2026 used gpt-4.1-mini, version 2025-04-14, deployed in Microsoft Foundry. Microsoft lists that
+version for [retirement on 14 April 2027](https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule);
+OpenAI's own API [ends it on 14 January 2027](https://developers.openai.com/api/docs/deprecations) (both pages checked
+on 31 December 2026). A new run after that needs another model and will give other answers. The prompt, the settings
+and the choice of pages are in `model_extract.py` and `retrieve.py`, so another model can be scored in the same way.
+
 ## Run it
 
 Python 3.10 or newer.
@@ -151,7 +170,8 @@ src/gcf_portfolio/
   survival.py    Part B: Kaplan-Meier, restricted mean, log-rank and Cox regression for unfinished waits
   timing.py      Part B: waiting times per project and the whole analysis
   timing_report.py, figures.py, part_b.py   Part B: report, figures and the one-command run
-checks/          an independent recount of Part B from the raw file, and a cross-check with a second library
+checks/          independent recounts of Part B (from the raw file) and Part C (from the kept answers), and a
+                 cross-check of Part B with a second library
 tests/           the test suite, the made-up download and a made-up portfolio with a planted pattern
 metadata/        data dictionary, table catalogue, list of checks (written by the code)
 reports/         results per download
